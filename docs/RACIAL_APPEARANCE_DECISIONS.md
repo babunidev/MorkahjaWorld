@@ -327,6 +327,12 @@ Verdani ears exhibit considerable anatomical variation, including delicate round
 
 Animal-like ears may move independently in response to surrounding sounds and emotional states. Ear shape does not necessarily correspond to an individual's horn or antler type.
 
+### 43 — Facial structure
+
+Verdani faces retain humanoid expressiveness while allowing considerable natural variation. Their features may be delicate and almost entirely human, with soft rounded or elongated contours, subtle deer-like or goat-like noses, or slightly extended facial structures resembling a short muzzle. Natural markings may resemble animal patterns, leaf veins or flowing water, and translucent areas may occur around the cheeks, temples and forehead.
+
+Even individuals with pronounced animal-like features retain expressive lips, recognizable facial gestures and the ability to speak naturally.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
