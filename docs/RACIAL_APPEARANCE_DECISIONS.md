@@ -423,6 +423,12 @@ Aevis characteristically favor delicate silverwork, suspended crystals, slender 
 
 Jewelry may express personal identity, craftsmanship, spiritual devotion, family connections, achievements or cultural belonging. Materials and styles are not exclusive to individual peoples, and adornment remains subject to their elemental physiology and the distinction between external accessories and incorporated bodily features.
 
+### 57 — Body markings
+
+Aevis body markings may include delicate geometric patterns, flowing sigils, luminous inscriptions and atmospheric pigments. Grimnir markings may include mineral engravings, polished patterns, metallic inlays and carved personal symbols. Rokur markings may include heat-resistant pigments, controlled surface patterns, ember-like inscriptions and ceremonial markings. Verdani markings may include organic patterns, botanical pigments, flowing decorative lines and nature-inspired tattoos.
+
+Deliberately applied markings remain distinct from naturally occurring elemental patterns. They may serve decorative, spiritual, cultural or personal purposes without necessarily possessing magical properties.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
