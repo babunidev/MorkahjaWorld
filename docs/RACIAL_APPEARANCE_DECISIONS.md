@@ -61,6 +61,19 @@ All four peoples possess fundamentally human facial anatomy, with characteristic
 | Rokur | Strong, defined facial structures with prominent cheekbones and jaws. |
 | Aevis | Elongated, refined faces with narrow noses and elegant, angular features. |
 
+### 06 — Hands and feet
+
+The four peoples retain a fundamentally humanoid foundation, with characteristic differences in the proportions of their hands and feet.
+
+| People | Hands | Feet |
+| --- | --- | --- |
+| Grimnir | Broad hands, thick fingers. | Wide, sturdy feet. |
+| Verdani | Small hands, slender fingers. | Small, delicate feet. |
+| Rokur | Strong, muscular hands. | Robust, proportionate feet. |
+| Aevis | Long, slender fingers. | Elongated, narrow feet. |
+
+The precise digit count and whether Verdani may naturally possess hooves or other animal-like foot structures remain unresolved; the response accepted the general description without explicitly selecting between those alternatives.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
