@@ -217,6 +217,12 @@ Through [Living Stone Adornment](../Magic/Grimnir_Arts.md#living-stone-adornment
 
 Adornment does not permit unrestricted reconstruction of fundamental anatomy, dramatic changes in height or replacement of entire limbs through this practice alone. It joins personal grooming, bodily care, craftsmanship and artistic expression. The precise limits of deeper bodily repair remain open.
 
+### 26 — Bodily fluids
+
+Grimnir bodily fluids fulfill functions comparable to those of humans while remaining adapted to their living mineral anatomy. Their blood is a mineral-rich liquid circulating through internal channels, with coloration influenced by mineral composition. Perspiration releases water and dissolved mineral residues through their surfaces, while tears may be clear or mineral-tinted.
+
+Wounds that fracture living mineral surfaces may release bodily fluids. Healing may require replenishment of suitable minerals alongside restoration of bodily coherence. This builds upon the established account of water carrying dissolved nutrients in [Grimnir Life and Care](../Traditions/Grimnir_Life_and_Care.md#nourishment). The precise composition of these fluids and mechanisms of circulation remain open.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
