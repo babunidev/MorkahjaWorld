@@ -363,6 +363,12 @@ Verdani eyes reflect their connection to water, growth and spirit. Their appeara
 
 Natural colors include emerald, jade, turquoise, sapphire, amber, earthy brown and silver. Luminosity and internal movement may respond to emotions, vitality and magical activity.
 
+### 49 — Living vegetation
+
+Living vegetation may naturally develop as part of Verdani anatomy. It may take the form of small blossoms and buds emerging from hair or horns, delicate leaves growing along shoulders and limbs, moss-like surface formations, fine vines following anatomical contours, or aquatic vegetation resembling flowing organic tendrils. Seasonal changes in coloration, flowering and growth may occur.
+
+These formations are sustained by the individual's elemental nature rather than functioning as independent plants. Some Verdani possess no visible vegetation. Naturally developed vegetation remains distinct from externally worn flowers, vines and botanical ornaments.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
