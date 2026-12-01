@@ -119,3 +119,5 @@ For Rokur eyes, I accepted variation between recognizable humanoid eyes, fully l
 For Rokur flame coloration, I accepted a range from crimson, orange and golden hues to white, blue and violet, with multiple colors possible within one individual. ChatGPT (GPT-6.2) recorded this as decision 35, without assigning personality, magical strength or social standing to flame color alone.
 
 For Rokur ember veins, I accepted individual patterns following anatomical contours, varying in prominence and luminosity with emotional and physical states. ChatGPT (GPT-6.2) recorded this as decision 36, distinguishing natural thermal currents from wounds and decorative markings.
+
+For Rokur elemental intensity, I accepted visible variations in warmth, luminosity and flame movement across rest, emotion, exhaustion and magical exertion, with conscious regulation through discipline. ChatGPT (GPT-6.2) recorded this as decision 37, retaining the distinction between ordinary elemental expression and dangerous Flamebreaking.
