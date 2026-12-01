@@ -8,6 +8,8 @@ This file records changes to the repository and its project documentation. It is
 
 - Added a consolidated nourishment decision to `docs/RACIAL_APPEARANCE_DECISIONS.md`, combining established culinary traditions with Babuni's clarification that all four peoples eat familiar food enriched by their elements, including the nutritional role of Aevis aromas. ChatGPT (GPT-6.2). The numbered anatomy review and existing lore and game content remain unchanged.
 
+- Recorded decision 06 on characteristic hand and foot proportions, leaving digit counts and Verdani hoof-like variations open. ChatGPT (GPT-6.2). No existing lore or game content changed.
+
 ## 2026-11-28 — Racial appearance decision record
 
 - Added `docs/RACIAL_APPEARANCE_DECISIONS.md` for the ongoing creative review, recording the first two approved decisions: shared humanoid anatomy and adult height ranges. Preserved the direction for broad Verdani variation and linked the record from the decision index. ChatGPT (GPT-6.2). No existing lore or game content changed.
