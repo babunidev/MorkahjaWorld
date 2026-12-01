@@ -74,6 +74,19 @@ The four peoples retain a fundamentally humanoid foundation, with characteristic
 
 Verdani typically possess goat-like, faun-like legs ending in hooves. Some individuals instead have human-like legs and feet. Both forms, and variations between them, belong to the natural anatomical diversity of the Verdani, reflecting the changing nature of water. The precise digit count remains unresolved.
 
+### 07 — Physical maturation
+
+All four peoples pass through familiar human-like stages of physical maturation, from childhood and adolescence to adulthood and old age. Their changing proportions, facial features, wrinkles, greying hair and reduced physical strength may accompany the elemental characteristics of aging. These visible signs need not arise through the same biological processes as in humans, nor occur uniformly in every individual.
+
+| People | Characteristic elemental signs of maturation and aging |
+| --- | --- |
+| Grimnir | Gradual mineral accumulation during growth; increasingly weathered mineral surfaces in old age. |
+| Verdani | Luminous, agile and fluid young forms; continued horn growth and increasing transparency with age. |
+| Rokur | Bright, unstable flames in youth, stable internal heat in adulthood, and quieter, deeper-burning flames in old age. |
+| Aevis | Developing atmospheric cohesion in youth; softer coloration and weakening resonance in old age. |
+
+These characteristics combine familiar visible aging with each people's elemental physiology. Exact lifespans, ages of maturity and the mechanisms behind particular signs remain open.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
