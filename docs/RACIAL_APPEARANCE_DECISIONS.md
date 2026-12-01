@@ -339,6 +339,12 @@ Verdani leg and foot anatomy extends the variation established in decision 06. F
 
 Verdani walk, run and balance naturally in accordance with their individual anatomy. Leg structure does not necessarily correspond to horn shape, ear shape or facial features.
 
+### 45 — Tails
+
+Tails are an optional anatomical characteristic of Verdani. Natural variations include short deer-like or goat-like tails, longer slender tails with soft organic textures, botanical formations resembling trailing leaves or vines, and translucent flowing water-like tails. Some individuals have no tail.
+
+Where present, tails are living extensions of their elemental anatomy, capable of natural movement and emotional expression. Their appearance need not correspond to other animal-like characteristics.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
