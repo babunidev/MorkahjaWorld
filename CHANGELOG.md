@@ -76,6 +76,8 @@ This file records changes to the repository and its project documentation. It is
 
 - Recorded approved decision 39 on Verdani anatomical variation, shared identifying characteristics and humanoid, faun-like and nature-inspired forms. ChatGPT (GPT-6.2). No existing lore or game content changed.
 
+- Recorded approved decision 40 on Verdani animal resemblance, including individual combinations of deer-, goat-, gazelle-, antelope- and sheep-like characteristics without separate subspecies or biological animal ancestry. ChatGPT (GPT-6.2). No existing lore or game content changed.
+
 ## 2026-11-28 — Racial appearance decision record
 
 - Added `docs/RACIAL_APPEARANCE_DECISIONS.md` for the ongoing creative review, recording the first two approved decisions: shared humanoid anatomy and adult height ranges. Preserved the direction for broad Verdani variation and linked the record from the decision index. ChatGPT (GPT-6.2). No existing lore or game content changed.
