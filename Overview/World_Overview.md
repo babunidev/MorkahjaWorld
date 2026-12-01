@@ -36,7 +36,7 @@ The [Divine Laws](../Pantheon/Divine_Laws.md) establish shared essence, the pass
 
 ### The Rokur
 
-The [Rokur](../Races/Rokur.md), known as the Embersworn, are beings of fire and ice manifested in towering humanoid form. With bodies of living flame shaped by will and discipline, they dwell in mountain citadels and hearth-lit halls. Masters of endurance and unity, they forge, endure, and thrive through communal strength and ritual firecraft rites.
+The [Rokur](../Races/Rokur.md), known as the Embersworn, are fire-born elemental beings manifested in towering humanoid form. With bodies of living flame shaped by will and discipline, they dwell in mountain citadels and hearth-lit halls. Masters of endurance and unity, they forge, endure, and thrive through communal strength and ritual firecraft rites.
 
 ### The Verdani
 
