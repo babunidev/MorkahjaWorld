@@ -193,6 +193,12 @@ Grimnir skin exhibits varied living mineral textures. Surfaces may be smooth and
 
 Mineral plates are part of the Grimnir's living anatomy rather than external armor. Joints and facial features remain sufficiently flexible for natural humanoid movement and expression.
 
+### 22 — Facial structure
+
+Grimnir characteristically possess broad faces, pronounced brows, strong jaws and substantial noses with sculpted mineral contours. Their lips and other facial features remain flexible and expressive despite their mineral composition. Natural mineral seams may follow facial contours, and small crystalline formations may emerge around the temples, cheekbones and forehead.
+
+Individual appearances range from smooth, statue-like surfaces to rugged, layered stone features. Their faces are recognizably living and expressive rather than resembling inanimate stone animated into motion.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
