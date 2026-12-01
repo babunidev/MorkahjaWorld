@@ -295,6 +295,12 @@ The visible intensity of a Rokur's elemental nature changes with their internal 
 
 Experienced Rokur can consciously regulate these manifestations through discipline, although strong emotions may challenge their control. Flamebreaking represents a dangerous loss of elemental containment rather than an ordinary emotional expression. These characteristics complement the established physiology and Flamebreaking tradition in [Rokur](../Races/Rokur.md).
 
+### 38 — Environmental adaptation
+
+Cold environments encourage stable elemental containment and natural thermal regulation in Rokur. Volcanic environments increase the need for conscious heat regulation, while temperate environments allow ordinary life without significant difficulties. Excessively hot environments increase the risk of thermal instability.
+
+Generations living under different environmental conditions may develop differences in flame intensity, surface coloration and natural thermal regulation. These adaptations never change their fundamental nature as beings of living fire. Cold remains an external environmental influence, consistent with decision 29.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
