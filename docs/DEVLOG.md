@@ -171,3 +171,5 @@ For cultural exchange, I accepted the general principle of shared materials and 
 For essential racial identity, I accepted a concise set of defining visual characteristics for each people, grounded in the preceding anatomical decisions. ChatGPT (GPT-6.2) recorded this as decision 60, preserving individual variation within those foundations.
 
 For permitted variation, I accepted extensive individual differences within each people's established anatomical and elemental boundaries. ChatGPT (GPT-6.2) recorded this as decision 61, without introducing additional restrictions.
+
+For anatomical exclusions, I confirmed the existing boundaries for all four peoples without adding unnecessary restrictions. ChatGPT (GPT-6.2) consolidated these under decision 62, preserving the individual variations already accepted.
