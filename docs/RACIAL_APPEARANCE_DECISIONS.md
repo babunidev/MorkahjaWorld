@@ -301,6 +301,14 @@ Cold environments encourage stable elemental containment and natural thermal reg
 
 Generations living under different environmental conditions may develop differences in flame intensity, surface coloration and natural thermal regulation. These adaptations never change their fundamental nature as beings of living fire. Cold remains an external environmental influence, consistent with decision 29.
 
+## Verdani
+
+### 39 — Anatomical variation
+
+Verdani possess broad anatomical diversity reflecting water, growth and living transformation. Their identifying characteristics include graceful humanoid anatomy formed from living elemental water, characteristic horns or antlers, natural variation in animal-like and botanical features, and subtle fluidity, translucency and organic growth patterns.
+
+Individual Verdani may range from almost entirely humanoid to distinctly faun-like or nature-inspired forms while remaining recognizable as the same people. These variations complement the shared anatomy and leg and foot characteristics established in decisions 01, 03 and 06. The precise boundaries of particular animal-like and botanical features remain open for subsequent decisions.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
