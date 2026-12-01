@@ -75,3 +75,5 @@ The race-specific review began with the Aevis. For their facial structure, I acc
 For Aevis ears, I accepted elongated, pointed ears as a defining anatomical characteristic, with individual variation in length, angle and pointedness. ChatGPT (GPT-6.2) recorded this as decision 12.
 
 For Aevis eyes, my direction was to bring their appearance closer to the nature of air, allowing varying material density from recognizable humanoid eyes to smoke-like, shimmering or entirely invisible forms. ChatGPT (GPT-6.2) combined this clarification with the accepted humanoid eye description and recorded it as decision 13. The mechanisms of sight and conscious control over these forms remain open.
+
+For Aevis hair, I retained the atmospheric variation in density, coloration and transparency, but established that it is always visible and moving. ChatGPT (GPT-6.2) recorded this distinction from their eyes as decision 14.
