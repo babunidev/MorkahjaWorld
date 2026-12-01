@@ -131,3 +131,5 @@ For Verdani animal resemblance, I accepted characteristics resembling deer, goat
 For Verdani horns and antlers, I accepted lifelong natural growth, diverse branching and curved forms, varied surface appearances and adornment without conscious reshaping of their fundamental structure. ChatGPT (GPT-6.2) recorded this as decision 41.
 
 For Verdani ears, I accepted humanoid, pointed, animal-like, botanical and translucent forms, including independent expressive movement in animal-like ears and variation independent of horn or antler type. ChatGPT (GPT-6.2) recorded this as decision 42.
+
+For Verdani facial structure, I accepted variation between nearly human faces and more pronounced animal-like features, with natural markings and translucent areas while preserving facial expression and speech. ChatGPT (GPT-6.2) recorded this as decision 43.
