@@ -173,6 +173,14 @@ The existing account of physical diversity within controlled subterranean enviro
 
 This decision develops the existing descriptions in [Aevis — Homeland and Environment](../Races/Aevis.md#homeland-and-environment), [Physiology and Nature](../Races/Aevis.md#physiology-and-nature), and [Internal Diversity](../Races/Aevis.md#internal-diversity). The precise conditions necessary for restorative rest, and the limits of surface exposure, remain open.
 
+## Grimnir
+
+### 19 — Body structure
+
+Grimnir possess naturally compact, powerful bodies composed of living stone, metal and crystal. Their characteristic physique includes broad torsos, substantial shoulders, thick limbs, pronounced joints and muscular contours expressed through mineral anatomy. Their bodies are dense and heavy relative to their height.
+
+Individual physiques range from relatively slender, sculpted forms to exceptionally broad, rugged forms. Even slender Grimnir retain a recognizable sense of mineral density and structural strength. These are characteristic tendencies rather than fixed requirements for every individual's proportions.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
