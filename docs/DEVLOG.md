@@ -173,3 +173,5 @@ For essential racial identity, I accepted a concise set of defining visual chara
 For permitted variation, I accepted extensive individual differences within each people's established anatomical and elemental boundaries. ChatGPT (GPT-6.2) recorded this as decision 61, without introducing additional restrictions.
 
 For anatomical exclusions, I confirmed the existing boundaries for all four peoples without adding unnecessary restrictions. ChatGPT (GPT-6.2) consolidated these under decision 62, preserving the individual variations already accepted.
+
+For elemental distinction, I accepted visual similarities between the four peoples without compromising their distinct elemental substances. ChatGPT (GPT-6.2) recorded this as decision 63.
