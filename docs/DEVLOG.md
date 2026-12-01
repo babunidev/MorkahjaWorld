@@ -79,3 +79,5 @@ For Aevis eyes, my direction was to bring their appearance closer to the nature 
 For Aevis hair, I retained the atmospheric variation in density, coloration and transparency, but established that it is always visible and moving. ChatGPT (GPT-6.2) recorded this distinction from their eyes as decision 14.
 
 For Aevis skin, I accepted atmospheric variation in coloration, density, transparency and surface movement while retaining a recognizable humanoid silhouette. ChatGPT (GPT-6.2) recorded this as decision 15.
+
+For Aevis atmospheric effects, my direction emphasizes crystalline airflow resonance, controlled air manipulation, structured wind around the face, luminous particulate shimmer and disciplined martial expression. For their anatomy, I ruled out wings. ChatGPT (GPT-6.2) consolidated these choices as decisions 16 and 17, leaving the precise environmental effects open.
