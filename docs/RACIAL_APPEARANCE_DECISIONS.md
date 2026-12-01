@@ -247,6 +247,12 @@ Ice is not a constituent of Rokur anatomy. The former fire-and-ice concept is re
 
 This decision confirms the account in [Rokur — Physiology and Nature](../Races/Rokur.md#physiology-and-nature) and supersedes incompatible older descriptions.
 
+### 30 — Skin structure
+
+Rokur skin varies according to the density and expression of their condensed elemental fire. Surfaces may be smooth and dark like obsidian, rugged like cooled lava or charcoal, fissured with glowing cracks revealing the fire beneath, intensely luminous, or smooth and human-like in appearance with warm coloration and subtle emberlight beneath the surface.
+
+These textures are manifestations of condensed fire rather than separate solid materials or living mineral plates. They remain consistent with the fire-only anatomy established in decision 29.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
