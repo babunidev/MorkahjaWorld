@@ -145,6 +145,14 @@ Aevis hair is always visible, though its atmospheric substance varies in density
 
 Natural coloration reflects the atmosphere, including silver, white, grey, blue, violet, storm-black and golden hues reminiscent of dawn. Their hair remains in gentle motion even in still surroundings, responding to emotion and atmospheric conditions. These variations are natural expressions of Aevis physiology.
 
+### 15 — Skin
+
+Aevis skin is living atmospheric matter, varying in density and transparency while maintaining a recognizable humanoid silhouette. Natural coloration includes pale blue, silver, grey, white, violet, storm-dark tones and soft dawn hues.
+
+Their skin is smooth, delicate and seemingly weightless in appearance, ranging from opaque, human-like surfaces to translucent atmospheric matter. Subtle currents and cloud-like patterns move beneath or across its surface. Certain areas, particularly the extremities, may become nearly transparent.
+
+These characteristics are intrinsic to the Aevis body rather than effects surrounding ordinary flesh.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
