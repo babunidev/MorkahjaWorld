@@ -85,3 +85,5 @@ For Aevis atmospheric effects, my direction emphasizes crystalline airflow reson
 For Aevis environmental adaptation, my direction was to emphasize controlled subterranean airflow rather than affinity with exposed skies. Their architecture is primarily excavated using precise air manipulation; atmospheric vibration moves heavy loads, and channels and pipes regulate airflow. They can travel on the surface in ordinary conditions but need a controlled environment for full rest. ChatGPT (GPT-6.2) compared these choices with the existing Aevis entry and recorded decision 18, retaining compatible subterranean variation and leaving exact environmental tolerances open.
 
 The Grimnir review began with their body structure. For their physique, I accepted compact, powerful mineral anatomy, with natural variation between relatively slender and exceptionally broad forms. ChatGPT (GPT-6.2) recorded the accepted interpretation as decision 19.
+
+For Grimnir mineral composition, I accepted a broad range of living stone, metallic and crystalline characteristics, with mixtures shaped by inheritance, nourishment and environment. ChatGPT (GPT-6.2) recorded this as decision 20.
