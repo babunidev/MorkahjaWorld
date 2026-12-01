@@ -163,3 +163,5 @@ For armor design, I accepted distinctive protective materials and forms suited t
 For jewelry and adornment, I accepted characteristic forms for each of the four peoples, with individual and cultural expression through materials, craftsmanship, devotion, family connections and achievements. ChatGPT (GPT-6.2) recorded this as decision 56, retaining cultural exchange rather than assigning exclusive racial styles.
 
 For body markings, I accepted characteristic forms suited to each people's elemental anatomy and materials, while distinguishing deliberate adornment from naturally occurring elemental patterns. ChatGPT (GPT-6.2) recorded this as decision 57, preserving decorative, spiritual, cultural and personal uses without assuming magical properties.
+
+For regional fashion, I accepted variation shaped by environment, occupation, available materials and local craftsmanship within each people's broader cultural aesthetics. ChatGPT (GPT-6.2) recorded this as decision 58, retaining the open geographical details of Evergrove's proposed coastline.
