@@ -253,6 +253,12 @@ Rokur skin varies according to the density and expression of their condensed ele
 
 These textures are manifestations of condensed fire rather than separate solid materials or living mineral plates. They remain consistent with the fire-only anatomy established in decision 29.
 
+### 31 — Body proportions
+
+Rokur characteristically have broad shoulders, strong muscular torsos, powerful proportionate limbs and defined muscular contours beneath their elemental surfaces. Their natural build tends toward athletic rather than excessively bulky proportions, with individual variation from slender to heavily muscular forms.
+
+Where Grimnir embody density and structural strength, Rokur embody physical power, vitality and dynamic movement. These tendencies complement the shared height ranges and body proportions established in decisions 02 and 03.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
