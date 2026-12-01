@@ -14,6 +14,8 @@ This file records changes to the repository and its project documentation. It is
 
 - Recorded approved decision 07 on human-like physical maturation and visible signs of aging combined with race-specific elemental changes. ChatGPT (GPT-6.2). Exact lifespans and aging mechanisms remain open; no existing lore or game content changed.
 
+- Recorded approved decision 08 on physical inheritance and recognizable family resemblance, including race-specific elemental traits. ChatGPT (GPT-6.2). Inheritance mechanisms remain open; no existing lore or game content changed.
+
 ## 2026-11-28 — Racial appearance decision record
 
 - Added `docs/RACIAL_APPEARANCE_DECISIONS.md` for the ongoing creative review, recording the first two approved decisions: shared humanoid anatomy and adult height ranges. Preserved the direction for broad Verdani variation and linked the record from the decision index. ChatGPT (GPT-6.2). No existing lore or game content changed.
