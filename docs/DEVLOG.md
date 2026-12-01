@@ -111,3 +111,5 @@ For Rokur skin structure, I accepted variation between smooth, rugged, fissured,
 For Rokur body proportions, I accepted athletic, powerful humanoid anatomy with broad shoulders, proportionate limbs and individual variation from slender to heavily muscular builds. ChatGPT (GPT-6.2) recorded this as decision 31, retaining the previously agreed height range.
 
 For Rokur hair, I accepted variations from conventional-looking condensed strands to visibly moving flames, including natural baldness, changes in luminosity and movement, and the styling of condensed hair. ChatGPT (GPT-6.2) recorded this as decision 32.
+
+For Rokur facial hair, I accepted conventional-looking condensed fire, ember-like strands, flowing flames, short stubble and naturally hairless faces, with grooming and heat-resistant adornments where appropriate. ChatGPT (GPT-6.2) recorded this as decision 33.
