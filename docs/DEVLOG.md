@@ -71,3 +71,5 @@ For conscious influence over appearance, I accepted distinct elemental forms of 
 For elemental manifestation, I accepted visible elemental characteristics as a natural part of everyday appearance, with stronger expression during emotion, exertion and magic. ChatGPT (GPT-6.2) recorded this as decision 10, completing the shared-anatomy portion of the review.
 
 The race-specific review began with the Aevis. For their facial structure, I accepted the refined, elongated and subtly angular features proposed by ChatGPT (GPT-6.2), while retaining familiar humanoid expressiveness and individual variation. ChatGPT recorded these as decision 11.
+
+For Aevis ears, I accepted elongated, pointed ears as a defining anatomical characteristic, with individual variation in length, angle and pointedness. ChatGPT (GPT-6.2) recorded this as decision 12.
