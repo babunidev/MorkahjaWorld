@@ -373,6 +373,12 @@ These formations are sustained by the individual's elemental nature rather than 
 
 Verdani express their connection to water through their living elemental substance rather than fish-like anatomy. Fins, scales, webbed extremities and gills are excluded from their natural anatomy. Previously approved water-like translucency, fluid hair, tails and aquatic vegetation-like formations remain valid. The earlier proposal for specialized aquatic anatomy was rejected and replaced by this confirmed boundary.
 
+### 51 — Physical transformation
+
+Verdani undergo gradual physical changes throughout their lives, reflecting their elemental connection to growth. Horns and antlers continue developing; skin coloration and transparency may change; botanical formations may emerge, mature, wither and regrow; hair may develop different organic characteristics; and natural markings may become more pronounced or fade. Older individuals may become increasingly translucent and reflective.
+
+Their fundamental anatomy remains stable. These transformations occur through natural development rather than conscious shapeshifting, consistent with decisions 07 and 09.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
