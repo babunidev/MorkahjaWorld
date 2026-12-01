@@ -283,6 +283,12 @@ Rokur possess individual flame coloration influenced by inheritance, elemental c
 
 Color alone does not determine personality, magical strength or social standing.
 
+### 36 — Ember veins
+
+Ember veins are visible expressions of the thermal currents circulating throughout a Rokur's body. They follow anatomical and muscular contours and frequently appear along the arms, chest, neck, face and hands. Their appearance ranges from fine luminous lines to broader glowing fissures, and they may be barely visible or entirely concealed beneath condensed surfaces.
+
+Their luminosity intensifies during emotional excitement, physical exertion and magical activity, and may diminish during rest, exhaustion or grief. Patterns are individual, much like fingerprints. Ember veins are natural anatomical features rather than injuries, tattoos or decorative markings.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
