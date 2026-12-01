@@ -405,6 +405,12 @@ Clothing materials reflect the elemental physiology and craftsmanship of each pe
 
 All four peoples may trade and incorporate materials from other cultures, provided these are compatible with their elemental physiology. These material preferences are characteristic tendencies rather than exclusive requirements.
 
+### 54 — Everyday clothing
+
+Aevis characteristically wear elegant layered robes, flowing sleeves, fitted undergarments, delicate embroidery and precisely arranged fabric. Grimnir favor structured tunics, broad belts, sturdy trousers, practical work garments and finely crafted metallic fastenings. Rokur favor fitted garments, reinforced leather, layered wraps, sleeveless tunics and heat-resistant cloaks. Verdani favor flowing robes, lightweight wraps, loose trousers, embroidered organic patterns and garments accommodating horns and hooves.
+
+Everyday clothing reflects occupation, social circumstances, regional traditions and personal taste rather than following a rigid racial uniform.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
