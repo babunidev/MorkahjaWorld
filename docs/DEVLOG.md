@@ -65,3 +65,5 @@ For the Verdani, I clarified that goat-like legs and hooves are characteristic, 
 For physical maturation, I accepted familiar human-like life stages and visible signs of aging alongside each people's elemental development. ChatGPT (GPT-6.2) recorded this as decision 07, without assigning lifespans or changing established reproductive and elemental physiology.
 
 For physical inheritance, I accepted recognizable family resemblance across all four peoples, including inherited elemental characteristics and room for individual variation. ChatGPT (GPT-6.2) recorded the accepted interpretation as decision 08, leaving the underlying mechanisms open.
+
+For conscious influence over appearance, I accepted distinct elemental forms of bodily control without unrestricted shapeshifting. ChatGPT (GPT-6.2) recorded the accepted interpretation as decision 09, preserving growth, aging and environmental adaptation as the usual sources of permanent anatomical change.
