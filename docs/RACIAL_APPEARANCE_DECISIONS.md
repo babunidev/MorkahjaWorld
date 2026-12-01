@@ -309,6 +309,12 @@ Verdani possess broad anatomical diversity reflecting water, growth and living t
 
 Individual Verdani may range from almost entirely humanoid to distinctly faun-like or nature-inspired forms while remaining recognizable as the same people. These variations complement the shared anatomy and leg and foot characteristics established in decisions 01, 03 and 06. The precise boundaries of particular animal-like and botanical features remain open for subsequent decisions.
 
+### 40 — Animal resemblance
+
+Verdani may exhibit anatomical characteristics resembling deer, goats, gazelles, antelopes and sheep. These include branching antlers, elongated ears and delicate facial contours; curved horns, pronounced facial features and sturdy hooves; slender proportions and elongated horns; spiral horns and refined angular features; and rounded curling horns with softer facial contours.
+
+Characteristics resembling different animals may coexist within one individual without establishing separate subspecies. Animal resemblance is an expression of elemental growth rather than biological animal ancestry.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
