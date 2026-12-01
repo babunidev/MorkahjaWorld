@@ -205,6 +205,12 @@ Grimnir eyes resemble cut or sanded gemstones and have no irises. Their surfaces
 
 The gemstone-like appearance is intrinsic to their living mineral anatomy. The presence of pupils and the precise mechanism of sight remain open.
 
+### 24 — Hair and beards
+
+Grimnir hair and facial hair consist of living mineral fibers rather than organic hair. Their natural appearance ranges from fine metallic strands resembling conventional hair to thick, flexible mineral fibers, layered crystalline strands and sculpted formations resembling carved stone. Some individuals are naturally bald.
+
+Hair and beards can be braided, shaped, polished and adorned through [Living Stone Adornment](../Magic/Grimnir_Arts.md#living-stone-adornment), expressing individual identity within the natural properties of their mineral anatomy.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
