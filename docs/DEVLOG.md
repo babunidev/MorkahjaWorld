@@ -139,3 +139,5 @@ For Verdani legs and feet, I accepted further detail on faun-like, humanoid and 
 For Verdani tails, I accepted optional animal-like, botanical and water-like forms, with natural movement and expression independent of other animal-like characteristics. ChatGPT (GPT-6.2) recorded this as decision 45.
 
 For Verdani skin, I accepted diverse natural coloration, organic textures, variable translucency, markings, subtle luminosity and fluid surface movement. ChatGPT (GPT-6.2) recorded this as decision 46, preserving individual variation through inheritance, maturation and environmental influence.
+
+For Verdani hair, I accepted conventional-looking, botanical, aquatic, fluid and floral manifestations, including mixed forms, natural coloration and personal styling. ChatGPT (GPT-6.2) recorded this as decision 47.
