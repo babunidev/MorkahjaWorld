@@ -466,6 +466,10 @@ The established anatomical boundaries are consolidated as follows: Aevis have no
 
 These exclusions are sufficient without introducing further restrictions.
 
+### 63 — Elemental distinction
+
+Visual similarities between the four peoples are permitted, but their fundamental elemental substance remains distinct: Aevis are atmospheric matter, Grimnir are living mineral matter, Rokur are condensed elemental fire, and Verdani are living elemental water. Shared colors, textures and silhouettes never override these fundamental identities or the established anatomical boundaries.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
