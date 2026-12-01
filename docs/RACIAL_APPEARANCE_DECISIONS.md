@@ -119,6 +119,14 @@ Elemental characteristics are intrinsic to the ordinary appearance of all four p
 
 These characteristics describe typical appearances within each people's natural variation. Their precise intensity and expression remain subjects of the race-specific review.
 
+## Aevis
+
+### 11 — Facial structure
+
+Aevis characteristically have high, defined cheekbones, slender and slightly elongated faces, narrow straight noses, almond-shaped eyes, delicate lips and smooth facial contours. Their features have a subtle angularity without appearing skeletal.
+
+Their faces retain a familiar humanoid expressiveness alongside their airy elegance. These characteristics are natural tendencies rather than fixed facial templates, allowing for individual differences in appearance and expression.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
