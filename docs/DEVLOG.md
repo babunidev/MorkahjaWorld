@@ -107,3 +107,5 @@ For Grimnir aging, I accepted the progression from finer juvenile mineral format
 For the Rokur, my decision was to reaffirm their nature as living fire, with a Heartfire core, condensed flame anatomy, volcanic-looking surfaces and thermal currents. The old fire-and-ice anatomy was already retired and must not return in current descriptions or artwork. ChatGPT (GPT-6.2) recorded decision 29 and corrected the incompatible world overview. The cold homeland remains a thermal counterbalance. Existing historical commits are retained; legacy artwork requires separate review.
 
 For Rokur skin structure, I accepted variation between smooth, rugged, fissured, radiant and human-like surfaces, all formed from condensed fire rather than literal minerals. ChatGPT (GPT-6.2) recorded this as decision 30.
+
+For Rokur body proportions, I accepted athletic, powerful humanoid anatomy with broad shoulders, proportionate limbs and individual variation from slender to heavily muscular builds. ChatGPT (GPT-6.2) recorded this as decision 31, retaining the previously agreed height range.
