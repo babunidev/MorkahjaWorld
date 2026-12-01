@@ -357,6 +357,12 @@ Verdani hair manifests through diverse expressions of water and living growth. I
 
 Natural coloration includes greens, blues, earthy browns, silver, ivory and seasonal hues. Hair can be cut, braided, styled and adorned, while its elemental characteristics develop naturally.
 
+### 48 — Eyes
+
+Verdani eyes reflect their connection to water, growth and spirit. Their appearance may include humanoid eyes with recognizable irises and round pupils, animal-like eyes with horizontal or elongated pupils, translucent eyes resembling clear or colored water, entirely luminous eyes without distinguishable pupils, and reflective surfaces resembling still pools of water. Internal patterns may resemble ripples, organic fibers or leaf veins.
+
+Natural colors include emerald, jade, turquoise, sapphire, amber, earthy brown and silver. Luminosity and internal movement may respond to emotions, vitality and magical activity.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
