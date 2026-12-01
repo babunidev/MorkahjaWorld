@@ -93,6 +93,19 @@ Children of all four peoples inherit recognizable physical characteristics from 
 
 Examples of race-specific inherited traits include mineral characteristics among the Grimnir, horn shapes among the Verdani, flame coloration among the Rokur, and atmospheric hues among the Aevis. Inheritance creates family resemblance without determining every aspect of an individual's appearance. The precise mechanisms of inheritance remain open.
 
+### 09 — Physical variation and control
+
+Individuals may consciously influence certain aspects of their elemental appearance within the limits of their natural physical form. This does not constitute unrestricted shapeshifting.
+
+| People | Conscious influence and limits |
+| --- | --- |
+| Grimnir | Can deliberately refine their mineral surfaces through [Living Stone Adornment](../Magic/Grimnir_Arts.md#living-stone-adornment). |
+| Verdani | Experience considerable natural variation through growth but cannot freely reshape themselves. |
+| Rokur | Can regulate their flame, luminosity and heat but cannot fundamentally alter their anatomy through such regulation. |
+| Aevis | Can influence atmospheric density, coloration and bodily cohesion within their natural physical form. |
+
+Permanent anatomical changes generally arise through growth, aging and environmental adaptation rather than voluntary shapeshifting. The precise limits of each form of conscious influence remain open.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
