@@ -66,6 +66,8 @@ This file records changes to the repository and its project documentation. It is
 
 - Recorded approved decision 34 on Rokur eyes, including variable pupils, internal flame patterns and luminosity. ChatGPT (GPT-6.2). No existing lore or game content changed.
 
+- Recorded approved decision 35 on Rokur flame coloration, individual variation and coexistence of multiple hues, without color-based determination of personality, magical strength or social standing. ChatGPT (GPT-6.2). No existing lore or game content changed.
+
 ## 2026-11-28 — Racial appearance decision record
 
 - Added `docs/RACIAL_APPEARANCE_DECISIONS.md` for the ongoing creative review, recording the first two approved decisions: shared humanoid anatomy and adult height ranges. Preserved the direction for broad Verdani variation and linked the record from the decision index. ChatGPT (GPT-6.2). No existing lore or game content changed.
