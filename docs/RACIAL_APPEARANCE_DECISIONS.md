@@ -379,6 +379,24 @@ Verdani undergo gradual physical changes throughout their lives, reflecting thei
 
 Their fundamental anatomy remains stable. These transformations occur through natural development rather than conscious shapeshifting, consistent with decisions 07 and 09.
 
+### 52 — Regional adaptation
+
+All Verdani originate from Evergrove, a desert homeland transformed through hydromancy and cultivated oasis hubs. Regional diversity emerges from differing oasis ecosystems and the transition toward neighboring lands, rather than independent racial origins in unrelated biomes. Verdani may travel and reside elsewhere without changing this shared origin.
+
+The current [world map data](https://github.com/babunidev/Morkahja/blob/main/client/src/ui/game/worldMap/worldMapData.ts) places Evergrove southeast of the central lands, with the Desert of Ohgar to the west, Eldertree Forest and Rotwood toward the northwest, and Karrhu toward the north. These are relative positions, not confirmed shared borders. A southeastern ocean coastline is an author-permitted geographical possibility, not an existing mapped coastline.
+
+**Selected regional appearance proposals (AI elaboration under the creative's direction):**
+
+| Oasis environment | Possible visual tendencies |
+| --- | --- |
+| Central Evergrove | Jade and emerald tones, flowering hair, balanced horn formations and delicate organic markings. |
+| Western saltlands — Saltline | Ochre, amber, ivory and pale earthy tones, compact horns, reduced botanical growth and fine salt-like surface patterns. |
+| Northwestern woodland margins — Verdant Basin | Deep greens, branching antlers, abundant leaves, bark-like textures and floral formations. |
+| Northern wetland margins | Moss-green and olive tones, darker organic markings, trailing vegetation and greater translucency. |
+| Southeastern coastal oases — Tideborn | Turquoise, pearl and sea-green tones, polished curved horns, fluid hair and reflective translucent skin. |
+
+These proposals build on the established Evergrove, Saltline, Verdant Basin and Tideborn communities in [Verdani](../Races/Verdani.md#internal-diversity). Their particular regional placements and appearance tendencies are proposed rather than fixed canon. The wetland-margin environment and southeastern coastal oases are proposed ecological developments, not newly established named regions. All variations preserve individual diversity, terrestrial humanoid anatomy and the anatomical exclusions in decision 50. No distinct subspecies are implied.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
