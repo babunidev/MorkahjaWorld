@@ -143,3 +143,5 @@ For Verdani skin, I accepted diverse natural coloration, organic textures, varia
 For Verdani hair, I accepted conventional-looking, botanical, aquatic, fluid and floral manifestations, including mixed forms, natural coloration and personal styling. ChatGPT (GPT-6.2) recorded this as decision 47.
 
 For Verdani eyes, I accepted humanoid, animal-like, translucent, luminous and reflective forms, with natural coloration, organic internal patterns and responses to emotional and elemental states. ChatGPT (GPT-6.2) recorded this as decision 48.
+
+For Verdani living vegetation, I accepted optional naturally developed blossoms, leaves, moss-like formations, vines and aquatic growth, including seasonal variation. ChatGPT (GPT-6.2) recorded this as decision 49, distinguishing living elemental anatomy from external botanical adornments.
