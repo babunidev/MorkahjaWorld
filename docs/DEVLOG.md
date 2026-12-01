@@ -93,3 +93,5 @@ For Grimnir skin structure, I accepted smooth, layered, rugged, crystalline and 
 For Grimnir facial structure, I accepted the proposed combination of substantial humanoid features, living mineral contours, natural seams and optional crystalline growths. ChatGPT (GPT-6.2) recorded this as decision 22, preserving individual variation and natural facial expression.
 
 For Grimnir eyes, my decision was to exclude irises and establish a gemstone-like appearance, with variations in faceting, polish, patterns, matte surfaces and luminosity. ChatGPT (GPT-6.2) recorded this as decision 23, without assuming that all eyes glow or defining the mechanism of sight.
+
+For Grimnir hair and beards, I accepted living mineral fibers with varied metallic, crystalline and sculpted appearances, including natural baldness and personal styling through Living Stone Adornment. ChatGPT (GPT-6.2) recorded this as decision 24.
