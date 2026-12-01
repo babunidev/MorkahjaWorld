@@ -127,3 +127,5 @@ For Rokur environmental adaptation, I accepted the influence of cold, temperate,
 For Verdani anatomical variation, I accepted a broad range of humanoid, faun-like and nature-inspired forms, united by living elemental water, characteristic horns or antlers and organic fluidity. ChatGPT (GPT-6.2) recorded this as decision 39, leaving the boundaries of individual animal-like and botanical features for the remaining appearance decisions.
 
 For Verdani animal resemblance, I accepted characteristics resembling deer, goats, gazelles, antelopes and sheep, with individual combinations rather than separate animal-based subspecies. ChatGPT (GPT-6.2) recorded this as decision 40, distinguishing elemental growth from animal ancestry.
+
+For Verdani horns and antlers, I accepted lifelong natural growth, diverse branching and curved forms, varied surface appearances and adornment without conscious reshaping of their fundamental structure. ChatGPT (GPT-6.2) recorded this as decision 41.
