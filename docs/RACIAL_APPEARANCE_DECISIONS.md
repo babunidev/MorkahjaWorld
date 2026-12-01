@@ -351,6 +351,12 @@ Verdani skin reflects the diversity of water and living growth. Natural colorati
 
 Natural markings may resemble leaf veins, ripples, dappled sunlight or animal markings. Subtle luminosity may originate from their elemental substance, while gentle ripples and shifting reflections may move across their surfaces. Several characteristics may coexist within one individual, developing naturally through inheritance, maturation and environmental influence.
 
+### 47 — Hair
+
+Verdani hair manifests through diverse expressions of water and living growth. It may resemble fine, silky or thick conventional humanoid hair; leaves, grasses, vines or delicate roots; flowing underwater vegetation; or translucent strands of gently flowing water. Naturally developed blossoms and buds may occur within the hair, and conventional, botanical and fluid forms may coexist.
+
+Natural coloration includes greens, blues, earthy browns, silver, ivory and seasonal hues. Hair can be cut, braided, styled and adorned, while its elemental characteristics develop naturally.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
