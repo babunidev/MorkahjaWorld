@@ -345,6 +345,12 @@ Tails are an optional anatomical characteristic of Verdani. Natural variations i
 
 Where present, tails are living extensions of their elemental anatomy, capable of natural movement and emotional expression. Their appearance need not correspond to other animal-like characteristics.
 
+### 46 — Skin
+
+Verdani skin reflects the diversity of water and living growth. Natural coloration includes jade, emerald, turquoise, pale blue, earthy brown, moss-green, ivory and natural humanoid tones. Surface textures may be smooth, silky, finely furred, bark-like or leaf-like. Skin ranges from opaque to translucent, sometimes revealing internal water currents.
+
+Natural markings may resemble leaf veins, ripples, dappled sunlight or animal markings. Subtle luminosity may originate from their elemental substance, while gentle ripples and shifting reflections may move across their surfaces. Several characteristics may coexist within one individual, developing naturally through inheritance, maturation and environmental influence.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
