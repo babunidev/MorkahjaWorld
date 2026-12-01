@@ -139,6 +139,12 @@ Where their eyes take a more conventional humanoid form, they are typically almo
 
 The presence of clearly visible irises and pupils is therefore not a universal Aevis feature. The precise mechanisms of sight in less tangible forms and whether individuals can consciously move between these appearances remain open.
 
+### 14 — Hair
+
+Aevis hair is always visible, though its atmospheric substance varies in density and transparency. It may resemble fine, silky strands when dense, flowing wisps of cloud, mist or smoke when diffuse, or translucent and transparent currents of air whose movement remains perceptible. Unlike their eyes, their hair does not become entirely invisible.
+
+Natural coloration reflects the atmosphere, including silver, white, grey, blue, violet, storm-black and golden hues reminiscent of dawn. Their hair remains in gentle motion even in still surroundings, responding to emotion and atmospheric conditions. These variations are natural expressions of Aevis physiology.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
