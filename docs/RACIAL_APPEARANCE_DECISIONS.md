@@ -333,6 +333,12 @@ Verdani faces retain humanoid expressiveness while allowing considerable natural
 
 Even individuals with pronounced animal-like features retain expressive lips, recognizable facial gestures and the ability to speak naturally.
 
+### 44 — Legs and feet
+
+Verdani leg and foot anatomy extends the variation established in decision 06. Faun-like forms possess elongated lower legs, raised heels and cloven hooves; humanoid forms possess conventional leg structure and articulated toes. Intermediate forms may have humanoid proportions ending in hooves or hoof-like toes. Surface textures may resemble bark, fine fur or translucent water.
+
+Verdani walk, run and balance naturally in accordance with their individual anatomy. Leg structure does not necessarily correspond to horn shape, ear shape or facial features.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
