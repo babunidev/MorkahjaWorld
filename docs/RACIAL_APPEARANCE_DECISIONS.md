@@ -87,6 +87,12 @@ All four peoples pass through familiar human-like stages of physical maturation,
 
 These characteristics combine familiar visible aging with each people's elemental physiology. Exact lifespans, ages of maturity and the mechanisms behind particular signs remain open.
 
+### 08 — Physical inheritance
+
+Children of all four peoples inherit recognizable physical characteristics from their parents, despite differences in elemental reproduction. Inherited traits may include facial structure, coloration, physique and elemental patterns, while each child develops an individual appearance.
+
+Examples of race-specific inherited traits include mineral characteristics among the Grimnir, horn shapes among the Verdani, flame coloration among the Rokur, and atmospheric hues among the Aevis. Inheritance creates family resemblance without determining every aspect of an individual's appearance. The precise mechanisms of inheritance remain open.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
