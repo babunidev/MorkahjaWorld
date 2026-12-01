@@ -149,3 +149,5 @@ For Verdani living vegetation, I accepted optional naturally developed blossoms,
 For Verdani aquatic characteristics, I rejected the proposed extension into specialized aquatic anatomy. ChatGPT (GPT-6.2) recorded the rejection under decision 50, preserving previously accepted elemental features and leaving the precise anatomical boundary open.
 
 For the revised Verdani aquatic boundary, I confirmed that their affinity with water is expressed through their elemental substance rather than fish-like anatomy. ChatGPT (GPT-6.2) finalized decision 50, excluding fins, scales, webbed extremities and gills while retaining the approved water-like and botanical features.
+
+For Verdani physical transformation, I accepted gradual lifelong changes in horns, skin, hair, markings and botanical formations while preserving fundamental anatomy. ChatGPT (GPT-6.2) recorded this as decision 51, distinguishing natural development from conscious shapeshifting.
