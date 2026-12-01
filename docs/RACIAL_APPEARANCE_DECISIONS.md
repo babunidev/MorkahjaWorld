@@ -131,6 +131,14 @@ Their faces retain a familiar humanoid expressiveness alongside their airy elega
 
 Elongated, pointed ears are a defining anatomical characteristic of the Aevis. Their ears taper naturally, tend to extend slightly upward or backward, and have delicate, smooth contours. Length, angle and pointedness vary between individuals. They are more pronounced than human ears without becoming excessively large.
 
+### 13 — Eyes
+
+Aevis eyes reflect the varying density of their atmospheric substance. Their appearance can range from clearly defined humanoid eyes to diffuse, smoke-like forms, nearly transparent eyes resembling the shimmering air above a hot desert, or eyes that are entirely invisible.
+
+Where their eyes take a more conventional humanoid form, they are typically almond-shaped, with discernible pupils and softly luminous irises in atmospheric hues such as silver, pale blue, grey, violet and occasionally the gold of dawn. Their coloration and luminosity may respond to emotion, atmospheric conditions and magical activity.
+
+The presence of clearly visible irises and pupils is therefore not a universal Aevis feature. The precise mechanisms of sight in less tangible forms and whether individuals can consciously move between these appearances remain open.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
