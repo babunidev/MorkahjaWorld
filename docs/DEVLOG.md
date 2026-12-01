@@ -167,3 +167,5 @@ For body markings, I accepted characteristic forms suited to each people's eleme
 For regional fashion, I accepted variation shaped by environment, occupation, available materials and local craftsmanship within each people's broader cultural aesthetics. ChatGPT (GPT-6.2) recorded this as decision 58, retaining the open geographical details of Evergrove's proposed coastline.
 
 For cultural exchange, I accepted the general principle of shared materials and artistic influences, while noting that the discussion was becoming more detailed than necessary. ChatGPT (GPT-6.2) recorded this as decision 59, retaining established cultural identities without turning illustrative examples into fixed traditions.
+
+For essential racial identity, I accepted a concise set of defining visual characteristics for each people, grounded in the preceding anatomical decisions. ChatGPT (GPT-6.2) recorded this as decision 60, preserving individual variation within those foundations.
