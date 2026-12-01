@@ -129,3 +129,5 @@ For Verdani anatomical variation, I accepted a broad range of humanoid, faun-lik
 For Verdani animal resemblance, I accepted characteristics resembling deer, goats, gazelles, antelopes and sheep, with individual combinations rather than separate animal-based subspecies. ChatGPT (GPT-6.2) recorded this as decision 40, distinguishing elemental growth from animal ancestry.
 
 For Verdani horns and antlers, I accepted lifelong natural growth, diverse branching and curved forms, varied surface appearances and adornment without conscious reshaping of their fundamental structure. ChatGPT (GPT-6.2) recorded this as decision 41.
+
+For Verdani ears, I accepted humanoid, pointed, animal-like, botanical and translucent forms, including independent expressive movement in animal-like ears and variation independent of horn or antler type. ChatGPT (GPT-6.2) recorded this as decision 42.
