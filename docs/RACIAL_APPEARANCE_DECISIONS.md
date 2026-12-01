@@ -441,6 +441,21 @@ The four peoples exchange clothing, materials, adornments, craftsmanship and art
 
 The creative accepted this general principle while expressing concern about extending the topic too far. Specific cross-cultural craft combinations remain illustrative examples rather than required traditions or newly established lore.
 
+## Final visual boundaries
+
+### 60 — Essential racial identity
+
+The primary visual identifiers of each people are:
+
+| People | Defining characteristics |
+| --- | --- |
+| Aevis | Atmospheric substance, elongated proportions and pointed ears. |
+| Grimnir | Living minerals, compact physique and gemstone eyes. |
+| Rokur | Condensed fire, athletic physique and internal emberlight. |
+| Verdani | Living water, horns or antlers and graceful organic anatomy. |
+
+Individual variation remains extensive within these foundations. These identifiers describe the characteristic visual identity of each people without overriding previously approved anatomical variation.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
