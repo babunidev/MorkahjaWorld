@@ -100,6 +100,8 @@ This file records changes to the repository and its project documentation. It is
 
 - Finalized approved decision 50 excluding fins, scales, webbed extremities and gills from Verdani anatomy while preserving previously approved elemental expressions. ChatGPT (GPT-6.2). No existing lore or game content changed.
 
+- Recorded approved decision 51 on Verdani lifelong physical development, organic growth and changes in translucency without conscious shapeshifting. ChatGPT (GPT-6.2). No existing lore or game content changed.
+
 ## 2026-11-28 — Racial appearance decision record
 
 - Added `docs/RACIAL_APPEARANCE_DECISIONS.md` for the ongoing creative review, recording the first two approved decisions: shared humanoid anatomy and adult height ranges. Preserved the direction for broad Verdani variation and linked the record from the decision index. ChatGPT (GPT-6.2). No existing lore or game content changed.
