@@ -456,6 +456,10 @@ The primary visual identifiers of each people are:
 
 Individual variation remains extensive within these foundations. These identifiers describe the characteristic visual identity of each people without overriding previously approved anatomical variation.
 
+### 61 — Permitted variation
+
+Individual appearances may vary extensively in coloration, proportions, textures and elemental expression, provided they remain consistent with the fundamental anatomy and established boundaries of their people. Rigid racial templates and unnecessary restrictions on individual appearance are avoided.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
