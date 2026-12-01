@@ -54,6 +54,8 @@ This file records changes to the repository and its project documentation. It is
 
 - Recorded approved decision 28 on Grimnir maturation, mineral weathering and accumulated traces of personal history, without requiring lifelong increases in height. ChatGPT (GPT-6.2). No existing lore or game content changed.
 
+- Recorded approved decision 29: Rokur are living condensed fire, with volcanic-looking surfaces rather than literal stone or ice. Corrected the retired dual-element description in `Overview/World_Overview.md`; preserved the cold homeland and external thermal regulation. ChatGPT (GPT-6.2). Legacy artwork was not changed.
+
 ## 2026-11-28 — Racial appearance decision record
 
 - Added `docs/RACIAL_APPEARANCE_DECISIONS.md` for the ongoing creative review, recording the first two approved decisions: shared humanoid anatomy and adult height ranges. Preserved the direction for broad Verdani variation and linked the record from the decision index. ChatGPT (GPT-6.2). No existing lore or game content changed.
