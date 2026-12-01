@@ -369,6 +369,10 @@ Living vegetation may naturally develop as part of Verdani anatomy. It may take 
 
 These formations are sustained by the individual's elemental nature rather than functioning as independent plants. Some Verdani possess no visible vegetation. Naturally developed vegetation remains distinct from externally worn flowers, vines and botanical ornaments.
 
+### 50 — Aquatic characteristics (proposal rejected; boundaries open)
+
+The proposed extension of Verdani anatomy to include aquatic adaptations such as fins, webbing, scale-like patterns and specialized membranes was rejected. It must not be treated as approved racial anatomy. The rejection does not revoke previously approved water-like translucency, fluid strands, tails or aquatic vegetation-like formations. The precise boundary between these established elemental expressions and additional aquatic anatomy remains to be clarified.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
