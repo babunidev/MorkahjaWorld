@@ -117,3 +117,5 @@ For Rokur facial hair, I accepted conventional-looking condensed fire, ember-lik
 For Rokur eyes, I accepted variation between recognizable humanoid eyes, fully luminous forms, moving ember patterns and dim coal-like appearances, with brightness responding to emotional and physical states. ChatGPT (GPT-6.2) recorded this as decision 34.
 
 For Rokur flame coloration, I accepted a range from crimson, orange and golden hues to white, blue and violet, with multiple colors possible within one individual. ChatGPT (GPT-6.2) recorded this as decision 35, without assigning personality, magical strength or social standing to flame color alone.
+
+For Rokur ember veins, I accepted individual patterns following anatomical contours, varying in prominence and luminosity with emotional and physical states. ChatGPT (GPT-6.2) recorded this as decision 36, distinguishing natural thermal currents from wounds and decorative markings.
