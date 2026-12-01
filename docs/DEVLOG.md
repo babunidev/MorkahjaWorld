@@ -63,3 +63,5 @@ The review returned to external anatomy, with characteristic hand and foot propo
 For the Verdani, I clarified that goat-like legs and hooves are characteristic, while natural variation extends to human-like legs and feet. Their water-born nature allows this diversity. ChatGPT (GPT-6.2) updated decision 06 without settling digit counts or the mechanisms behind the variation.
 
 For physical maturation, I accepted familiar human-like life stages and visible signs of aging alongside each people's elemental development. ChatGPT (GPT-6.2) recorded this as decision 07, without assigning lifespans or changing established reproductive and elemental physiology.
+
+For physical inheritance, I accepted recognizable family resemblance across all four peoples, including inherited elemental characteristics and room for individual variation. ChatGPT (GPT-6.2) recorded the accepted interpretation as decision 08, leaving the underlying mechanisms open.
