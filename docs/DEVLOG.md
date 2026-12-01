@@ -61,3 +61,5 @@ The appearance review also brought the four peoples' nourishment into focus. Rat
 The review returned to external anatomy, with characteristic hand and foot proportions recorded as decision 06. ChatGPT (GPT-6.2) documented the accepted general description without settling digit counts or the possibility of Verdani hooves.
 
 For the Verdani, I clarified that goat-like legs and hooves are characteristic, while natural variation extends to human-like legs and feet. Their water-born nature allows this diversity. ChatGPT (GPT-6.2) updated decision 06 without settling digit counts or the mechanisms behind the variation.
+
+For physical maturation, I accepted familiar human-like life stages and visible signs of aging alongside each people's elemental development. ChatGPT (GPT-6.2) recorded this as decision 07, without assigning lifespans or changing established reproductive and elemental physiology.
