@@ -68,11 +68,11 @@ The four peoples retain a fundamentally humanoid foundation, with characteristic
 | People | Hands | Feet |
 | --- | --- | --- |
 | Grimnir | Broad hands, thick fingers. | Wide, sturdy feet. |
-| Verdani | Small hands, slender fingers. | Small, delicate feet. |
+| Verdani | Small hands, slender fingers. | Typically hooves and goat-like legs, with natural variation extending to human-like legs and feet. |
 | Rokur | Strong, muscular hands. | Robust, proportionate feet. |
 | Aevis | Long, slender fingers. | Elongated, narrow feet. |
 
-The precise digit count and whether Verdani may naturally possess hooves or other animal-like foot structures remain unresolved; the response accepted the general description without explicitly selecting between those alternatives.
+Verdani typically possess goat-like, faun-like legs ending in hooves. Some individuals instead have human-like legs and feet. Both forms, and variations between them, belong to the natural anatomical diversity of the Verdani, reflecting the changing nature of water. The precise digit count remains unresolved.
 
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
