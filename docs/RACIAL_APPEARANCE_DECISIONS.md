@@ -277,6 +277,12 @@ Rokur eyes are concentrated manifestations of their internal fire. Their appeara
 
 Brightness may vary with emotional intensity, exhaustion and magical exertion. Unlike the gemstone-like eyes of the Grimnir, Rokur eyes express warmth, movement and combustion.
 
+### 35 — Flame coloration
+
+Rokur possess individual flame coloration influenced by inheritance, elemental composition and internal conditions. Natural expressions include crimson smoldering embers, orange living flame, warm golden amber, bright yellow, intensely luminous white, concentrated blue flame and unusual violet flame. Multiple colors may coexist within one individual, particularly across the eyes, hair and glowing fissures.
+
+Color alone does not determine personality, magical strength or social standing.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
