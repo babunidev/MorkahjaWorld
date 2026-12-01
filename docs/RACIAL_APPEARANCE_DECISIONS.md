@@ -181,6 +181,12 @@ Grimnir possess naturally compact, powerful bodies composed of living stone, met
 
 Individual physiques range from relatively slender, sculpted forms to exceptionally broad, rugged forms. Even slender Grimnir retain a recognizable sense of mineral density and structural strength. These are characteristic tendencies rather than fixed requirements for every individual's proportions.
 
+### 20 — Mineral composition
+
+Grimnir bodies naturally consist of varied combinations of living elemental stone, metal and crystal. Stone may resemble granite, basalt, marble, slate and other mineral formations; metallic characteristics may resemble iron, copper, bronze or silver; crystalline components may resemble quartz, gemstones and translucent crystal formations.
+
+Several materials can coexist within a single individual, forming layers, veins and deposits. Mineral composition is influenced by inheritance, nourishment and environmental conditions. These materials are living elemental substances, rather than ordinary inanimate minerals. No single mineral composition is required across the entire people.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
