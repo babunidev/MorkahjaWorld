@@ -57,3 +57,5 @@ For facial anatomy, I accepted the characteristic facial structures proposed by 
 ## 1 December 2026 — Food and elemental nourishment
 
 The appearance review also brought the four peoples' nourishment into focus. Rather than have them subsist on their elements alone, my direction is that they eat familiar foods enriched according to their elemental physiology: minerals for the Grimnir, nourishing aromas for the Aevis, smoke, spices and fire for the Rokur, and different waters for the Verdani. ChatGPT (GPT-6.2) compared this direction with existing culinary lore and game content and wrote the consolidated entry in the [racial decision record](RACIAL_APPEARANCE_DECISIONS.md#additional-decision--food-and-elemental-nourishment-2026-12-01). Specific nutritional mechanisms not already established remain open. No existing lore or game content was rewritten.
+
+The review returned to external anatomy, with characteristic hand and foot proportions recorded as decision 06. ChatGPT (GPT-6.2) documented the accepted general description without settling digit counts or the possibility of Verdani hooves.
