@@ -106,6 +106,19 @@ Individuals may consciously influence certain aspects of their elemental appeara
 
 Permanent anatomical changes generally arise through growth, aging and environmental adaptation rather than voluntary shapeshifting. The precise limits of each form of conscious influence remain open.
 
+### 10 — Elemental manifestation
+
+Elemental characteristics are intrinsic to the ordinary appearance of all four peoples, rather than effects activated exclusively through magic. These manifestations are generally restrained in everyday life and may intensify through emotions, physical exertion and magical activity.
+
+| People | Visible elemental characteristics |
+| --- | --- |
+| Grimnir | Permanently visible mineral surfaces, crystalline formations and metallic characteristics. |
+| Verdani | Naturally present subtle ripples, organic textures and translucent features. |
+| Rokur | Glowing fissures, emberlight and occasional heat distortion, even at rest. |
+| Aevis | Continuous gentle atmospheric movement, flowing hair and subtle currents. |
+
+These characteristics describe typical appearances within each people's natural variation. Their precise intensity and expression remain subjects of the race-specific review.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
