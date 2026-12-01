@@ -321,6 +321,12 @@ Verdani horns and antlers are living elemental formations that continue developi
 
 Their surfaces may resemble wood, bone, translucent water or polished organic material. Growth reflects inheritance, age, environmental influences and individual development. Horns and antlers may be adorned, but their fundamental shape develops naturally rather than through conscious manipulation.
 
+### 42 — Ears
+
+Verdani ears exhibit considerable anatomical variation, including delicate rounded humanoid ears, elongated pointed ears, large leaf-shaped deer-like ears, horizontally extended or slightly drooping goat-like ears, botanical forms resembling delicate leaves or petals, and thin translucent water-like structures with subtle internal coloration.
+
+Animal-like ears may move independently in response to surrounding sounds and emotional states. Ear shape does not necessarily correspond to an individual's horn or antler type.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
