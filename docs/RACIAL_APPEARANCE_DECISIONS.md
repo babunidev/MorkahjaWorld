@@ -187,6 +187,12 @@ Grimnir bodies naturally consist of varied combinations of living elemental ston
 
 Several materials can coexist within a single individual, forming layers, veins and deposits. Mineral composition is influenced by inheritance, nourishment and environmental conditions. These materials are living elemental substances, rather than ordinary inanimate minerals. No single mineral composition is required across the entire people.
 
+### 21 — Skin structure
+
+Grimnir skin exhibits varied living mineral textures. Surfaces may be smooth and continuous like polished or carved stone, layered into overlapping mineral plates that follow muscular contours, rugged like weathered rock, crystalline with embedded or exposed growths, or marked by metallic and crystalline veins. Several textures can coexist across the same body.
+
+Mineral plates are part of the Grimnir's living anatomy rather than external armor. Joints and facial features remain sufficiently flexible for natural humanoid movement and expression.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
