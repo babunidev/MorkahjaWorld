@@ -101,3 +101,5 @@ For Living Stone Adornment, I accepted the ability to refine, engrave, embellish
 For Grimnir bodily fluids, I accepted mineral-rich blood, perspiration containing dissolved minerals, clear or mineral-tinted tears, and the loss of fluids through wounds. ChatGPT (GPT-6.2) recorded this as decision 26, connecting it to established mineral nourishment and bodily care without defining precise fluid chemistry or circulation mechanisms.
 
 For natural and crafted appearance, I accepted the distinction between naturally grown mineral formations, deliberately crafted bodily adornments, incorporated minerals and external clothing, jewelry and armor. ChatGPT (GPT-6.2) recorded this as decision 27.
+
+For Grimnir aging, I accepted the progression from finer juvenile mineral formations to mature bodily structure and weathered surfaces carrying traces of personal history. ChatGPT (GPT-6.2) recorded this as decision 28, completing the Grimnir-specific portion of the appearance review without establishing exact lifespans.
