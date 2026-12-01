@@ -265,6 +265,12 @@ Rokur hair consists of elemental fire manifesting in varying degrees of condensa
 
 Hair may increase in luminosity and movement during emotional intensity or magical exertion. Condensed hair can be cut, braided and styled.
 
+### 33 — Facial hair
+
+Rokur facial hair follows the same elemental principles as their hair. Beards and mustaches may resemble conventional humanoid hair formed from condensed fire, dark ember-like strands with subtle luminosity, or flowing living flames. Short stubble may resemble fine charcoal textures or glowing embers. Naturally hairless faces also occur.
+
+Condensed facial hair can be groomed, braided and decorated with heat-resistant ornaments. Flame-like beards may respond visibly to emotional intensity.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
