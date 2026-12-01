@@ -115,3 +115,5 @@ For Rokur hair, I accepted variations from conventional-looking condensed strand
 For Rokur facial hair, I accepted conventional-looking condensed fire, ember-like strands, flowing flames, short stubble and naturally hairless faces, with grooming and heat-resistant adornments where appropriate. ChatGPT (GPT-6.2) recorded this as decision 33.
 
 For Rokur eyes, I accepted variation between recognizable humanoid eyes, fully luminous forms, moving ember patterns and dim coal-like appearances, with brightness responding to emotional and physical states. ChatGPT (GPT-6.2) recorded this as decision 34.
+
+For Rokur flame coloration, I accepted a range from crimson, orange and golden hues to white, blue and violet, with multiple colors possible within one individual. ChatGPT (GPT-6.2) recorded this as decision 35, without assigning personality, magical strength or social standing to flame color alone.
