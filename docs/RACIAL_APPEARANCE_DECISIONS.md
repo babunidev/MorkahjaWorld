@@ -163,6 +163,16 @@ As established in decision 10, everyday manifestations remain restrained and can
 
 Aevis have no wings. Their atmospheric nature is expressed through their humanoid bodies, airflow and elemental magic rather than winged anatomy.
 
+### 18 — Environmental adaptation and controlled airflow
+
+The Aevis inhabit subterranean settlements where airflow is deliberately controlled. Their homes are primarily excavated rather than constructed as freestanding surface buildings. They use precisely directed air to cut stone and controlled atmospheric vibrations to move heavy loads. Channels and pipes guide and regulate airflow throughout their dwellings and settlements.
+
+Their affinity with air does not make exposed skies, high altitudes or storms favorable environments. Aevis can travel across the surface and maintain their bodily equilibrium under ordinary conditions, but uncontrolled atmospheric conditions are unfavorable to them. An ordinary shelter is not necessarily sufficient for restorative rest; they require a controlled atmospheric environment to rest fully.
+
+The existing account of physical diversity within controlled subterranean environments remains compatible: Aevis raised in high-pressure caverns may develop denser forms, while those raised in broader atmospheric chambers may possess lighter forms and greater mobility. Surface altitude or exposure to storms is not established as a beneficial source of regional adaptation.
+
+This decision develops the existing descriptions in [Aevis — Homeland and Environment](../Races/Aevis.md#homeland-and-environment), [Physiology and Nature](../Races/Aevis.md#physiology-and-nature), and [Internal Diversity](../Races/Aevis.md#internal-diversity). The precise conditions necessary for restorative rest, and the limits of surface exposure, remain open.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
