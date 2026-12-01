@@ -411,6 +411,12 @@ Aevis characteristically wear elegant layered robes, flowing sleeves, fitted und
 
 Everyday clothing reflects occupation, social circumstances, regional traditions and personal taste rather than following a rigid racial uniform.
 
+### 55 — Armor design
+
+Aevis armor characteristically uses lightweight angular forms, refined metallic frameworks, crystalline components and flowing fabric, emphasizing precision and mobility. Grimnir armor favors substantial layered plates, engraved metalwork, reinforced joints and geometric ornamentation, emphasizing resilience and protection. Rokur armor uses heat-tempered metal plates, reinforced leather, articulated protective structures and exposed areas allowing thermal regulation, emphasizing strength and mobility. Verdani armor favors flexible organic armor, layered botanical structures, hardened cultivated wood, woven fibers and elegant curved forms, emphasizing agility and adaptability.
+
+Armor remains distinct from living anatomy, even when its materials and appearance closely resemble the wearer's elemental body. All four peoples may incorporate armor designs and craftsmanship from other cultures.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
