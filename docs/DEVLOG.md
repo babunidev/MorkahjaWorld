@@ -121,3 +121,5 @@ For Rokur flame coloration, I accepted a range from crimson, orange and golden h
 For Rokur ember veins, I accepted individual patterns following anatomical contours, varying in prominence and luminosity with emotional and physical states. ChatGPT (GPT-6.2) recorded this as decision 36, distinguishing natural thermal currents from wounds and decorative markings.
 
 For Rokur elemental intensity, I accepted visible variations in warmth, luminosity and flame movement across rest, emotion, exhaustion and magical exertion, with conscious regulation through discipline. ChatGPT (GPT-6.2) recorded this as decision 37, retaining the distinction between ordinary elemental expression and dangerous Flamebreaking.
+
+For Rokur environmental adaptation, I accepted the influence of cold, temperate, volcanic and excessively hot environments on thermal regulation, alongside possible regional differences in flame intensity and coloration. ChatGPT (GPT-6.2) recorded this as decision 38, completing the Rokur-specific appearance review while preserving their fire-only anatomy.
