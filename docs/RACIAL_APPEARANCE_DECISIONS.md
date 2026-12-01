@@ -271,6 +271,12 @@ Rokur facial hair follows the same elemental principles as their hair. Beards an
 
 Condensed facial hair can be groomed, braided and decorated with heat-resistant ornaments. Flame-like beards may respond visibly to emotional intensity.
 
+### 34 — Eyes
+
+Rokur eyes are concentrated manifestations of their internal fire. Their appearance ranges from humanoid eyes with recognizable pupils and luminous irises to entirely luminous eyes without distinguishable pupils. Internal patterns may resemble swirling embers or moving flames, while other eyes appear dim and coal-like with subtle internal luminosity.
+
+Brightness may vary with emotional intensity, exhaustion and magical exertion. Unlike the gemstone-like eyes of the Grimnir, Rokur eyes express warmth, movement and combustion.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
