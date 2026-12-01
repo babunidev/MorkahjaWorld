@@ -199,6 +199,12 @@ Grimnir characteristically possess broad faces, pronounced brows, strong jaws an
 
 Individual appearances range from smooth, statue-like surfaces to rugged, layered stone features. Their faces are recognizably living and expressive rather than resembling inanimate stone animated into motion.
 
+### 23 — Eyes
+
+Grimnir eyes resemble cut or sanded gemstones and have no irises. Their surfaces vary naturally: some appear faceted, others smoothly polished or matte. Mineral patterns may be visible within or across the gemstone-like surface. Some eyes glow, while others exhibit no visible luminosity.
+
+The gemstone-like appearance is intrinsic to their living mineral anatomy. The presence of pupils and the precise mechanism of sight remain open.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
