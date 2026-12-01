@@ -315,6 +315,12 @@ Verdani may exhibit anatomical characteristics resembling deer, goats, gazelles,
 
 Characteristics resembling different animals may coexist within one individual without establishing separate subspecies. Animal resemblance is an expression of elemental growth rather than biological animal ancestry.
 
+### 41 — Horns and antlers
+
+Verdani horns and antlers are living elemental formations that continue developing throughout their lives. Natural forms include branching deer-like antlers, curved goat-like horns, rounded ram-like horns, long slender and gently curved horns, spiral formations, and irregular, asymmetrical or branch-like structures.
+
+Their surfaces may resemble wood, bone, translucent water or polished organic material. Growth reflects inheritance, age, environmental influences and individual development. Horns and antlers may be adorned, but their fundamental shape develops naturally rather than through conscious manipulation.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
