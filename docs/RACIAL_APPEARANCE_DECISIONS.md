@@ -127,6 +127,10 @@ Aevis characteristically have high, defined cheekbones, slender and slightly elo
 
 Their faces retain a familiar humanoid expressiveness alongside their airy elegance. These characteristics are natural tendencies rather than fixed facial templates, allowing for individual differences in appearance and expression.
 
+### 12 — Ears
+
+Elongated, pointed ears are a defining anatomical characteristic of the Aevis. Their ears taper naturally, tend to extend slightly upward or backward, and have delicate, smooth contours. Length, angle and pointedness vary between individuals. They are more pronounced than human ears without becoming excessively large.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
