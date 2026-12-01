@@ -147,3 +147,5 @@ For Verdani eyes, I accepted humanoid, animal-like, translucent, luminous and re
 For Verdani living vegetation, I accepted optional naturally developed blossoms, leaves, moss-like formations, vines and aquatic growth, including seasonal variation. ChatGPT (GPT-6.2) recorded this as decision 49, distinguishing living elemental anatomy from external botanical adornments.
 
 For Verdani aquatic characteristics, I rejected the proposed extension into specialized aquatic anatomy. ChatGPT (GPT-6.2) recorded the rejection under decision 50, preserving previously accepted elemental features and leaving the precise anatomical boundary open.
+
+For the revised Verdani aquatic boundary, I confirmed that their affinity with water is expressed through their elemental substance rather than fish-like anatomy. ChatGPT (GPT-6.2) finalized decision 50, excluding fins, scales, webbed extremities and gills while retaining the approved water-like and botanical features.
