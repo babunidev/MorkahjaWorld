@@ -223,6 +223,12 @@ Grimnir bodily fluids fulfill functions comparable to those of humans while rema
 
 Wounds that fracture living mineral surfaces may release bodily fluids. Healing may require replenishment of suitable minerals alongside restoration of bodily coherence. This builds upon the established account of water carrying dissolved nutrients in [Grimnir Life and Care](../Traditions/Grimnir_Life_and_Care.md#nourishment). The precise composition of these fluids and mechanisms of circulation remain open.
 
+### 27 — Natural and crafted appearance
+
+Grimnir appearance distinguishes naturally developed mineral formations from deliberately crafted adornments. Natural veins, crystalline growths, skin plates and textures develop through inheritance, nourishment and maturation. Crafted features include engravings, polished surfaces, embedded gemstones and deliberately shaped mineral structures.
+
+Through Living Stone Adornment, suitable added minerals can gradually become part of the living body and may eventually be indistinguishable from naturally grown formations. Conventional jewelry, clothing and armor remain external adornments, separate from the body.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
