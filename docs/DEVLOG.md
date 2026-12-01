@@ -159,3 +159,5 @@ For racial clothing materials, I accepted distinctive textile and material prefe
 For everyday clothing, I accepted characteristic garments and silhouettes for each of the four peoples, with individual variation according to occupation, social circumstances, regional traditions and taste. ChatGPT (GPT-6.2) recorded this as decision 54.
 
 For armor design, I accepted distinctive protective materials and forms suited to each people's physiology, movement and craftsmanship, while allowing cultural exchange and preserving the distinction between armor and living anatomy. ChatGPT (GPT-6.2) recorded this as decision 55.
+
+For jewelry and adornment, I accepted characteristic forms for each of the four peoples, with individual and cultural expression through materials, craftsmanship, devotion, family connections and achievements. ChatGPT (GPT-6.2) recorded this as decision 56, retaining cultural exchange rather than assigning exclusive racial styles.
