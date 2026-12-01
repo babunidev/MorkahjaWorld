@@ -417,6 +417,12 @@ Aevis armor characteristically uses lightweight angular forms, refined metallic 
 
 Armor remains distinct from living anatomy, even when its materials and appearance closely resemble the wearer's elemental body. All four peoples may incorporate armor designs and craftsmanship from other cultures.
 
+### 56 — Jewelry and adornment
+
+Aevis characteristically favor delicate silverwork, suspended crystals, slender circlets, geometric pendants and finely crafted earrings. Grimnir favor substantial metalwork, polished gemstones, engraved bracelets, beard ornaments and incorporated mineral adornments. Rokur favor heat-resistant metals, forged rings, broad armlets, ember-colored gemstones and ceremonial pendants. Verdani favor organic jewelry, polished wood, pearls, woven botanical ornaments, delicate chains and horn adornments.
+
+Jewelry may express personal identity, craftsmanship, spiritual devotion, family connections, achievements or cultural belonging. Materials and styles are not exclusive to individual peoples, and adornment remains subject to their elemental physiology and the distinction between external accessories and incorporated bodily features.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
