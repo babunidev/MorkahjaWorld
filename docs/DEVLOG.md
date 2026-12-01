@@ -133,3 +133,5 @@ For Verdani horns and antlers, I accepted lifelong natural growth, diverse branc
 For Verdani ears, I accepted humanoid, pointed, animal-like, botanical and translucent forms, including independent expressive movement in animal-like ears and variation independent of horn or antler type. ChatGPT (GPT-6.2) recorded this as decision 42.
 
 For Verdani facial structure, I accepted variation between nearly human faces and more pronounced animal-like features, with natural markings and translucent areas while preserving facial expression and speech. ChatGPT (GPT-6.2) recorded this as decision 43.
+
+For Verdani legs and feet, I accepted further detail on faun-like, humanoid and intermediate anatomy, including organic surface textures and natural movement adapted to individual forms. ChatGPT (GPT-6.2) recorded this as decision 44, extending the previously approved variation in decision 06.
