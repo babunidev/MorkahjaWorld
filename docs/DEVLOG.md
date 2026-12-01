@@ -89,3 +89,5 @@ The Grimnir review began with their body structure. For their physique, I accept
 For Grimnir mineral composition, I accepted a broad range of living stone, metallic and crystalline characteristics, with mixtures shaped by inheritance, nourishment and environment. ChatGPT (GPT-6.2) recorded this as decision 20.
 
 For Grimnir skin structure, I accepted smooth, layered, rugged, crystalline and veined mineral textures as natural variations, with flexible joints and expressive faces. ChatGPT (GPT-6.2) recorded this as decision 21, distinguishing living mineral plates from external armor.
+
+For Grimnir facial structure, I accepted the proposed combination of substantial humanoid features, living mineral contours, natural seams and optional crystalline growths. ChatGPT (GPT-6.2) recorded this as decision 22, preserving individual variation and natural facial expression.
