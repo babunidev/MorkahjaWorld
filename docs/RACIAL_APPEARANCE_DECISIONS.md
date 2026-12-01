@@ -61,6 +61,40 @@ All four peoples possess fundamentally human facial anatomy, with characteristic
 | Rokur | Strong, defined facial structures with prominent cheekbones and jaws. |
 | Aevis | Elongated, refined faces with narrow noses and elegant, angular features. |
 
+## Additional decision — Food and elemental nourishment (2026-12-01)
+
+The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
+
+### Grimnir — Earth and minerals
+
+The Grimnir combine roots, grains, mushrooms, fruit and other produce with carefully prepared mineral ingredients. Ordinary food provides energy and enjoyment, while minerals replenish the living stone, metal and crystal of their bodies. Water carries dissolved nutrients through their internal channels, and geomancy helps maintain bodily coherence.
+
+Their culinary traditions make use of geothermal warmth and precious Skyland spices. The preparation of minerals for both nourishment and taste is a valued part of their craft, particularly when preparing meals for growing children or those recovering from injury.
+
+### Aevis — Air and aromas
+
+For the Aevis, a meal nourishes through its aromas as well as through the food itself. They derive actual nutrition from aromas, which complement the nourishment obtained by eating. Fragrant ingredients and the aromas released during preparation are consequently important aspects of their cuisine.
+
+Through the art of Celestial Brew, Aevis cooks use their affinity with air to blend ingredients and enhance flavors. Their dishes may acquire subtle magical properties. Aroma is not merely a pleasant accompaniment to a meal; it is an elemental source of nourishment in its own right.
+
+### Rokur — Fire and heat
+
+The Rokur eat ordinary food enriched through their relationship with fire. Smoke, spicy ingredients and fire-based preparation give their cuisine its characteristic warmth and intensity.
+
+The art of Caldera Culinary uses volcanic heat to impart smoky flavors and elemental energy to dishes. Fire thus enriches the meal rather than replacing it, and even a Rokur whose inner flame burns brightly still needs ordinary food. Communal meals and hearth gatherings are established parts of Rokur daily life.
+
+### Verdani — Water and vitality
+
+The Verdani prepare ordinary foods with waters of different origins and qualities, making water an integral part of their nourishment and culinary expression. Their affinity with water gives its character significance beyond simply providing moisture.
+
+Through Aquaflavor Elixir, Verdani cooks infuse meals with magically enhanced water, deepening their flavors and imparting restorative properties. Their cuisine also includes familiar foods such as sourdough bread.
+
+The precise nutritional requirements, suitable varieties of aromas and waters, and the physiological processes by which the Aevis, Rokur and Verdani assimilate their elemental nourishment remain open. No uniform diet or exclusive culinary preference is imposed on every individual.
+
+**Sources:** [Grimnir Life and Care](../Traditions/Grimnir_Life_and_Care.md#nourishment), [Grimnir Arts](../Magic/Grimnir_Arts.md#lavastone-culinary), [Aevis Arts](../Magic/Aevis_Arts.md#celestial-brew), [Rokur Arts](../Magic/Rokur_Arts.md#caldera-culinary), [Verdani Arts](../Magic/Verdani_Arts.md#aquaflavor-elixir), [Rokur](../Races/Rokur.md), and the [game solution catalog](https://github.com/babunidev/Morkahja/blob/main/server/game/solutiondata.json).
+
+**Creative direction:** Babuni confirmed the shared dietary foundation, elemental additions and the nutritional function of Aevis aromas. ChatGPT (GPT-6.2) synthesized the existing sources and documented the decision.
+
 ## Source relationships
 
 - [Race index](../Races/Races_Index.md)
