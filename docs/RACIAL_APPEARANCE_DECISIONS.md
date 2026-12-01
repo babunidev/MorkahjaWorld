@@ -435,6 +435,12 @@ Regional fashion develops through environmental conditions, available materials,
 
 Regional fashion expresses local identity without replacing the broader cultural aesthetics of each people. The coastal example does not settle the geographical proposals remaining open under decision 52.
 
+### 59 — Cultural exchange
+
+The four peoples exchange clothing, materials, adornments, craftsmanship and artistic influences. Multicultural settlements may develop blended aesthetics, while established cultural identities remain recognizable. Elemental anatomy is the primary distinguishing characteristic of each people; clothing and adornment alone do not establish racial identity.
+
+The creative accepted this general principle while expressing concern about extending the topic too far. Specific cross-cultural craft combinations remain illustrative examples rather than required traditions or newly established lore.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
