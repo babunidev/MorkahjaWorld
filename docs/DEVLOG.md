@@ -87,3 +87,5 @@ For Aevis environmental adaptation, my direction was to emphasize controlled sub
 The Grimnir review began with their body structure. For their physique, I accepted compact, powerful mineral anatomy, with natural variation between relatively slender and exceptionally broad forms. ChatGPT (GPT-6.2) recorded the accepted interpretation as decision 19.
 
 For Grimnir mineral composition, I accepted a broad range of living stone, metallic and crystalline characteristics, with mixtures shaped by inheritance, nourishment and environment. ChatGPT (GPT-6.2) recorded this as decision 20.
+
+For Grimnir skin structure, I accepted smooth, layered, rugged, crystalline and veined mineral textures as natural variations, with flexible joints and expressive faces. ChatGPT (GPT-6.2) recorded this as decision 21, distinguishing living mineral plates from external armor.
