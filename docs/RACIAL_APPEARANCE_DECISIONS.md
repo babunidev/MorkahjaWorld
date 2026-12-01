@@ -259,6 +259,12 @@ Rokur characteristically have broad shoulders, strong muscular torsos, powerful 
 
 Where Grimnir embody density and structural strength, Rokur embody physical power, vitality and dynamic movement. These tendencies complement the shared height ranges and body proportions established in decisions 02 and 03.
 
+### 32 — Hair
+
+Rokur hair consists of elemental fire manifesting in varying degrees of condensation. It may resemble conventional humanoid hair, dark strands containing luminous ember currents, flowing flame-like strands, or visible continuously moving flames. Some individuals are naturally bald.
+
+Hair may increase in luminosity and movement during emotional intensity or magical exertion. Condensed hair can be cut, braided and styled.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
