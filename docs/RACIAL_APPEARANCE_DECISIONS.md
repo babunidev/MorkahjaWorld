@@ -211,6 +211,12 @@ Grimnir hair and facial hair consist of living mineral fibers rather than organi
 
 Hair and beards can be braided, shaped, polished and adorned through [Living Stone Adornment](../Magic/Grimnir_Arts.md#living-stone-adornment), expressing individual identity within the natural properties of their mineral anatomy.
 
+### 25 — Living Stone Adornment
+
+Through [Living Stone Adornment](../Magic/Grimnir_Arts.md#living-stone-adornment), Grimnir can polish and refine their living mineral surfaces, engrave decorative patterns and personal symbols, embed gemstones, metals and crystals, shape hair and beards, and modify superficial mineral formations and contours. Suitable additional minerals may gradually be incorporated into their anatomy.
+
+Adornment does not permit unrestricted reconstruction of fundamental anatomy, dramatic changes in height or replacement of entire limbs through this practice alone. It joins personal grooming, bodily care, craftsmanship and artistic expression. The precise limits of deeper bodily repair remain open.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
