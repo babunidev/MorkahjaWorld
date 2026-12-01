@@ -137,3 +137,5 @@ For Verdani facial structure, I accepted variation between nearly human faces an
 For Verdani legs and feet, I accepted further detail on faun-like, humanoid and intermediate anatomy, including organic surface textures and natural movement adapted to individual forms. ChatGPT (GPT-6.2) recorded this as decision 44, extending the previously approved variation in decision 06.
 
 For Verdani tails, I accepted optional animal-like, botanical and water-like forms, with natural movement and expression independent of other animal-like characteristics. ChatGPT (GPT-6.2) recorded this as decision 45.
+
+For Verdani skin, I accepted diverse natural coloration, organic textures, variable translucency, markings, subtle luminosity and fluid surface movement. ChatGPT (GPT-6.2) recorded this as decision 46, preserving individual variation through inheritance, maturation and environmental influence.
