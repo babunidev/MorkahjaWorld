@@ -153,6 +153,16 @@ Their skin is smooth, delicate and seemingly weightless in appearance, ranging f
 
 These characteristics are intrinsic to the Aevis body rather than effects surrounding ordinary flesh.
 
+### 16 — Atmospheric effects
+
+Aevis elemental expression is characterized by crystalline airflow resonance, controlled manipulation of air and a luminous particulate shimmer. Structured sheets of wind magic may swirl around the face. In martial contexts, this elemental expression is disciplined and controlled, reflecting their affinity with order rather than uncontrolled turbulence.
+
+As established in decision 10, everyday manifestations remain restrained and can intensify through emotion, exertion and magical activity. The exact extent of effects on surrounding objects and the conditions under which structured wind becomes visible remain open.
+
+### 17 — Wings
+
+Aevis have no wings. Their atmospheric nature is expressed through their humanoid bodies, airflow and elemental magic rather than winged anatomy.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
