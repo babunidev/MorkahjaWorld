@@ -429,6 +429,12 @@ Aevis body markings may include delicate geometric patterns, flowing sigils, lum
 
 Deliberately applied markings remain distinct from naturally occurring elemental patterns. They may serve decorative, spiritual, cultural or personal purposes without necessarily possessing magical properties.
 
+### 58 — Regional fashion
+
+Regional fashion develops through environmental conditions, available materials, occupations and cultural traditions. Aevis may wear refined scholarly garments in major subterranean cities, practical fitted clothing in engineering districts and protective layers for surface travelers. Grimnir communities and individual Skylands develop distinctive metalwork, textile patterns and craftsmanship traditions. Rokur fashion includes insulating outer garments in glacial settlements, lighter heat-regulating clothing in volcanic regions and distinct clan ornamentation. Verdani fashion includes protective desert wraps, flowing oasis garments, botanical embroidery in cultivated woodland margins and lightweight coastal textiles where such coastal communities exist.
+
+Regional fashion expresses local identity without replacing the broader cultural aesthetics of each people. The coastal example does not settle the geographical proposals remaining open under decision 52.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
