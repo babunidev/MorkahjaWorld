@@ -10,6 +10,8 @@ This file records changes to the repository and its project documentation. It is
 
 - Recorded decision 06 on characteristic hand and foot proportions, leaving digit counts and Verdani hoof-like variations open. ChatGPT (GPT-6.2). No existing lore or game content changed.
 
+- Clarified decision 06: Verdani characteristically have faun-like legs and hooves, with natural variation extending to human-like legs and feet. ChatGPT (GPT-6.2). Digit counts remain open; no existing lore or game content changed.
+
 ## 2026-11-28 — Racial appearance decision record
 
 - Added `docs/RACIAL_APPEARANCE_DECISIONS.md` for the ongoing creative review, recording the first two approved decisions: shared humanoid anatomy and adult height ranges. Preserved the direction for broad Verdani variation and linked the record from the decision index. ChatGPT (GPT-6.2). No existing lore or game content changed.
