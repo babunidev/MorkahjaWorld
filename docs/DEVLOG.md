@@ -123,3 +123,5 @@ For Rokur ember veins, I accepted individual patterns following anatomical conto
 For Rokur elemental intensity, I accepted visible variations in warmth, luminosity and flame movement across rest, emotion, exhaustion and magical exertion, with conscious regulation through discipline. ChatGPT (GPT-6.2) recorded this as decision 37, retaining the distinction between ordinary elemental expression and dangerous Flamebreaking.
 
 For Rokur environmental adaptation, I accepted the influence of cold, temperate, volcanic and excessively hot environments on thermal regulation, alongside possible regional differences in flame intensity and coloration. ChatGPT (GPT-6.2) recorded this as decision 38, completing the Rokur-specific appearance review while preserving their fire-only anatomy.
+
+For Verdani anatomical variation, I accepted a broad range of humanoid, faun-like and nature-inspired forms, united by living elemental water, characteristic horns or antlers and organic fluidity. ChatGPT (GPT-6.2) recorded this as decision 39, leaving the boundaries of individual animal-like and botanical features for the remaining appearance decisions.
