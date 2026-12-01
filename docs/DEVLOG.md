@@ -97,3 +97,5 @@ For Grimnir eyes, my decision was to exclude irises and establish a gemstone-lik
 For Grimnir hair and beards, I accepted living mineral fibers with varied metallic, crystalline and sculpted appearances, including natural baldness and personal styling through Living Stone Adornment. ChatGPT (GPT-6.2) recorded this as decision 24.
 
 For Living Stone Adornment, I accepted the ability to refine, engrave, embellish and superficially reshape the living mineral body, including gradual incorporation of suitable minerals, without unrestricted anatomical reconstruction. ChatGPT (GPT-6.2) recorded this as decision 25.
+
+For Grimnir bodily fluids, I accepted mineral-rich blood, perspiration containing dissolved minerals, clear or mineral-tinted tears, and the loss of fluids through wounds. ChatGPT (GPT-6.2) recorded this as decision 26, connecting it to established mineral nourishment and bodily care without defining precise fluid chemistry or circulation mechanisms.
