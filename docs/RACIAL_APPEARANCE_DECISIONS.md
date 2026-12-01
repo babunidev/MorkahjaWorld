@@ -229,6 +229,14 @@ Grimnir appearance distinguishes naturally developed mineral formations from del
 
 Through Living Stone Adornment, suitable added minerals can gradually become part of the living body and may eventually be indistinguishable from naturally grown formations. Conventional jewelry, clothing and armor remain external adornments, separate from the body.
 
+### 28 — Aging
+
+Grimnir children have smaller bodies with finer, smoother mineral formations. During adolescence, bodily density increases, mineral layers develop and physical features become more pronounced. Adulthood brings mature mineral composition and a stable bodily structure.
+
+Older Grimnir exhibit weathered surfaces, deeper mineral seams, softened coloration and accumulated crystalline formations. Their living mineral surfaces may preserve personal history through repaired fractures, engravings and incorporated gemstones.
+
+Grimnir do not necessarily grow larger throughout life, although their mineral composition continues to develop. These characteristics complement the shared maturation principles established in decision 07; exact lifespans remain open.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
