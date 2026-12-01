@@ -397,6 +397,14 @@ The current [world map data](https://github.com/babunidev/Morkahja/blob/main/cli
 
 These proposals build on the established Evergrove, Saltline, Verdant Basin and Tideborn communities in [Verdani](../Races/Verdani.md#internal-diversity). Their particular regional placements and appearance tendencies are proposed rather than fixed canon. The wetland-margin environment and southeastern coastal oases are proposed ecological developments, not newly established named regions. All variations preserve individual diversity, terrestrial humanoid anatomy and the anatomical exclusions in decision 50. No distinct subspecies are implied.
 
+## Clothing and cultural aesthetics
+
+### 53 — Clothing materials
+
+Clothing materials reflect the elemental physiology and craftsmanship of each people. Aevis favor lightweight fabrics, translucent textiles, fine woven fibers and crystalline embellishments. Grimnir favor heavy woven fabrics, leather, metallic threads, flexible mineral components and finely crafted metalwork. Rokur favor heat-resistant textiles, treated leather, woven mineral fibers and heat-tempered metals. Verdani favor cultivated plant fibers, soft organic textiles, woven grasses, silks and naturally grown decorative materials.
+
+All four peoples may trade and incorporate materials from other cultures, provided these are compatible with their elemental physiology. These material preferences are characteristic tendencies rather than exclusive requirements.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
