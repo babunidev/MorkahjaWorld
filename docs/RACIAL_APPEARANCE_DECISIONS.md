@@ -460,6 +460,12 @@ Individual variation remains extensive within these foundations. These identifie
 
 Individual appearances may vary extensively in coloration, proportions, textures and elemental expression, provided they remain consistent with the fundamental anatomy and established boundaries of their people. Rigid racial templates and unnecessary restrictions on individual appearance are avoided.
 
+### 62 — Anatomical exclusions
+
+The established anatomical boundaries are consolidated as follows: Aevis have no wings (decision 17); Grimnir have no irises (decision 23); Rokur anatomy consists of neither literal stone nor ice (decision 29); Verdani have no fins, scales, webbed extremities or gills (decision 50). All four peoples retain fundamentally humanoid anatomy (decision 01), including their previously approved individual variations.
+
+These exclusions are sufficient without introducing further restrictions.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
