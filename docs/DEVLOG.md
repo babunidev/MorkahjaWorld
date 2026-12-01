@@ -77,3 +77,5 @@ For Aevis ears, I accepted elongated, pointed ears as a defining anatomical char
 For Aevis eyes, my direction was to bring their appearance closer to the nature of air, allowing varying material density from recognizable humanoid eyes to smoke-like, shimmering or entirely invisible forms. ChatGPT (GPT-6.2) combined this clarification with the accepted humanoid eye description and recorded it as decision 13. The mechanisms of sight and conscious control over these forms remain open.
 
 For Aevis hair, I retained the atmospheric variation in density, coloration and transparency, but established that it is always visible and moving. ChatGPT (GPT-6.2) recorded this distinction from their eyes as decision 14.
+
+For Aevis skin, I accepted atmospheric variation in coloration, density, transparency and surface movement while retaining a recognizable humanoid silhouette. ChatGPT (GPT-6.2) recorded this as decision 15.
