@@ -157,3 +157,5 @@ For Verdani regional adaptation, my direction was to keep all Verdani origins wi
 For racial clothing materials, I accepted distinctive textile and material preferences reflecting the physiology and craftsmanship of each people, while allowing culturally exchanged materials where compatible. ChatGPT (GPT-6.2) recorded this as decision 53.
 
 For everyday clothing, I accepted characteristic garments and silhouettes for each of the four peoples, with individual variation according to occupation, social circumstances, regional traditions and taste. ChatGPT (GPT-6.2) recorded this as decision 54.
+
+For armor design, I accepted distinctive protective materials and forms suited to each people's physiology, movement and craftsmanship, while allowing cultural exchange and preserving the distinction between armor and living anatomy. ChatGPT (GPT-6.2) recorded this as decision 55.
