@@ -120,6 +120,8 @@ This file records changes to the repository and its project documentation. It is
 
 - Recorded approved decision 60 summarizing the defining visual characteristics of the four peoples while preserving individual variation. ChatGPT (GPT-6.2). No existing lore or game content changed.
 
+- Recorded approved decision 61 permitting extensive individual visual variation within established racial boundaries. ChatGPT (GPT-6.2). No existing lore or game content changed.
+
 ## 2026-11-28 — Racial appearance decision record
 
 - Added `docs/RACIAL_APPEARANCE_DECISIONS.md` for the ongoing creative review, recording the first two approved decisions: shared humanoid anatomy and adult height ranges. Preserved the direction for broad Verdani variation and linked the record from the decision index. ChatGPT (GPT-6.2). No existing lore or game content changed.
