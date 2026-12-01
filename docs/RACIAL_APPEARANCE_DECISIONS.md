@@ -289,6 +289,12 @@ Ember veins are visible expressions of the thermal currents circulating througho
 
 Their luminosity intensifies during emotional excitement, physical exertion and magical activity, and may diminish during rest, exhaustion or grief. Patterns are individual, much like fingerprints. Ember veins are natural anatomical features rather than injuries, tattoos or decorative markings.
 
+### 37 — Elemental intensity
+
+The visible intensity of a Rokur's elemental nature changes with their internal state. Rest is characterized by restrained warmth and subdued luminosity; joy may bring warm radiance and lively flame movement; anger may intensify heat and brighten fissures; grief may dim emberlight and subdue movement; exhaustion may weaken the flame and its luminosity. Magical exertion can produce radiant currents, visible flames and heat distortion.
+
+Experienced Rokur can consciously regulate these manifestations through discipline, although strong emotions may challenge their control. Flamebreaking represents a dangerous loss of elemental containment rather than an ordinary emotional expression. These characteristics complement the established physiology and Flamebreaking tradition in [Rokur](../Races/Rokur.md).
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
