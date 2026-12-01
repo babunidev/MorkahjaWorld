@@ -369,9 +369,9 @@ Living vegetation may naturally develop as part of Verdani anatomy. It may take 
 
 These formations are sustained by the individual's elemental nature rather than functioning as independent plants. Some Verdani possess no visible vegetation. Naturally developed vegetation remains distinct from externally worn flowers, vines and botanical ornaments.
 
-### 50 — Aquatic characteristics (proposal rejected; boundaries open)
+### 50 — Aquatic characteristics
 
-The proposed extension of Verdani anatomy to include aquatic adaptations such as fins, webbing, scale-like patterns and specialized membranes was rejected. It must not be treated as approved racial anatomy. The rejection does not revoke previously approved water-like translucency, fluid strands, tails or aquatic vegetation-like formations. The precise boundary between these established elemental expressions and additional aquatic anatomy remains to be clarified.
+Verdani express their connection to water through their living elemental substance rather than fish-like anatomy. Fins, scales, webbed extremities and gills are excluded from their natural anatomy. Previously approved water-like translucency, fluid hair, tails and aquatic vegetation-like formations remain valid. The earlier proposal for specialized aquatic anatomy was rejected and replaced by this confirmed boundary.
 
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
