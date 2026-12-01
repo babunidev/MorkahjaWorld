@@ -237,6 +237,16 @@ Older Grimnir exhibit weathered surfaces, deeper mineral seams, softened colorat
 
 Grimnir do not necessarily grow larger throughout life, although their mineral composition continues to develop. These characteristics complement the shared maturation principles established in decision 07; exact lifespans remain open.
 
+## Rokur
+
+### 29 — Physical substance
+
+Rokur are composed of living elemental fire. Their Heartfire is a concentrated primordial flame anchoring their identity and form, around which condensed fire forms tangible humanoid anatomy. Their surfaces may resemble obsidian, charcoal or cooled lava, but these textures are expressions of living fire rather than literal volcanic stone. Within their bodies circulate thermal energy and luminous ember currents.
+
+Ice is not a constituent of Rokur anatomy. The former fire-and-ice concept is retired and must not be used in current descriptions or artwork. The cold environment of their homeland remains an external counterbalance to their internal heat, not a component of their bodies.
+
+This decision confirms the account in [Rokur — Physiology and Nature](../Races/Rokur.md#physiology-and-nature) and supersedes incompatible older descriptions.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
