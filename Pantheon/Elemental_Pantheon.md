@@ -4,6 +4,8 @@
 
 These tribunals work together to maintain the balance of Morkahja and guide the races of the world through their challenges and triumphs. Each race has a primary connection to one tribunal based on elemental origin, though individuals may pray to gods from other tribunals according to personal belief, craft, need, or circumstance.
 
+The gods' original and ideal self-image is humanoid, although they have ascended beyond any fixed physical form. The four peoples bear this shared foundation through their makers' essence. As described in the [Divine Laws](Divine_Laws.md#the-nature-and-conduct-of-the-gods), freedom of divine appearance does not imply freedom to intervene physically.
+
 When the gods of Morkahja visit the mortal world, they assume the forms of majestic dragons. Each dragon form reflects its deity's divine domain, allowing the god to interact with mortals in a powerful and awe-inspiring manner. Outside dragon form, they can give or take divine essence but cannot otherwise intervene directly in the physical world. Their dragon visits are occasional but familiar, roughly as common as holidays, without a fixed known calendar.
 
 The gods are inseparable from the world and cannot be destroyed, although their immense substance changes gradually across vast spans. They cooperate rather than pursue rival agendas. Their shared laws concerning essence, judgment, reincarnation, time, free will, and mortal experience are recorded in [Divine Laws](Divine_Laws.md).
