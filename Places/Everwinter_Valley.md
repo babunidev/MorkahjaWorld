@@ -1,6 +1,6 @@
 # Everwinter Valley
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Permafrost valley  
 **Region:** [Frostwind Mountains](Frostwind_Mountains.md)  
@@ -21,7 +21,7 @@ The valley is dangerous, but not empty. Travelers speak of sacred spirits, preda
 
 ## Frostweaver Lore
 
-The valley contains ruins and relics tied to the Frostweavers, including [Nekalos](../World_History/Frostweaver_Lore.md#nekalos), the Nekalos Mechanism, the [Seal of Nekalos](../Objects/Frostweaver_Relics.md#seal-of-nekalos), and spectral figures such as [Kaldric of Nekalos](../People/Everwinter_Figures.md#kaldric-of-nekalos) and [Lyria of Nekalos](../People/Everwinter_Figures.md#lyria-of-nekalos).
+The valley contains ruins and relics tied to the Frostweavers, including [Nekalos](../WorldHistory/Frostweaver_Lore.md#nekalos), the Nekalos Mechanism, the [Seal of Nekalos](../Objects/Frostweaver_Relics.md#seal-of-nekalos), and spectral figures such as [Kaldric of Nekalos](../People/Everwinter_Figures.md#kaldric-of-nekalos) and [Lyria of Nekalos](../People/Everwinter_Figures.md#lyria-of-nekalos).
 
 ## Local Conditions
 
