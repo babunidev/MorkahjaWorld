@@ -1,6 +1,6 @@
 # Eternal Twilight Grove
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Haunted forest  
 **Region:** [Eldertree Forest](Eldertree_Forest.md)  
