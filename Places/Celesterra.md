@@ -12,7 +12,7 @@ Artificial skies of luminous crystal formations hang overhead, slowly shifting b
 
 Celesterra is not merely a city. It is an atmosphere engineered into civilization.
 
-Every district maintains carefully calibrated pressure, humidity, airflow velocity, and resonance frequency. Enormous ventilation networks carved into the mountainsides move invisible currents through the city, carrying warmth, information, and life itself.
+Every district maintains carefully calibrated pressure, humidity, airflow velocity, and resonance frequency. Enormous ventilation networks carved into the mountainsides move invisible currents through the city, carrying warmth, information, and life itself. Dwellings are primarily excavated: directed air cuts stone, and controlled atmospheric vibrations move heavy loads. Channels and pipes maintain the regulated airflow needed for daily life and restorative rest.
 
 Above Celesterra and its mountain systems drift many [Grimnir Skylands](Grimnir_Skylands.md). The Aevis shape atmospheric currents below, while the [Grimnir](../Races/Grimnir.md) structure stability above, creating a quiet vertical equilibrium between air and stone.
 
