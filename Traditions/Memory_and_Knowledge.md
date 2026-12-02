@@ -22,6 +22,6 @@ The Memory Fountain is a communal place of knowledge exchange. People bring disc
 | [Rokur](../Races/Rokur.md) | Clan-Hearths, Hearthkeepers, and storytellers carry reports and history through oral teaching. |
 | [Aevis](../Races/Aevis.md) | Crystal archives, harmonic chambers, and Resonance Archives support communal knowledge. |
 
-These traditions share the work of keeping experience available beyond one person's lifetime, but use distinct materials and modes of interpretation.
+These traditions share the work of keeping experience available beyond one person's lifetime, but use distinct materials and modes of interpretation. Preserved memories and elemental traces are distinct from the enduring soul; they neither imprison it nor replace its passage through Atranor and its right to reincarnate. See the [Divine Laws](../Pantheon/Divine_Laws.md).
 
 See [Evergrove](../Places/Evergrove.md), [Celesterra](../Places/Celesterra.md), and [Rokur citadels](../Places/Rokur_Mountain_Citadels.md).
