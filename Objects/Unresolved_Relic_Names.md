@@ -8,7 +8,7 @@ Hearthroot Feast is associated with the hospitality of [Frostbite Fergus](../Peo
 
 ## Frostweaver Objects
 
-Frostweaver Resonance Compass is associated with Everwinter Cave. Sigil Lens of [Nekalos](../World_History/Frostweaver_Lore.md#nekalos) is associated with interpreting the [Seal of Nekalos](Frostweaver_Relics.md#seal-of-nekalos). [Atranor](../Places/Atranor.md)'s Beacon is associated with Kaldric, but its nature and relationship to the four sacred Atranor treasures remain unknown.
+Frostweaver Resonance Compass is associated with Everwinter Cave. Sigil Lens of [Nekalos](../WorldHistory/Frostweaver_Lore.md#nekalos) is associated with interpreting the [Seal of Nekalos](Frostweaver_Relics.md#seal-of-nekalos). [Atranor](../Places/Atranor.md)'s Beacon is associated with Kaldric, but its nature and relationship to the four sacred Atranor treasures remain unknown.
 
 Everkey of Frostweaver's Memory and Frostweaver's Grappling Hook are older descriptive names associated with the [Frostforged Vault](../Places/Frostforged_Vault.md) and [Skyreach Peak](../Places/Skyreach_Peak.md). Their exact identity relative to [Frostweaver's Everkey](Keys_and_Seals.md#frostweavers-everkey) and [Frostweaver Hook](Weapons_and_Tools.md#frostweaver-hook) remains to be reconciled.
 
