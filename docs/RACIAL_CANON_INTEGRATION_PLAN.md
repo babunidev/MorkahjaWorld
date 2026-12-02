@@ -156,6 +156,10 @@ ChatGPT (GPT-6.2) completed a targeted downstream text scan and committed correc
 
 All 172 registered Rokur portraits have been individually inspected. ChatGPT (GPT-6.2) retrieved and assessed the 166 remaining portraits and matched their blob SHAs to the visual register. None shows discernible ice anatomy or a clear visible canon contradiction. Cumulative visual review: 189 of 923 assets inspected, 185 compatible, four ambiguous and 734 pending. See the [game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md) and [register commit](https://github.com/babunidev/Morkahja/commit/24d308566b981533af7f10509c9d67e9b6afff14). No artwork, game data or canonical lore changed. Phase 6 remains open for the rest of the visual audit.
 
+### Grimnir portrait review continuation (2026-12-02)
+
+ChatGPT (GPT-6.2) inspected 27 additional Grimnir portraits (IDs 2–8 and 33–52) and rechecked 83 and 192 using original repository WebP files and verified blob SHAs. The 27 additional portraits and portrait 83 appear compatible on visible evidence; portrait 192 remains ambiguous. Grimnir coverage is now 31/168; cumulative coverage is 216/923, with 213 compatible, three ambiguous and 707 pending. See the [game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md) and [register commit](https://github.com/babunidev/Morkahja/commit/20d8a991fd9c052864c57fdb9e1e7a8f9be85bc4). No artwork, canonical lore or game data changed.
+
 ## Tracking and completion
 
 Use the checklist below as the working inventory. A check means the file has been read in full and assessed. In the integration pass, append a short result beside each checked file: **revised** (decision IDs and commit), **compatible** (no change), or **blocked** (specific discrepancy and open decision). A blocked item is assessed, not resolved; keep a separate outstanding list and never label it integrated. Maintain short per-batch summaries in DEVLOG and CHANGELOG, and update the roadmap as phases close. Preserve source history; new lore writing belongs in the relevant articles, not this plan.
