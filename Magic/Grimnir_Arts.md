@@ -24,7 +24,7 @@ Words resonate like the deep rumblings of rocks, allowing Grimnir to influence a
 
 ## Lustrous Gaze
 
-Grimnir hunters focus their gem-bright gaze to follow prey and read its movement.
+Grimnir hunters focus their gemstone-like gaze to follow prey and read its movement.
 
 ## Heartstone Purification
 
@@ -36,11 +36,11 @@ Mimicking the steadfast grip of age-old roots in rocky crevices, Grimnir scale s
 
 ## Mineral Mend
 
-Grimnir use suitable minerals and healing geomancy to mend fractures and restore coherence to an injured living stone body.
+Grimnir use suitable minerals and healing geomancy to mend fractures and restore coherence to an injured living mineral body. Fractures may release mineral-rich bodily fluids; suitable mineral replenishment supports recovery.
 
 ## Lavastone Culinary
 
-Cooking with geothermal warmth and precious Skyland spices, Grimnir dishes invigorate, tasting like the very heart of the earth.
+Cooking with geothermal warmth and precious Skyland spices, Grimnir dishes invigorate, tasting like the very heart of the earth. Ordinary ingredients are enriched with prepared minerals that replenish the living body's substance.
 
 ## Shadowstone Blend
 
@@ -84,4 +84,4 @@ Touch carries rhythmic music and shared resonance, joining expression with compa
 
 ## Living Stone Adornment
 
-Shaping, polishing, and setting mineral or crystal into the living body joins lasting refinement with personal expression.
+Shaping, polishing, engraving and setting suitable mineral, metal or crystal into the living body joins lasting refinement with personal expression. Grimnir can refine superficial contours and style mineral hair; incorporated materials may gradually become indistinguishable from natural formations. This is bodily care and craft, not unrestricted reconstruction of fundamental anatomy, dramatic height alteration or entire limb replacement. The limits of deeper bodily repair remain open.
