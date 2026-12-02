@@ -2,7 +2,7 @@
 
 **Creative:** Babuni  
 **Date:** 2026-12-02  
-**Status:** World-lore integration completed on 2026-12-02; recorded character discrepancy resolved; downstream game text pass committed, visual review partial. Explicitly open creative questions remain.  
+**Status:** World-lore integration completed on 2026-12-02; recorded character discrepancy resolved; downstream game text pass committed, visual inventory inspection complete; ambiguity resolution open. Explicitly open creative questions remain.  
 **Authority:** [Racial Appearance Decisions](RACIAL_APPEARANCE_DECISIONS.md), [Divine Laws](../Pantheon/Divine_Laws.md), and existing canon where not superseded by approved decisions.  
 **Inventory baseline:** [3bded48](https://github.com/babunidev/MorkahjaWorld/tree/3bded4822314e1dd1457cc1fd71729c5185afab4), 107 Markdown lore documents; tree listing complete.
 
@@ -195,6 +195,10 @@ ChatGPT (GPT-6.2) inspected 32 additional original WebP paintings and matched th
 ### Remaining encounter audit — fifth continuation, 2026-12-02
 
 ChatGPT (GPT-6.2) inspected 32 additional original WebP paintings and matched their blob SHAs. Thirty-one catalog-linked paintings were compared with descriptions and relevant canonical articles; one unregistered forest sanctuary remains unassigned. Twenty-six are compatible on visible evidence and six ambiguous: the Mysterious Cube, Mystic Hearth's Seal, Mystical Vale, Nereval's Sanctuary, Radiant Heath and Seal of Nekalos. The latter painting matches the canonical inscription table but the separate upright crystal in the encounter text is not discernible. Both sources remain preserved pending review. No confirmed racial contradiction was found. Cumulative coverage is 888/923, with 829 compatible, 59 ambiguous and 35 pending. See the [game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md) and [game register commit](https://github.com/babunidev/Morkahja/commit/60a7c7c8da59af5834da4c65a04790cd532d2c0b). No canonical lore, artwork, assignments or game data changed.
+
+### Final encounter audit — inspection complete, 2026-12-02
+
+ChatGPT (GPT-6.2) inspected the final 35 original WebP paintings and matched their blob SHAs. Twenty-five catalog-linked paintings were compared with descriptions and relevant lore; ten unregistered paintings remain unassigned. Thirty-two are compatible on visible evidence and three ambiguous: The Hollow Choir's apparently rooted trunks, the Hidden Market's uncertain merchant and dragon identities, and the absence of a clearly discernible sleeping fox in Tranquil Wilds. The linked and unregistered Sylvan Sanctuary paintings share an identical blob and both remain preserved. Final coverage is 923/923, with 861 compatible, 62 ambiguous and zero pending; 686 portraits (662 compatible, 24 ambiguous) and 237 encounter paintings (199 compatible, 38 ambiguous). See the [game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md) and [game register commit](https://github.com/babunidev/Morkahja/commit/f2f0bff7c812aa1e392c98ca5c82cfaf0bc9c93a). Inspection is complete; creative resolution of the 62 ambiguous findings remains open. The local encounter 20232 painting is outside the verified repository inventory. No canonical lore, artwork, assignments or game data changed.
 
 ## Tracking and completion
 
