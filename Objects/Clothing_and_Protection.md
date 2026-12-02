@@ -2,6 +2,12 @@
 
 [All lore](../Lore_Index.md)
 
+## Materials and attire
+
+Clothing and armor reflect elemental compatibility, environment, occupation and individual taste. Aevis favor light fabrics and crystalline fittings; Grimnir favor substantial woven fabrics, leather and metalwork; Rokur use heat-resistant textiles and heat-tempered metal; Verdani often wear cultivated plant fibers and organic textiles suited to varied horn and foot anatomy. Styles and compatible materials circulate between peoples.
+
+Armor remains separate from the living body, even when it resembles mineral plates, volcanic-looking surfaces or botanical growth. The individual race articles describe more detailed cultural preferences.
+
 ## Frostfire Mantle
 
 A rugged, azure cloak imbued with magic. It radiates a comfortable warmth, protecting its wearer from the biting cold, and glows faintly in the darkness.
