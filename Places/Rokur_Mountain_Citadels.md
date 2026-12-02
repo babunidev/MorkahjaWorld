@@ -1,6 +1,6 @@
 # Rokur Mountain Citadels
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Mountain settlements  
 **Associated people:** [Rokur](../Races/Rokur.md)  
