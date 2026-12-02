@@ -9,7 +9,7 @@
 
 The [Aevis](../Races/Aevis.md) dwell in vast subterranean cities where air is carefully guided through crystal channels, pressure corridors, resonance platforms, and stone spires. These cities reflect Aevis mastery of magic, architecture, and thought, turning the underground into a refined environment of controlled movement and disciplined grace.
 
-Their homeland is not a nation in the traditional sense. It is an atmosphere engineered into civilization. [Celesterra](Celesterra.md) is the oldest and largest of these hidden sky-cities, but countless smaller settlements extend through mountain roots, deep caverns, and interconnected pressure systems beneath ancient continents.
+Their homeland is not a nation in the traditional sense. It is an atmosphere engineered into civilization. Most dwellings are excavated rather than built as freestanding structures. Precisely directed air cuts through stone, while controlled atmospheric vibrations move heavy loads. Channels and pipes regulate airflow within the inhabited spaces, sustaining the conditions needed for restorative rest. Aevis can travel above ground in ordinary conditions, but uncontrolled atmospheric extremes and high altitudes are unfavorable. [Celesterra](Celesterra.md) is the oldest and largest of these hidden sky-cities, but countless smaller settlements extend through mountain roots, deep caverns, and interconnected pressure systems beneath ancient continents.
 
 Though the Aevis are wind-born, their civilization is rooted beneath the surface. Their atmospheric craft subtly supports the [Grimnir Skylands](Grimnir_Skylands.md) above Celesterra, creating an unspoken equilibrium between the lower air-shapers and the upper stone-forgers.
 
