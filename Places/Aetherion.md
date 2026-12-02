@@ -1,6 +1,6 @@
 # Aetherion
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Full title:** The Elemental Heart of [Ethera's Vale](Etheras_Vale.md)  
 **Location:** [Ethera's Vale](Etheras_Vale.md), central Morkahja  
