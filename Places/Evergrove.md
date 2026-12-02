@@ -1,6 +1,6 @@
 # Evergrove
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** [Verdani](../Races/Verdani.md) heartland  
 **Associated people:** [Verdani](../Races/Verdani.md)  
