@@ -19,7 +19,7 @@ Tempestwailers may show fragmented atmospheric forms, turbulent currents and dar
 
 ## Ancient Forces
 
-Some dangerous phenomena do not appear to be simple expressions of corruption. The [Urcogor Ravage](../World_Events/Urcogor_Ravage.md), for example, may represent an older force pressing into the current world-order rather than a corrupted version of one of the Pantheon-created races.
+Some dangerous phenomena do not appear to be simple expressions of corruption. The [Urcogor Ravage](../WorldEvents/Urcogor_Ravage.md), for example, may represent an older force pressing into the current world-order rather than a corrupted version of one of the Pantheon-created races.
 
 ## Open Possibilities
 
