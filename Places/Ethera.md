@@ -1,6 +1,6 @@
 # Ethera
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Nature:** Living creation of the [Elemental Pantheon](../Pantheon/Elemental_Pantheon.md); underlying presence of the land  
 **Associated region:** [Ethera's Vale](Etheras_Vale.md)  
