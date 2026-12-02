@@ -18,6 +18,16 @@ Their bodies bear this truth visibly. Stone-textured skin forms layered mineral 
 
 Their most sacred symbol is the Spiral Forge-Ring, a looping structure of earth, metal, and darkness. It represents creation without rest, a cycle that never settles into final form.
 
+## Appearance and Symbolism
+
+Grimnir are dense, powerful humanoids, generally 160–175 cm tall in adulthood. Broad shoulders and torsos, thick limbs, pronounced joints, substantial hands with thick fingers and wide, sturdy feet are characteristic. Their builds range from slender and sculpted to broad and rugged; even a slight Grimnir carries the weight of living mineral matter.
+
+Stone, metal and crystal occur in varied combinations, resembling granite, basalt, marble, slate, iron, copper, bronze, silver, quartz or gemstones. Living skin may be polished smooth, weathered, layered into overlapping mineral plates, threaded with metallic or crystalline veins, or marked by embedded crystal growths. These are parts of the body, not armor. Joints and facial surfaces remain flexible.
+
+Their broad faces often have pronounced brows, strong jaws and substantial noses, with expressive lips and natural mineral seams. Small crystals may emerge at the temples, cheekbones or forehead. Eyes resemble cut or sanded gemstones and have no irises. Some are faceted, patterned, polished, matte or luminous; others do not glow. The presence of pupils and the exact mechanism of sight remain open.
+
+Hair and beards consist of living mineral fibers: fine metallic strands, thick flexible fibers, layered crystalline strands or sculpted formations. Some individuals are naturally bald. Mineral hair may be braided, shaped, polished and adorned. These features reflect inheritance, nourishment and development, and no single mineral combination defines a Grimnir.
+
 ## Overview
 
 The Grimnir are the architects of Skylands, vast engineered floating constructs that serve as homes, cities, workshops, and moving nations. These are not natural islands, but deliberately shaped worlds of stone and metal suspended through geomantic resonance and crystalline stabilization.
@@ -56,7 +66,11 @@ Even in early stages, Grimnir young are aware. They are not empty vessels awaiti
 
 Their bodies are dense constructs of stone, metal, and crystalline matter, capable of shifting internal composition to repair damage. Lost mass can be reclaimed through absorption of mineral-rich environments, as if the world itself returns borrowed fragments.
 
-Gender among Grimnir is not fixed by biology. Instead, it exists as cultural alignment, expression, and chosen identity within communal structure.
+Gender among Grimnir is not fixed by biology. Instead, it exists as cultural alignment, expression, and chosen identity within communal structure. Familiar masculine and feminine external features, including facial structure, breasts, hips, shoulders and musculature, occur with individual variation. They need not serve human reproductive functions. Children develop and receive nourishment outside their parents' bodies, without mammalian nursing; the appearance of nipples apart from nursing is not established.
+
+Mineral-rich blood circulates through internal channels, its color varying with mineral composition. Perspiration releases water and dissolved minerals; tears may be clear or mineral-tinted. Fractured living surfaces may lose fluid and require replenishment of suitable minerals during healing. Grimnir eat ordinary food, including roots, grain, mushrooms and fruit, enriched with carefully prepared minerals. Water carries dissolved nutrients and geomancy helps sustain bodily cohesion. They also sleep. See [Grimnir Life and Care](../Traditions/Grimnir_Life_and_Care.md).
+
+Through [Living Stone Adornment](../Magic/Grimnir_Arts.md#living-stone-adornment), Grimnir polish, engrave and refine surfaces, shape superficial contours and mineral hair, and gradually incorporate suitable gems, metals and crystals. Incorporated adornments may become indistinguishable from naturally grown formations. This practice does not allow unrestricted reconstruction, dramatic height changes or entire limb replacement. External clothing, jewelry and armor remain separate.
 
 ## Lifecycle
 
@@ -66,13 +80,17 @@ As minerals accumulate, the crystalline growth develops into an increasingly def
 
 When the child can maintain their own form and identity without continuous parental resonance, they are recognized as born. This independence marks the beginning of childhood, not adulthood; nourishment, parental care, and communal guidance remain essential.
 
+Children inherit recognizable facial features, physique and mineral characteristics from their parents, without their appearance being completely determined by them. The mechanism of inheritance and the precise manner in which a soul enters its new form remain unknown; the [Divine Laws](../Pantheon/Divine_Laws.md#the-right-to-reincarnation) govern the soul's passage.
+
 Childhood is not marked by innocence, but by refinement. Stone nurseries are places of shaping rather than protection, where identity is tuned like metal under forgework.
 
-Death is not always final. When a Grimnir reaches end-state, their form can be crystallized into memory stone through ritual. These stones retain echoes of identity, used in architecture, archives, and Skyland cores.
+Young Grimnir have finer, smoother mineral formations; adolescence brings increasing density, layering and pronounced features. Adults develop stable bodily structure. With age, surfaces weather, mineral seams deepen, colors soften and crystals may accumulate. Repaired fractures, engravings and incorporated gemstones preserve traces of personal history. Familiar changes in facial features, hair and strength may accompany this process. Mineral composition continues to develop without requiring lifelong increases in height.
+
+When a Grimnir reaches the end of bodily life, their form can be crystallized into memory stone through ritual. These stones retain echoes of identity, used in architecture, archives, and Skyland cores.
 
 Without ritual, the structure collapses into ordinary rock. Memory disperses into geological anonymity.
 
-Many Skylands carry their dead within their walls.
+Many Skylands carry traces of their dead within their walls. Such memory stones preserve echoes, not imprisoned souls; the soul continues according to the [Divine Laws](../Pantheon/Divine_Laws.md#divine-essence-and-mortal-life).
 
 ## Homeland and Environment
 
@@ -139,6 +157,8 @@ Balance is not symmetry. It is controlled imbalance, a deliberate refusal to let
 Sky-crystal lattices are their signature medium. When light passes through them, entire cities fracture into shifting constellations of color, turning the Skylands into floating mosaics that change with weather, altitude, and emotional collective state.
 
 Their art is not placed in the world. It is built into it until it becomes indistinguishable from survival.
+
+Heavy woven fabrics, leather, metallic threads and flexible mineral components are characteristic clothing materials. Structured tunics, broad belts, sturdy trousers and crafted fastenings suit their work; armor often consists of substantial layered plates, reinforced joints and engraved geometric metalwork. Polished gems, bracelets and beard ornaments complement both external jewelry and incorporated mineral adornments. Individual Skylands develop their own textile patterns and metalwork. Carved symbols and inlays may express personal, spiritual or cultural meaning without necessarily carrying magic. Trade and personal taste allow other materials and styles.
 
 ## Religion and Cosmology
 
