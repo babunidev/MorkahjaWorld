@@ -23,7 +23,13 @@ They embody air, the least containable element, while building their civilizatio
 
 ## Appearance and Symbolism
 
-Aevis possess elongated, elegant forms that appear sculpted from pressure and light rather than flesh. Their skin shifts subtly with atmospheric conditions, carrying tones of pale dawn, distant storms, silver clouds, and twilight skies. Hair drifts with constant near-imperceptible motion, even within still environments.
+Aevis possess elongated, elegant humanoid forms shaped from living atmospheric matter. They are generally the tallest of the four peoples, with natural adult heights of 182–200 cm, long limbs and necks, slender torsos, long fingers and narrow, elongated feet. High cheekbones, refined angular faces, narrow straight noses, delicate lips and elongated pointed ears are characteristic. The ears taper slightly upward or backward, with individual variation. Aevis have no wings.
+
+Their smooth skin ranges from opaque, human-like surfaces to translucent atmospheric matter, with pale blue, silver, grey, white, violet, storm-dark and soft dawn hues. Cloud-like patterns and currents move beneath or across it; the extremities may become nearly transparent.
+
+Eyes range from almond-shaped humanoid eyes with recognizable pupils and luminous silver, blue, grey, violet or dawn-gold irises to diffuse smoke-like forms, transparent heat-like shimmers or entirely invisible eyes. Their mechanism of sight in these less tangible forms remains unknown. Hair, by contrast, always remains perceptible: fine silky strands, wisps of mist, cloud or smoke, or transparent currents whose motion can be seen. Silver, white, grey, blue, violet, storm-black and golden tones occur naturally. Hair moves gently even in still air.
+
+Crystalline airflow resonance and luminous particulate shimmer are characteristic expressions of their nature. In disciplined magical or martial activity, structured sheets of wind may swirl around the face. Everyday elemental movement is usually restrained and becomes more pronounced with emotion, exertion or magic.
 
 Across their civilization, symbolism repeats endlessly:
 
@@ -81,17 +87,21 @@ Internally, Aevis maintain complex resonance networks that regulate cohesion. Th
 
 Their anatomy possesses several consistent traits: lightweight skeletal resonance lattices rather than dense bone, airflow channels replacing traditional vascular systems, crystalline resonance nodes functioning as stabilizers, constant micro-movements across skin and hair, and naturally reduced body mass relative to physical volume.
 
-Aevis do not age through cellular degradation. Instead, they slowly experience resonance drift.
+Aevis can consciously influence density, coloration and cohesion within their natural form, but cannot freely reshape their fundamental anatomy. Masculine and feminine features may differ in facial contours, breasts, hips, shoulders and musculature without implying human biological functions. Their bodies reflect the humanoid form of their divine makers.
+
+Aevis eat ordinary food and sleep. Aromas provide actual elemental nourishment in addition to the food itself. Through [Celestial Brew](../Magic/Aevis_Arts.md#celestial-brew), they blend flavors and enhance meals with their affinity for air. The precise assimilation process remains unknown.
+
+Aevis do not age through cellular degradation. Instead, they slowly experience resonance drift. Familiar visible changes in proportions, facial features, wrinkles, greying hair or physical strength may accompany their elemental maturation, without requiring the same biological processes as in flesh.
 
 Over centuries, maintaining stable individuality becomes increasingly difficult. Small instabilities emerge first: forgotten memories, involuntary atmospheric fluctuations, fragmented emotional states. Eventually, cohesion weakens.
 
-Open skies, violent storms, magical pressure anomalies, and disrupted airflow systems all threaten bodily integrity. Unlike flesh, Aevis bodies do not break. They unravel.
+Ordinary surface travel is possible without loss of bodily equilibrium, but exposed high altitudes, violent storms, magical pressure anomalies and disrupted airflow threaten stability. Restorative sleep requires a controlled atmospheric environment; ordinary shelter is not necessarily sufficient. Unlike flesh, Aevis bodies do not break. They unravel.
 
 ## Lifecycle
 
 Aevis are not born. They are stabilized.
 
-New Aevis emerge through a process called Resonance Condensation, where accumulated atmospheric harmonics, memory imprints, and carefully engineered pressure systems produce new consciousness within controlled chambers.
+New Aevis emerge through a process called Resonance Condensation, where accumulated atmospheric harmonics, memory imprints, and carefully engineered pressure systems allow a new individual's atmospheric form and consciousness to become stable within controlled chambers. The process concerns bodily formation, not the creation or destruction of a soul; the [Divine Laws](../Pantheon/Divine_Laws.md#the-right-to-reincarnation) govern reincarnation.
 
 This process is neither entirely scientific nor entirely spiritual.
 
@@ -99,15 +109,17 @@ The earliest stage is called the Drift, when the forming Aevis exists as unstabl
 
 This transitions into Anchoring, where mentors guide developing consciousness through structured resonance patterns, helping identity separate from ambient atmosphere.
 
-Youth among the Aevis is measured not by years but by coherence. An individual becomes socially mature only after reaching stable self-maintenance and demonstrating control over personal atmospheric balance.
+Children may resemble their parents in facial features, physique, atmospheric hues and patterns, although the mechanism of inheritance through elemental formation remains unknown. Childhood and adolescence bring changes in proportions and developing atmospheric cohesion; adulthood and old age follow. Elder forms may show softer coloration and weakening resonance.
+
+Social youth among the Aevis is measured not by years but by coherence. An individual becomes socially mature only after reaching stable self-maintenance and demonstrating control over personal atmospheric balance.
 
 Adulthood is typically marked by specialization: Resonance Engineers, Architects, Atmospheric Scholars, Wind Mages, Archivists, Harmonists, and Crystal Artisans.
 
 Death is known as Dissolution.
 
-As resonance structures fail, bodily cohesion gradually weakens until individuality can no longer sustain itself. Most Aevis choose to undergo dissolution within specially designed resonance chambers where their final atmospheric patterns are recorded.
+As resonance structures fail, bodily cohesion gradually weakens until the body can no longer sustain its individual form. Most Aevis choose to undergo dissolution within specially designed resonance chambers where their final atmospheric patterns are recorded.
 
-What remains afterward is debated. Some believe individuality disappears entirely. Others believe fragments persist within atmospheric memory. Within Celesterra, old corridors sometimes carry unfamiliar currents that respond to forgotten names.
+What remains of the atmospheric pattern afterward is debated. Some believe its individuality disappears entirely. Others believe fragments persist within atmospheric memory. Such beliefs concern bodily and remembered traces; the soul continues according to the [Divine Laws](../Pantheon/Divine_Laws.md#divine-essence-and-mortal-life). Within Celesterra, old corridors sometimes carry unfamiliar currents that respond to forgotten names.
 
 The Aevis rarely claim certainty about such things. They simply continue listening.
 
@@ -123,7 +135,7 @@ To travel through Aevis territory is to descend into worlds where stone becomes 
 
 Celesterra itself stretches across immense cavern systems large enough to imitate open landscapes. Artificial skies of luminous crystal formations hang overhead, slowly shifting brightness and pattern to mirror astronomical cycles long removed from direct observation. Vast spires rise from cavern floors like frozen cyclones, connected by suspended bridges, vertical pathways, and resonance platforms suspended upon controlled airflow.
 
-Environment among the Aevis is not natural. It is curated.
+Environment among the Aevis is not natural. It is curated. Dwellings are primarily excavated: precisely directed air cuts stone, and controlled atmospheric vibrations move heavy loads. Channels and pipes guide airflow throughout homes and public spaces.
 
 Every district maintains carefully calibrated atmospheric systems. Pressure, humidity, airflow velocity, and resonance frequencies are adjusted through enormous ventilation networks carved directly into mountainsides. Invisible currents move constantly through the city, carrying warmth, information, and life itself.
 
@@ -143,7 +155,7 @@ Their culture leans toward structured collectivism, though individuality remains
 
 The closest equivalent to family among the Aevis are Resonance Circles. These groups function simultaneously as households, mentorship structures, educational units, emotional support systems, and professional networks.
 
-Aevis rarely define relationships through blood or lineage. Instead, individuals naturally organize around compatible atmospheric patterns, intellectual interests, and resonance stability.
+Aevis rarely define social relationships through blood or lineage, although family resemblance in physical appearance exists. Instead, individuals naturally organize around compatible atmospheric patterns, intellectual interests, and resonance stability.
 
 Social roles emerge through specialization rather than birth. Common functions include Atmospheric Architects, Resonance Engineers, Archivists, Harmonic Scholars, Crystal Weavers, Wind Sages, Pressure Wardens, and Civic Stabilizers.
 
@@ -227,6 +239,8 @@ Architecture remains the highest artistic discipline. Cities are viewed as enorm
 
 Common visual motifs include spirals, concentric rings, interrupted horizons, layered currents, and crystalline nodes.
 
+Their clothing favors lightweight fabrics, fine woven fibers, translucent textiles, layered robes, flowing sleeves and fitted undergarments. Scholars may wear precisely arranged embroidered garments, engineers more practical fitted clothing, and surface travelers protective layers. Lightweight angular armor, refined metallic frameworks and crystalline components preserve mobility. Delicate silverwork, suspended crystals, circlets and geometric pendants are characteristic adornments; geometric markings, flowing sigils and atmospheric pigments may be applied for personal or ceremonial expression. These are cultural preferences, not requirements; materials and craft circulate between peoples.
+
 Among the Aevis, beauty is not found in permanence. It is found in stable motion.
 
 ## Religion and Cosmology
@@ -249,7 +263,7 @@ Temples rarely resemble traditional places of worship. Instead, sacred spaces ar
 
 Death occupies a complicated place in Aevis belief. Most believe dissolution returns consciousness to the greater atmospheric continuum. Some believe fragments remain. Others argue individuality itself is temporary and therefore does not need preservation after death.
 
-Few claim certainty. Uncertainty itself is considered sacred.
+Few claim certainty about what remains of their atmospheric patterns. These beliefs do not override the shared divine law that the soul endures. Uncertainty itself is considered sacred.
 
 ## Magic and Elemental System
 
