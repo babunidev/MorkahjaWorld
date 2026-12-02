@@ -12,6 +12,19 @@ This roadmap tracks the care and accessibility of the archive. It does not inven
 - [x] Retain the repository's project documentation alongside the imported lore.
 - [x] Document and integrate the approved Pantheon laws of essence, afterlife, time, free will, and shared divine domains (15 November 2026; [Divine Laws](../Pantheon/Divine_Laws.md)).
 
+## Racial canon integration — plan prepared 2 December 2026
+
+- [x] Complete and document all 64 racial appearance review topics and the food supplement ([decision record](RACIAL_APPEARANCE_DECISIONS.md)).
+- [x] Establish the [repository-wide integration plan](RACIAL_CANON_INTEGRATION_PLAN.md), with a verified baseline inventory of 107 lore files and coverage of all decisions.
+- [ ] Phase 1: align Pantheon, racial source articles and world overview (12 files).
+- [ ] Phase 2: align magic, traditions, objects and nature (31 files).
+- [ ] Phase 3: review places and people (48 files).
+- [ ] Phase 4: review corruption, creatures, history and events (14 files).
+- [ ] Phase 5: review root indexes (2 files) and complete cross-archive decision and contradiction checks.
+- [ ] Separate downstream game lore and artwork consistency review, subject to its own scope and authorization.
+
+The full integration pass has not started. Previously committed Rokur corrections remain in place; unresolved physiological details and Evergrove geographical proposals remain open. No deadline or game-development schedule is implied.
+
 ## Documentation maintenance to assess
 
 The following are review items, **not approved deadlines or creative changes**:
