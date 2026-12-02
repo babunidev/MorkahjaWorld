@@ -40,7 +40,7 @@ Rokur channel the warmth and nurturing nature of fire, mending wounds and provid
 
 ## Caldera Culinary
 
-Rokur utilize volcanic heat for cooking, imbuing dishes with a unique blend of smoky flavors and elemental energy.
+Rokur utilize volcanic heat for cooking, imbuing ordinary dishes with smoky flavors and elemental energy. Fire, smoke and spicy ingredients enrich the food rather than replace ordinary nourishment.
 
 ## Aurora's Whisper
 
