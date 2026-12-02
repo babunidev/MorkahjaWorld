@@ -63,3 +63,7 @@ To clarify the visual identities of the four peoples while preserving individual
 ## 2026-12-02 — Complete racial appearance review and plan canon integration
 
 The 64-topic review and supplementary nourishment decision now establish my approved racial appearance direction, with unresolved details and proposals explicitly distinguished. The [Racial Appearance Decisions](RACIAL_APPEARANCE_DECISIONS.md) remain the decision authority. To bring the world archive into agreement with them, I requested a comprehensive revision plan. ChatGPT (GPT-6.2) prepared the [Racial Canon Integration Plan](RACIAL_CANON_INTEGRATION_PLAN.md), covering all 107 existing lore documents and a separate downstream game-lore review. Preparing the plan does not revise the lore or approve unresolved proposals; earlier explicitly authorized Rokur corrections are already committed.
+
+## 2026-12-02 — World-lore integration of the racial decisions
+
+Babuni authorized implementation of the [racial canon integration plan](RACIAL_CANON_INTEGRATION_PLAN.md). ChatGPT (GPT-6.2) integrated the approved 64 decisions and nourishment supplement across the existing world archive, with no additional creative decisions. Of 107 assessed lore documents, 58 were revised, 48 required no change and one has a recorded unresolved character discrepancy. Stonefist Ironwill's conflicting gender descriptions remain untouched. Unresolved anatomical and physiological mechanisms and Evergrove geographical proposals remain open. Game content and artwork remain a separate downstream review.
