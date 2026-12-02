@@ -14,7 +14,7 @@ Among their own clans, they call themselves Grimnir. Outsiders prefer Stonewroug
 
 Their existence is defined by paradox: earthbound essence sustained through perpetual elevation and movement. Stillness is not peace to them, but erosion.
 
-Their bodies bear this truth visibly. Stone-textured skin forms layered mineral plates, veined with glowing deposits of ore and crystal. Their eyes resemble cut gemstones, faintly luminous as if lit from within by buried fires. Across their forms run seams of crystalline structure, like living architecture written into flesh.
+Their bodies bear this truth visibly. Stone-textured skin may form layered mineral plates or carry deposits of ore and crystal. Their eyes resemble cut or polished gemstones, sometimes luminous and sometimes matte. Across their forms run seams of crystalline structure, like living architecture written into flesh.
 
 Their most sacred symbol is the Spiral Forge-Ring, a looping structure of earth, metal, and darkness. It represents creation without rest, a cycle that never settles into final form.
 
