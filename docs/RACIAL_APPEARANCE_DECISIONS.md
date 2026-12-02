@@ -6,7 +6,7 @@
 
 To give the four peoples a clearer visual identity, I am defining their shared anatomy and racial distinctions while preserving individual variation. The Verdani in particular should retain broad variation reflecting their living, growing and changing elemental nature, within boundaries still to be defined.
 
-Each numbered heading corresponds to a question in the review. Confirmed answers are recorded here, with rejected proposals and unresolved details identified where relevant. ChatGPT (GPT-6.2) reviewed the world archive and game content, organized the questions, and documented my decisions. This record establishes the approved direction; integration into individual lore entries and game content is separate work.
+Each numbered heading corresponds to a question in the review. Confirmed answers are recorded here, with rejected proposals and unresolved details identified where relevant. ChatGPT (GPT-6.2) reviewed the world archive and game content, organized the questions, and documented my decisions. This record establishes the approved direction. The [world-lore integration](RACIAL_CANON_INTEGRATION_PLAN.md) was completed on 2026-12-02; downstream game and artwork review remains separate.
 
 ## Shared racial anatomy
 
@@ -523,4 +523,4 @@ The precise nutritional requirements, suitable varieties of aromas and waters, a
 - [Divine laws](../Pantheon/Divine_Laws.md)
 - [General decision record](DECISIONS.md)
 
-The creative review is complete. Its approved decisions establish the direction for future lore and artwork. Integration into individual race entries remains separate work, except for the explicitly authorized Rokur canon corrections recorded under decision 29. Open details, including exact lifespans, unresolved anatomical and physiological mechanisms, and the proposed regional variations and geography of Evergrove, remain open. Legacy artwork has not received a complete visual audit.
+The creative review is complete. Its approved decisions establish the direction for future lore and artwork. The [world-lore integration pass](RACIAL_CANON_INTEGRATION_PLAN.md) incorporated all 64 approved decisions and the nourishment supplement into the canonical articles on 2026-12-02. The previously authorized Rokur game encounter correction remains in place. Open details, including exact lifespans, unresolved anatomical and physiological mechanisms, and the proposed regional variations and geography of Evergrove, remain open. Legacy artwork has not received a complete visual audit.
