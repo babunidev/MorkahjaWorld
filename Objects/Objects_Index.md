@@ -17,6 +17,7 @@
 
 ## [Clothing and Protection](Clothing_and_Protection.md)
 
+- [Materials and attire](Clothing_and_Protection.md#materials-and-attire)
 - [Frostfire Mantle](Clothing_and_Protection.md#frostfire-mantle)
 - [Avalanche Aegis](Clothing_and_Protection.md#avalanche-aegis)
 - [Forest Cloak](Clothing_and_Protection.md#forest-cloak)
@@ -37,6 +38,7 @@
 
 ## [Food and Healing](Food_and_Healing.md)
 
+- [Elemental nourishment](Food_and_Healing.md#elemental-nourishment)
 - [Healing Elixir](Food_and_Healing.md#healing-elixir)
 - [Soothing Wrap](Food_and_Healing.md#soothing-wrap)
 - [Verdani Sourdough](Food_and_Healing.md#verdani-sourdough)
