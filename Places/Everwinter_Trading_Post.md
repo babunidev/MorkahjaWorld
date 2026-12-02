@@ -1,6 +1,6 @@
 # Everwinter Trading Post
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Southern outpost  
 **Region:** [Everwinter Valley](Everwinter_Valley.md)
