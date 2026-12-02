@@ -1,6 +1,6 @@
 # Celesterra
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Subterranean sky-city and [Aevis](../Races/Aevis.md) heartland  
 **Associated peoples:** [Aevis](../Races/Aevis.md), [Grimnir](../Races/Grimnir.md)  
