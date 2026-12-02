@@ -1,6 +1,6 @@
 # Ethera's Vale
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Central grassland region  
 **Part of:** [Ethera](Ethera.md), the living creation beneath the land  
