@@ -36,7 +36,7 @@ Verdani shape water into a key form, allowing them to open or seal doors and che
 
 ## Aquaflavor Elixir
 
-Verdani cooks infuse food with magically enhanced water, deepening its flavor and giving the meal restorative properties.
+Verdani cooks infuse ordinary food with magically enhanced water, deepening its flavor and giving the meal restorative properties. Waters of different origins and qualities contribute to their elemental nourishment.
 
 ## Rivulet Ascension
 
