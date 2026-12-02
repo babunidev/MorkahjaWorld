@@ -2,6 +2,10 @@
 
 [All lore](../Lore_Index.md)
 
+## Elemental nourishment
+
+All four peoples eat ordinary food. Their elemental nature also shapes what nourishes them: [Grimnir](../Races/Grimnir.md) replenish living minerals, [Aevis](../Races/Aevis.md) derive nourishment from aromas alongside meals, [Rokur](../Races/Rokur.md) enrich food through fire, smoke and spices, and [Verdani](../Races/Verdani.md) draw elemental nourishment from waters of differing origins and qualities. These traditions complement ordinary nourishment; exact nutritional requirements remain unknown.
+
 ## Healing Elixir
 
 A clear, soothing elixir contained in a simple glass vial. It possesses the ability to mend wounds and restore vitality when consumed.
