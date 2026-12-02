@@ -24,7 +24,7 @@ Drawing from the purity of the air, Aevis can channel a soothing wind that mends
 
 ## Celestial Brew
 
-Using their affinity with the air, Aevis can masterfully blend ingredients, enhancing flavors to create dishes that taste otherworldly and can even provide minor magical effects.
+Using their affinity with the air, Aevis can masterfully blend ingredients, enhancing flavors to create dishes that taste otherworldly and can even provide minor magical effects. Fragrant ingredients and the aromas released in preparation provide actual elemental nourishment to Aevis alongside the ordinary food.
 
 ## Gale Seeker
 
