@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-02 — Rokur portrait audit completed
+
+- Recorded downstream inspection of all 172 registered Rokur portraits, with no clear visible canon contradiction. Updated integration record and roadmap: 189/923 assets inspected, 185 compatible, four ambiguous, 734 pending. ChatGPT (GPT-6.2). [Game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md). No lore, assets or gameplay changes.
+
 ## 2026-12-02 — Stonefist Ironwill and downstream review
 
 - Confirmed Stonefist Ironwill as female and corrected the world article (6552a16); the game encounter was already correct. World review now records 59 revised and 48 compatible files. Updated integration record and roadmap with [downstream source-text pass and initial artwork audit](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md). ChatGPT (GPT-6.2). Visual review remains incomplete.
