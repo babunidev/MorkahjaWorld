@@ -2,7 +2,7 @@
 
 **Creative:** Babuni  
 **Date:** 2026-12-02  
-**Status:** Plan prepared; full lore integration not started.  
+**Status:** World-lore integration pass completed on 2026-12-02; one recorded character discrepancy and explicitly open decisions remain; downstream game and artwork review not started.  
 **Authority:** [Racial Appearance Decisions](RACIAL_APPEARANCE_DECISIONS.md), [Divine Laws](../Pantheon/Divine_Laws.md), and existing canon where not superseded by approved decisions.  
 **Inventory baseline:** [3bded48](https://github.com/babunidev/MorkahjaWorld/tree/3bded4822314e1dd1457cc1fd71729c5185afab4), 107 Markdown lore documents; tree listing complete.
 
@@ -14,7 +14,7 @@ After completing my 64-topic review, the next task is to bring the existing worl
 - Preserve the world's names, chronology, character identities, geographical relationships, narrative voice, established customs and intentional mysteries. Make targeted revisions rather than wholesale stylistic rewrites.
 - Treat decision 29's world overview and game encounter corrections as previously committed, not as evidence of a complete cleanup.
 - Where a confirmed decision explicitly supersedes earlier canon, revise the affected active lore and record the reason. Where sources conflict without an approved resolution, record the passages and leave the disputed detail open. Do not equate inhabitants' beliefs with cosmological facts.
-- This is a revision plan, not authorization inferred to execute every edit immediately. No canonical lore is changed by preparing it. The game repository is a separate downstream consistency review; do not change game mechanics, player data, maps, assets, deployment or other software as part of the world-lore revision.
+- The plan was prepared before revision authorization. Babuni subsequently authorized execution on 2026-12-02; the world-lore changes integrate approved decisions, not additional creative rulings. The game repository is a separate downstream consistency review; do not change game mechanics, player data, maps, assets, deployment or other software as part of the world-lore revision.
 
 ## Phase 1 — Establish the canonical foundations (12 documents)
 
@@ -90,7 +90,40 @@ Compare every decision against its target articles. Review each changed passage 
 | 64 | Magic Corruption; Corrupted Peoples | Race references, affected creatures and historical accounts |
 | Food supplement | Four race physiology/culture sections; Grimnir Life and Care; four culinary arts; Food and Healing | Hospitality, markets and meal descriptions |
 
-This matrix covers all 64 numbered decisions and the supplementary food decision. Individual entries must receive specific destination links as their integration is verified; the matrix is not evidence that the edits already exist.
+This matrix covers all 64 numbered decisions and the supplementary food decision. The following verified integration destinations document the execution of this matrix.
+
+## Verified integration destinations
+
+The confirmed decisions and nourishment supplement have been incorporated into the following canonical sections. The shared decisions are distributed across the four race articles and world overview rather than duplicated as a second independent canon.
+
+| Decisions | Integrated source sections |
+| --- | --- |
+| 01 | [Divine laws](../Pantheon/Divine_Laws.md#the-nature-and-conduct-of-the-gods), [Pantheon](../Pantheon/Elemental_Pantheon.md), [created races](../Overview/World_Overview.md#created-races) |
+| 02–06, 10 | [Aevis appearance](../Races/Aevis.md#appearance-and-symbolism), [Grimnir appearance](../Races/Grimnir.md#appearance-and-symbolism), [Rokur appearance](../Races/Rokur.md#appearance-and-symbolism), [Verdani appearance](../Races/Verdani.md#appearance-and-symbolism), [world overview](../Overview/World_Overview.md#created-races) |
+| 07–09 | Race physiology and lifecycle: [Aevis](../Races/Aevis.md#physiology-and-nature), [Grimnir](../Races/Grimnir.md#physiology-and-nature), [Rokur](../Races/Rokur.md#physiology-and-nature), [Verdani](../Races/Verdani.md#physiology-and-nature); [birth and upbringing](../Traditions/Grimnir_Birth_and_Community.md#birth-and-upbringing) |
+| 11–17 | [Aevis appearance](../Races/Aevis.md#appearance-and-symbolism) |
+| 18 | [Aevis environment](../Races/Aevis.md#homeland-and-environment), [subterranean cities](../Places/Aevis_Subterranean_Cities.md), [Celesterra](../Places/Celesterra.md), [Aetherion](../Places/Aetherion.md), [healing and hospitality](../Traditions/Healing_and_Hospitality.md) |
+| 19–24 | [Grimnir appearance](../Races/Grimnir.md#appearance-and-symbolism) |
+| 25–27 | [Grimnir physiology](../Races/Grimnir.md#physiology-and-nature), [adornment](../Magic/Grimnir_Arts.md#living-stone-adornment), [bodily fluids](../Traditions/Grimnir_Life_and_Care.md#bodily-fluids-and-injuries) |
+| 28 | [Grimnir lifecycle](../Races/Grimnir.md#lifecycle), [nurseries](../Places/Stone_Nurseries.md) |
+| 29–37 | [Rokur appearance](../Races/Rokur.md#appearance-and-symbolism), [physiology](../Races/Rokur.md#physiology-and-nature) |
+| 38 | [Rokur environment](../Races/Rokur.md#homeland-and-environment), [Fyrskar](../Places/Fyrskar_Mountains.md), [citadels](../Places/Rokur_Mountain_Citadels.md) |
+| 39–50 | [Verdani appearance](../Races/Verdani.md#appearance-and-symbolism), [physiology](../Races/Verdani.md#physiology-and-nature), [plants and materials](../Nature/Plants_and_Materials.md) |
+| 51–52 | [Verdani lifecycle](../Races/Verdani.md#lifecycle), [internal diversity](../Races/Verdani.md#internal-diversity), [Evergrove](../Places/Evergrove.md); only approved principles are integrated |
+| 53–59 | Arts and aesthetics: [Aevis](../Races/Aevis.md#arts-and-aesthetic-systems), [Grimnir](../Races/Grimnir.md#arts-and-aesthetic-systems), [Rokur](../Races/Rokur.md#arts-and-aesthetic-systems), [Verdani](../Races/Verdani.md#arts-and-aesthetic-systems); [clothing and protection](../Objects/Clothing_and_Protection.md#materials-and-attire) |
+| 60–63 | [Created races](../Overview/World_Overview.md#created-races), [race index](../Races/Races_Index.md), [elemental foundation](../Magic/Elemental_Foundation.md), and four race articles |
+| 64 | [Corrupted race forms](../Magic/Magic_Corruption.md#corrupted-race-forms), [corrupted peoples](../Creatures/Corrupted_Peoples.md) |
+| Nourishment | [Food and healing](../Objects/Food_and_Healing.md#elemental-nourishment), [Grimnir nourishment](../Traditions/Grimnir_Life_and_Care.md#nourishment), [Lavastone Culinary](../Magic/Grimnir_Arts.md#lavastone-culinary), [Celestial Brew](../Magic/Aevis_Arts.md#celestial-brew), [Caldera Culinary](../Magic/Rokur_Arts.md#caldera-culinary), [Aquaflavor Elixir](../Magic/Verdani_Arts.md#aquaflavor-elixir), and four race articles |
+
+## Execution results — 2026-12-02
+
+- 107/107 inventory documents assessed: 58 revised (including navigation-only fixes), 48 compatible without changes, 1 blocked for an unresolved cross-source character discrepancy.
+- [Verified lore changes](https://github.com/babunidev/MorkahjaWorld/compare/0f91c52f5d8d818abee7d904e30762753656823d...5daf3366e109b2507c5a3d8a8c27c9518dd0919a): 70 commits, 58 modified files, no additions, deletions or renames of lore documents.
+- All 64 numbered decisions and the nourishment supplement have canonical destinations. Decisions 01–64 were retained in the decision record. The original source articles, their interconnections and unrelated compatible lore remain intact.
+- A context-aware follow-up scan covered the complete 107-file inventory for targeted obsolete elemental/anatomical references and known broken path patterns. Corrected discovered paths referring to former folder names and parent-directory README links. The main integration section headings were checked. This is not a claim that every Markdown anchor or every possible semantic ambiguity in the archive has been exhaustively tested.
+- **Outstanding discrepancy:** [Stonefist Ironwill](../People/Travellers_and_Witnesses.md) is described as male in the world archive; [game encounter 20018](https://github.com/babunidev/Morkahja/blob/main/server/game/encountersdata.json) uses female pronouns. Current game text verified during this pass. Both versions remain unchanged pending the creative's decision.
+- Open physiology, lifespan, inheritance, sensory mechanisms, reproductive specifics, digit counts and Evergrove's proposed regional geography remain open; no additional decisions were made.
+- The game repository was read for the named discrepancy only in this execution; no game files, assets, mechanics, deployment or player data were changed. Phase 6 remains outside the executed world-lore scope.
 
 ## Known issues and open boundaries
 
@@ -123,125 +156,125 @@ Use the checklist below as the working inventory. A check means the file has bee
 
 ### 1 — Foundations and racial source articles (12 files)
 
-- [ ] [Pantheon/Divine_Essences.md](../Pantheon/Divine_Essences.md)
-- [ ] [Pantheon/Divine_Laws.md](../Pantheon/Divine_Laws.md)
-- [ ] [Pantheon/Elemental_Pantheon.md](../Pantheon/Elemental_Pantheon.md)
-- [ ] [Pantheon/Pantheon_Index.md](../Pantheon/Pantheon_Index.md)
-- [ ] [Races/Aevis.md](../Races/Aevis.md)
-- [ ] [Races/Grimnir.md](../Races/Grimnir.md)
-- [ ] [Races/Races_Index.md](../Races/Races_Index.md)
-- [ ] [Races/Rokur.md](../Races/Rokur.md)
-- [ ] [Races/Verdani.md](../Races/Verdani.md)
-- [ ] [Overview/Overview_Index.md](../Overview/Overview_Index.md)
-- [ ] [Overview/World_Identity.md](../Overview/World_Identity.md)
-- [ ] [Overview/World_Overview.md](../Overview/World_Overview.md)
+- [x] [Pantheon/Divine_Essences.md](../Pantheon/Divine_Essences.md) — **compatible** (no change required for this pass).
+- [x] [Pantheon/Divine_Laws.md](../Pantheon/Divine_Laws.md) — **revised** (01; 6d5d34b).
+- [x] [Pantheon/Elemental_Pantheon.md](../Pantheon/Elemental_Pantheon.md) — **revised** (01; 244bd38).
+- [x] [Pantheon/Pantheon_Index.md](../Pantheon/Pantheon_Index.md) — **compatible** (no change required for this pass).
+- [x] [Races/Aevis.md](../Races/Aevis.md) — **revised** (01–18, 53–63, nourishment; 13c8a16).
+- [x] [Races/Grimnir.md](../Races/Grimnir.md) — **revised** (01–10, 19–28, 53–63, nourishment; 0d265fe, e6f2c19).
+- [x] [Races/Races_Index.md](../Races/Races_Index.md) — **revised** (60–63, navigation; 91fafdc).
+- [x] [Races/Rokur.md](../Races/Rokur.md) — **revised** (01–10, 29–38, 53–63, nourishment; ea8262b, 10f6b55).
+- [x] [Races/Verdani.md](../Races/Verdani.md) — **revised** (01–10, 39–63, nourishment; fb87cfa, b7255a2).
+- [x] [Overview/Overview_Index.md](../Overview/Overview_Index.md) — **compatible** (no change required for this pass).
+- [x] [Overview/World_Identity.md](../Overview/World_Identity.md) — **compatible** (no change required for this pass).
+- [x] [Overview/World_Overview.md](../Overview/World_Overview.md) — **revised** (01–04, 29, 60–63; ebfa41f, 123c984).
 
 ### 2 — Physiology in practice (31 files)
 
-- [ ] [Magic/Aevis_Arts.md](../Magic/Aevis_Arts.md)
-- [ ] [Magic/Common_Arts.md](../Magic/Common_Arts.md)
-- [ ] [Magic/Divine_Orientation.md](../Magic/Divine_Orientation.md)
-- [ ] [Magic/Elemental_Foundation.md](../Magic/Elemental_Foundation.md)
-- [ ] [Magic/Grimnir_Arts.md](../Magic/Grimnir_Arts.md)
-- [ ] [Magic/Magic_Corruption.md](../Magic/Magic_Corruption.md)
-- [ ] [Magic/Magic_Index.md](../Magic/Magic_Index.md)
-- [ ] [Magic/Magical_Phenomena.md](../Magic/Magical_Phenomena.md)
-- [ ] [Magic/Rokur_Arts.md](../Magic/Rokur_Arts.md)
-- [ ] [Magic/Verdani_Arts.md](../Magic/Verdani_Arts.md)
-- [ ] [Traditions/Elemental_Music.md](../Traditions/Elemental_Music.md)
-- [ ] [Traditions/Grimnir_Birth_and_Community.md](../Traditions/Grimnir_Birth_and_Community.md)
-- [ ] [Traditions/Grimnir_Life_and_Care.md](../Traditions/Grimnir_Life_and_Care.md)
-- [ ] [Traditions/Grimnir_Settlement_Life.md](../Traditions/Grimnir_Settlement_Life.md)
-- [ ] [Traditions/Healing_and_Hospitality.md](../Traditions/Healing_and_Hospitality.md)
-- [ ] [Traditions/Memory_and_Knowledge.md](../Traditions/Memory_and_Knowledge.md)
-- [ ] [Traditions/Traditions_Index.md](../Traditions/Traditions_Index.md)
-- [ ] [Objects/Chests_and_Vaults.md](../Objects/Chests_and_Vaults.md)
-- [ ] [Objects/Clothing_and_Protection.md](../Objects/Clothing_and_Protection.md)
-- [ ] [Objects/Food_and_Healing.md](../Objects/Food_and_Healing.md)
-- [ ] [Objects/Frostweaver_Relics.md](../Objects/Frostweaver_Relics.md)
-- [ ] [Objects/Instruments_and_Resonance.md](../Objects/Instruments_and_Resonance.md)
-- [ ] [Objects/Keys_and_Seals.md](../Objects/Keys_and_Seals.md)
-- [ ] [Objects/Objects_Index.md](../Objects/Objects_Index.md)
-- [ ] [Objects/Relics_and_Enigmas.md](../Objects/Relics_and_Enigmas.md)
-- [ ] [Objects/Sacred_Relics.md](../Objects/Sacred_Relics.md)
-- [ ] [Objects/Unresolved_Relic_Names.md](../Objects/Unresolved_Relic_Names.md)
-- [ ] [Objects/Wayfinding_Objects.md](../Objects/Wayfinding_Objects.md)
-- [ ] [Objects/Weapons_and_Tools.md](../Objects/Weapons_and_Tools.md)
-- [ ] [Nature/Nature_Index.md](../Nature/Nature_Index.md)
-- [ ] [Nature/Plants_and_Materials.md](../Nature/Plants_and_Materials.md)
+- [x] [Magic/Aevis_Arts.md](../Magic/Aevis_Arts.md) — **revised** (nourishment; 89e9a22).
+- [x] [Magic/Common_Arts.md](../Magic/Common_Arts.md) — **compatible** (no change required for this pass).
+- [x] [Magic/Divine_Orientation.md](../Magic/Divine_Orientation.md) — **compatible** (no change required for this pass).
+- [x] [Magic/Elemental_Foundation.md](../Magic/Elemental_Foundation.md) — **revised** (01, 09, 60–63, nourishment; 1d61578).
+- [x] [Magic/Grimnir_Arts.md](../Magic/Grimnir_Arts.md) — **revised** (23, 25–27, nourishment; 22cadd5).
+- [x] [Magic/Magic_Corruption.md](../Magic/Magic_Corruption.md) — **revised** (64; 95c764f; navigation 8b818d9).
+- [x] [Magic/Magic_Index.md](../Magic/Magic_Index.md) — **compatible** (no change required for this pass).
+- [x] [Magic/Magical_Phenomena.md](../Magic/Magical_Phenomena.md) — **compatible** (no change required for this pass).
+- [x] [Magic/Rokur_Arts.md](../Magic/Rokur_Arts.md) — **revised** (nourishment; 46e5f9f).
+- [x] [Magic/Verdani_Arts.md](../Magic/Verdani_Arts.md) — **revised** (nourishment; 082381f).
+- [x] [Traditions/Elemental_Music.md](../Traditions/Elemental_Music.md) — **compatible** (no change required for this pass).
+- [x] [Traditions/Grimnir_Birth_and_Community.md](../Traditions/Grimnir_Birth_and_Community.md) — **revised** (04, 07–08; fafb4e0).
+- [x] [Traditions/Grimnir_Life_and_Care.md](../Traditions/Grimnir_Life_and_Care.md) — **revised** (25–28, nourishment; 674f35b).
+- [x] [Traditions/Grimnir_Settlement_Life.md](../Traditions/Grimnir_Settlement_Life.md) — **compatible** (no change required for this pass).
+- [x] [Traditions/Healing_and_Hospitality.md](../Traditions/Healing_and_Hospitality.md) — **revised** (18, 26, nourishment; 6fb981d).
+- [x] [Traditions/Memory_and_Knowledge.md](../Traditions/Memory_and_Knowledge.md) — **revised** (08 and Divine Laws; 8439843).
+- [x] [Traditions/Traditions_Index.md](../Traditions/Traditions_Index.md) — **revised** (navigation; b1ed9bd).
+- [x] [Objects/Chests_and_Vaults.md](../Objects/Chests_and_Vaults.md) — **compatible** (no change required for this pass).
+- [x] [Objects/Clothing_and_Protection.md](../Objects/Clothing_and_Protection.md) — **revised** (53–59; a2897ef).
+- [x] [Objects/Food_and_Healing.md](../Objects/Food_and_Healing.md) — **revised** (nourishment; d187f92).
+- [x] [Objects/Frostweaver_Relics.md](../Objects/Frostweaver_Relics.md) — **revised** (navigation; 8be6adf).
+- [x] [Objects/Instruments_and_Resonance.md](../Objects/Instruments_and_Resonance.md) — **compatible** (no change required for this pass).
+- [x] [Objects/Keys_and_Seals.md](../Objects/Keys_and_Seals.md) — **compatible** (no change required for this pass).
+- [x] [Objects/Objects_Index.md](../Objects/Objects_Index.md) — **revised** (navigation; 032681e).
+- [x] [Objects/Relics_and_Enigmas.md](../Objects/Relics_and_Enigmas.md) — **compatible** (no change required for this pass).
+- [x] [Objects/Sacred_Relics.md](../Objects/Sacred_Relics.md) — **compatible** (no change required for this pass).
+- [x] [Objects/Unresolved_Relic_Names.md](../Objects/Unresolved_Relic_Names.md) — **revised** (navigation; 83c1ad4).
+- [x] [Objects/Wayfinding_Objects.md](../Objects/Wayfinding_Objects.md) — **compatible** (no change required for this pass).
+- [x] [Objects/Weapons_and_Tools.md](../Objects/Weapons_and_Tools.md) — **compatible** (no change required for this pass).
+- [x] [Nature/Nature_Index.md](../Nature/Nature_Index.md) — **compatible** (no change required for this pass).
+- [x] [Nature/Plants_and_Materials.md](../Nature/Plants_and_Materials.md) — **revised** (49; 09fb8e4).
 
 ### 3 — Places and individual people (48 files)
 
-- [ ] [Places/Aetherion.md](../Places/Aetherion.md)
-- [ ] [Places/Aetherion_Landmarks.md](../Places/Aetherion_Landmarks.md)
-- [ ] [Places/Aevis_Subterranean_Cities.md](../Places/Aevis_Subterranean_Cities.md)
-- [ ] [Places/Atranor.md](../Places/Atranor.md)
-- [ ] [Places/Blackwood_Abyss.md](../Places/Blackwood_Abyss.md)
-- [ ] [Places/Celesterra.md](../Places/Celesterra.md)
-- [ ] [Places/Convergence_Core.md](../Places/Convergence_Core.md)
-- [ ] [Places/Deepstone_Hollow.md](../Places/Deepstone_Hollow.md)
-- [ ] [Places/Eldertree_Forest.md](../Places/Eldertree_Forest.md)
-- [ ] [Places/Eldertree_Landmarks.md](../Places/Eldertree_Landmarks.md)
-- [ ] [Places/Emerald_Realm_of_the_Liani.md](../Places/Emerald_Realm_of_the_Liani.md)
-- [ ] [Places/Eternal_Twilight_Grove.md](../Places/Eternal_Twilight_Grove.md)
-- [ ] [Places/Ethera.md](../Places/Ethera.md)
-- [ ] [Places/Etheras_Vale.md](../Places/Etheras_Vale.md)
-- [ ] [Places/Evergrove.md](../Places/Evergrove.md)
-- [ ] [Places/Everwinter_Cave.md](../Places/Everwinter_Cave.md)
-- [ ] [Places/Everwinter_Trading_Post.md](../Places/Everwinter_Trading_Post.md)
-- [ ] [Places/Everwinter_Valley.md](../Places/Everwinter_Valley.md)
-- [ ] [Places/Frostfall_Cascade.md](../Places/Frostfall_Cascade.md)
-- [ ] [Places/Frostforged_Vault.md](../Places/Frostforged_Vault.md)
-- [ ] [Places/Frostweaver_Palace_Ruins.md](../Places/Frostweaver_Palace_Ruins.md)
-- [ ] [Places/Frostwind_Landmarks.md](../Places/Frostwind_Landmarks.md)
-- [ ] [Places/Frostwind_Mountains.md](../Places/Frostwind_Mountains.md)
-- [ ] [Places/Fyrskar_Mountains.md](../Places/Fyrskar_Mountains.md)
-- [ ] [Places/Grimnir_Skylands.md](../Places/Grimnir_Skylands.md)
-- [ ] [Places/Hearthguard_Sanctuary.md](../Places/Hearthguard_Sanctuary.md)
-- [ ] [Places/Karrhu.md](../Places/Karrhu.md)
-- [ ] [Places/Keldor.md](../Places/Keldor.md)
-- [ ] [Places/Keldor_Landmarks.md](../Places/Keldor_Landmarks.md)
-- [ ] [Places/Nerevals_Sanctuary.md](../Places/Nerevals_Sanctuary.md)
-- [ ] [Places/Northern_Skyland_Clusters.md](../Places/Northern_Skyland_Clusters.md)
-- [ ] [Places/Ohgar.md](../Places/Ohgar.md)
-- [ ] [Places/Pantheon_Temple.md](../Places/Pantheon_Temple.md)
-- [ ] [Places/Places_Index.md](../Places/Places_Index.md)
-- [ ] [Places/Raided_Verdani_Village.md](../Places/Raided_Verdani_Village.md)
-- [ ] [Places/Rogue_Skylands.md](../Places/Rogue_Skylands.md)
-- [ ] [Places/Rokur_Mountain_Citadels.md](../Places/Rokur_Mountain_Citadels.md)
-- [ ] [Places/Skyreach_Peak.md](../Places/Skyreach_Peak.md)
-- [ ] [Places/Stone_Nurseries.md](../Places/Stone_Nurseries.md)
-- [ ] [Places/Unplaced_Lands.md](../Places/Unplaced_Lands.md)
-- [ ] [Places/Vale_Landmarks.md](../Places/Vale_Landmarks.md)
-- [ ] [Places/Verdanis_Vigil.md](../Places/Verdanis_Vigil.md)
-- [ ] [People/Everwinter_Figures.md](../People/Everwinter_Figures.md)
-- [ ] [People/Keldor_Witnesses.md](../People/Keldor_Witnesses.md)
-- [ ] [People/Orders_and_Keepers.md](../People/Orders_and_Keepers.md)
-- [ ] [People/People_Index.md](../People/People_Index.md)
-- [ ] [People/Stoneguard.md](../People/Stoneguard.md)
-- [ ] [People/Travellers_and_Witnesses.md](../People/Travellers_and_Witnesses.md)
+- [x] [Places/Aetherion.md](../Places/Aetherion.md) — **revised** (18; 9b7b0d3; navigation 66e19a3).
+- [x] [Places/Aetherion_Landmarks.md](../Places/Aetherion_Landmarks.md) — **compatible** (no change required for this pass).
+- [x] [Places/Aevis_Subterranean_Cities.md](../Places/Aevis_Subterranean_Cities.md) — **revised** (18; d1a0051; navigation 4c7b70f).
+- [x] [Places/Atranor.md](../Places/Atranor.md) — **compatible** (no change required for this pass).
+- [x] [Places/Blackwood_Abyss.md](../Places/Blackwood_Abyss.md) — **revised** (navigation; 2e5c39d).
+- [x] [Places/Celesterra.md](../Places/Celesterra.md) — **revised** (18; 037b59e; navigation 38eee99).
+- [x] [Places/Convergence_Core.md](../Places/Convergence_Core.md) — **revised** (navigation; 055afa7).
+- [x] [Places/Deepstone_Hollow.md](../Places/Deepstone_Hollow.md) — **compatible** (no change required for this pass).
+- [x] [Places/Eldertree_Forest.md](../Places/Eldertree_Forest.md) — **revised** (navigation; 6ffe521).
+- [x] [Places/Eldertree_Landmarks.md](../Places/Eldertree_Landmarks.md) — **compatible** (no change required for this pass).
+- [x] [Places/Emerald_Realm_of_the_Liani.md](../Places/Emerald_Realm_of_the_Liani.md) — **revised** (navigation; 4fac27f).
+- [x] [Places/Eternal_Twilight_Grove.md](../Places/Eternal_Twilight_Grove.md) — **revised** (navigation; 385b8cc).
+- [x] [Places/Ethera.md](../Places/Ethera.md) — **revised** (navigation; 44bee86).
+- [x] [Places/Etheras_Vale.md](../Places/Etheras_Vale.md) — **revised** (navigation; f22c361).
+- [x] [Places/Evergrove.md](../Places/Evergrove.md) — **revised** (52; 15ec41a; navigation f2f338d).
+- [x] [Places/Everwinter_Cave.md](../Places/Everwinter_Cave.md) — **revised** (navigation; 2b0bbc0).
+- [x] [Places/Everwinter_Trading_Post.md](../Places/Everwinter_Trading_Post.md) — **revised** (navigation; c5098e8).
+- [x] [Places/Everwinter_Valley.md](../Places/Everwinter_Valley.md) — **revised** (navigation; 6256575).
+- [x] [Places/Frostfall_Cascade.md](../Places/Frostfall_Cascade.md) — **revised** (navigation; b1e9c8b).
+- [x] [Places/Frostforged_Vault.md](../Places/Frostforged_Vault.md) — **revised** (navigation; f9632f3).
+- [x] [Places/Frostweaver_Palace_Ruins.md](../Places/Frostweaver_Palace_Ruins.md) — **revised** (navigation; e95f616).
+- [x] [Places/Frostwind_Landmarks.md](../Places/Frostwind_Landmarks.md) — **compatible** (no change required for this pass).
+- [x] [Places/Frostwind_Mountains.md](../Places/Frostwind_Mountains.md) — **revised** (navigation; 7c37299).
+- [x] [Places/Fyrskar_Mountains.md](../Places/Fyrskar_Mountains.md) — **revised** (29, 38; a599050; navigation 1c98076).
+- [x] [Places/Grimnir_Skylands.md](../Places/Grimnir_Skylands.md) — **revised** (navigation; 3560110).
+- [x] [Places/Hearthguard_Sanctuary.md](../Places/Hearthguard_Sanctuary.md) — **compatible** (no change required for this pass).
+- [x] [Places/Karrhu.md](../Places/Karrhu.md) — **compatible** (no change required for this pass).
+- [x] [Places/Keldor.md](../Places/Keldor.md) — **revised** (navigation; d3ac36a).
+- [x] [Places/Keldor_Landmarks.md](../Places/Keldor_Landmarks.md) — **compatible** (no change required for this pass).
+- [x] [Places/Nerevals_Sanctuary.md](../Places/Nerevals_Sanctuary.md) — **revised** (navigation; 5a16c26).
+- [x] [Places/Northern_Skyland_Clusters.md](../Places/Northern_Skyland_Clusters.md) — **revised** (navigation; 5bb461d).
+- [x] [Places/Ohgar.md](../Places/Ohgar.md) — **compatible** (no change required for this pass).
+- [x] [Places/Pantheon_Temple.md](../Places/Pantheon_Temple.md) — **compatible** (no change required for this pass).
+- [x] [Places/Places_Index.md](../Places/Places_Index.md) — **compatible** (no change required for this pass).
+- [x] [Places/Raided_Verdani_Village.md](../Places/Raided_Verdani_Village.md) — **revised** (navigation; cccf156).
+- [x] [Places/Rogue_Skylands.md](../Places/Rogue_Skylands.md) — **revised** (navigation; 291be23).
+- [x] [Places/Rokur_Mountain_Citadels.md](../Places/Rokur_Mountain_Citadels.md) — **revised** (38; cf74436; navigation 94429ad).
+- [x] [Places/Skyreach_Peak.md](../Places/Skyreach_Peak.md) — **revised** (navigation; 9801550).
+- [x] [Places/Stone_Nurseries.md](../Places/Stone_Nurseries.md) — **revised** (04, 08; 36fae9c; navigation 37bb8a7).
+- [x] [Places/Unplaced_Lands.md](../Places/Unplaced_Lands.md) — **compatible** (no change required for this pass).
+- [x] [Places/Vale_Landmarks.md](../Places/Vale_Landmarks.md) — **compatible** (no change required for this pass).
+- [x] [Places/Verdanis_Vigil.md](../Places/Verdanis_Vigil.md) — **compatible** (no change required for this pass).
+- [x] [People/Everwinter_Figures.md](../People/Everwinter_Figures.md) — **revised** (navigation; dea491d).
+- [x] [People/Keldor_Witnesses.md](../People/Keldor_Witnesses.md) — **revised** (52; 103268a).
+- [x] [People/Orders_and_Keepers.md](../People/Orders_and_Keepers.md) — **compatible** (no change required for this pass).
+- [x] [People/People_Index.md](../People/People_Index.md) — **compatible** (no change required for this pass).
+- [x] [People/Stoneguard.md](../People/Stoneguard.md) — **compatible** (no change required for this pass).
+- [x] [People/Travellers_and_Witnesses.md](../People/Travellers_and_Witnesses.md) — **blocked** for Stonefist Ironwill's conflicting descriptions; otherwise no racial revision required.
 
 ### 4 — Corruption, creatures and historical continuity (14 files)
 
-- [ ] [Creatures/Corrupted_Peoples.md](../Creatures/Corrupted_Peoples.md)
-- [ ] [Creatures/Creatures_Index.md](../Creatures/Creatures_Index.md)
-- [ ] [Creatures/Everwinter_Beings.md](../Creatures/Everwinter_Beings.md)
-- [ ] [Creatures/Guardians_and_Spirits.md](../Creatures/Guardians_and_Spirits.md)
-- [ ] [Creatures/Karrhu_and_Winged_Creatures.md](../Creatures/Karrhu_and_Winged_Creatures.md)
-- [ ] [Creatures/Keldor_Creatures.md](../Creatures/Keldor_Creatures.md)
-- [ ] [Creatures/Nagar.md](../Creatures/Nagar.md)
-- [ ] [Creatures/Peoples_of_the_Ravage.md](../Creatures/Peoples_of_the_Ravage.md)
-- [ ] [Creatures/Unresolved_Creature_Traditions.md](../Creatures/Unresolved_Creature_Traditions.md)
-- [ ] [Creatures/Wolves_and_Liani.md](../Creatures/Wolves_and_Liani.md)
-- [ ] [WorldEvents/Urcogor_Ravage.md](../WorldEvents/Urcogor_Ravage.md)
-- [ ] [WorldEvents/World_Events_Index.md](../WorldEvents/World_Events_Index.md)
-- [ ] [WorldHistory/Frostweaver_Lore.md](../WorldHistory/Frostweaver_Lore.md)
-- [ ] [WorldHistory/World_History_Index.md](../WorldHistory/World_History_Index.md)
+- [x] [Creatures/Corrupted_Peoples.md](../Creatures/Corrupted_Peoples.md) — **revised** (64; 13b1000).
+- [x] [Creatures/Creatures_Index.md](../Creatures/Creatures_Index.md) — **compatible** (no change required for this pass).
+- [x] [Creatures/Everwinter_Beings.md](../Creatures/Everwinter_Beings.md) — **compatible** (no change required for this pass).
+- [x] [Creatures/Guardians_and_Spirits.md](../Creatures/Guardians_and_Spirits.md) — **compatible** (no change required for this pass).
+- [x] [Creatures/Karrhu_and_Winged_Creatures.md](../Creatures/Karrhu_and_Winged_Creatures.md) — **compatible** (no change required for this pass).
+- [x] [Creatures/Keldor_Creatures.md](../Creatures/Keldor_Creatures.md) — **compatible** (no change required for this pass).
+- [x] [Creatures/Nagar.md](../Creatures/Nagar.md) — **compatible** (no change required for this pass).
+- [x] [Creatures/Peoples_of_the_Ravage.md](../Creatures/Peoples_of_the_Ravage.md) — **compatible** (no change required for this pass).
+- [x] [Creatures/Unresolved_Creature_Traditions.md](../Creatures/Unresolved_Creature_Traditions.md) — **revised** (navigation; 5daf336).
+- [x] [Creatures/Wolves_and_Liani.md](../Creatures/Wolves_and_Liani.md) — **compatible** (no change required for this pass).
+- [x] [WorldEvents/Urcogor_Ravage.md](../WorldEvents/Urcogor_Ravage.md) — **compatible** (no change required for this pass).
+- [x] [WorldEvents/World_Events_Index.md](../WorldEvents/World_Events_Index.md) — **compatible** (no change required for this pass).
+- [x] [WorldHistory/Frostweaver_Lore.md](../WorldHistory/Frostweaver_Lore.md) — **compatible** (no change required for this pass).
+- [x] [WorldHistory/World_History_Index.md](../WorldHistory/World_History_Index.md) — **compatible** (no change required for this pass).
 
 ### 5 — Root navigation and cross-reference sweep (2 files)
 
-- [ ] [Lore_Index.md](../Lore_Index.md)
-- [ ] [Names_Index.md](../Names_Index.md)
+- [x] [Lore_Index.md](../Lore_Index.md) — **compatible** (no change required for this pass).
+- [x] [Names_Index.md](../Names_Index.md) — **revised** (19–24, navigation; b5e09ea).
 
 ## Completion criteria
 
