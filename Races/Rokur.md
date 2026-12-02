@@ -5,7 +5,7 @@
 **Associated tribunal:** [The Ignis Council](../Pantheon/Elemental_Pantheon.md#the-ignis-council)  
 **Homeland:** [Fyrskar Mountains](../Places/Fyrskar_Mountains.md)
 
-The Rokur, known as the Embersworn, are fire-born elemental beings manifested in towering humanoid form. With bodies of living flame shaped by will and discipline, they dwell in mountain citadels and hearth-lit halls. Masters of endurance and unity, they forge, endure, and thrive through communal strength and ritual firecraft rites.
+The Rokur, known as the Embersworn, are fire-born elemental beings manifested in powerful humanoid form. With bodies of living flame shaped by will and discipline, they dwell in mountain citadels and hearth-lit halls. Masters of endurance and unity, they forge, endure, and thrive through communal strength and ritual firecraft rites.
 
 They are not mortals gifted with fire. They are fire. More precisely, they are humanoid manifestations of primordial flame, fragments of elemental force shaped into stable form through divine influence and collective discipline.
 
@@ -260,7 +260,7 @@ The Rokur believe themselves to be direct expressions of this triad. Their bodie
 
 Ritual practices are centered around hearths. Communal prayer often resembles storytelling. Worship resembles participation. Sacred fires burn continuously in major settlements and are rarely allowed to extinguish.
 
-Regarding death, beliefs vary slightly between clans, but most agree on one principle: flame returns. Some claim souls rejoin the Ignis Council. Others believe consciousness disperses into the world's elemental currents. Most simply state: "No fire disappears. It changes shape."
+Regarding death, beliefs vary slightly between clans, but most agree on one principle: flame returns. Some claim souls rejoin the Ignis Council. Others believe consciousness disperses into the world's elemental currents. These are cultural interpretations, not exceptions to the shared laws of the enduring soul. Most simply state: "No fire disappears. It changes shape."
 
 ## Magic and Elemental System
 
