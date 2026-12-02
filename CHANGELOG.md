@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-02 — World-lore racial canon integration
+
+- Integrated all 64 approved racial decisions and the nourishment supplement into the existing lore. Revised the four race articles and related Pantheon, magic, traditions, regional, material and corruption references; repaired discovered obsolete internal paths. 107 lore files assessed, 58 modified, 48 compatible and one existing character-description conflict retained for author resolution. The [integration plan](docs/RACIAL_CANON_INTEGRATION_PLAN.md) records the verified changes, file outcomes and open boundaries. ChatGPT (GPT-6.2). No lore files deleted or renamed; no game or artwork changes in this pass.
+
 ## 2026-12-02 — Racial canon integration plan
 
 - Added `docs/RACIAL_CANON_INTEGRATION_PLAN.md` with a verified inventory of 107 lore documents, all 64 decisions and the nourishment supplement mapped to canonical destinations, phased revision scope, unresolved questions and completion criteria. Updated roadmap, decisions and development journal. ChatGPT (GPT-6.2). Planning only; no canonical lore or game content changed.
