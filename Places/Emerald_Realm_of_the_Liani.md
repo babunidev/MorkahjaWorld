@@ -1,6 +1,6 @@
 # Emerald Realm of the Liani
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Location:** Deep within [Eldertree Forest](Eldertree_Forest.md)  
 **Classification:** Liani refuge, hidden woodland realm  
