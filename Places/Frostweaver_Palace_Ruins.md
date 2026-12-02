@@ -1,6 +1,6 @@
 # Frostweaver Palace Ruins
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Monumental ancient ruins  
 **Region:** [Everwinter Valley](Everwinter_Valley.md)
@@ -9,7 +9,7 @@ The Frostweaver Palace Ruins are monumental remnants of an ancient Frostweaver s
 
 ## Associated Lore
 
-- [Nekalos](../World_History/Frostweaver_Lore.md#nekalos)
+- [Nekalos](../WorldHistory/Frostweaver_Lore.md#nekalos)
 - Nekalos Mechanism
 - [Seal of Nekalos](../Objects/Frostweaver_Relics.md#seal-of-nekalos)
 
