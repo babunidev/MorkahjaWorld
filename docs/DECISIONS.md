@@ -67,3 +67,7 @@ The 64-topic review and supplementary nourishment decision now establish my appr
 ## 2026-12-02 — World-lore integration of the racial decisions
 
 Babuni authorized implementation of the [racial canon integration plan](RACIAL_CANON_INTEGRATION_PLAN.md). ChatGPT (GPT-6.2) integrated the approved 64 decisions and nourishment supplement across the existing world archive, with no additional creative decisions. Of 107 assessed lore documents, 58 were revised, 48 required no change and one has a recorded unresolved character discrepancy. Stonefist Ironwill's conflicting gender descriptions remain untouched. Unresolved anatomical and physiological mechanisms and Evergrove geographical proposals remain open. Game content and artwork remain a separate downstream review.
+
+## 2026-12-02 — Stonefist Ironwill and downstream canon review
+
+Stonefist Ironwill is female, as confirmed by my decision and already described in game encounter 20018. ChatGPT (GPT-6.2) corrected the conflicting [world character entry](../People/Travellers_and_Witnesses.md#stonefist-ironwill) in commit `6552a16`. The [downstream game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md) integrates the previously approved racial canon into relevant game descriptions and records the remaining visual audit. No additional anatomy or geography was approved.
