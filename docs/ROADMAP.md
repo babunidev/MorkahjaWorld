@@ -24,7 +24,7 @@ This roadmap tracks the care and accessibility of the archive. It does not inven
 - [x] Resolve Stonefist Ironwill's identity (female) in the world archive.
 - [x] Downstream game source-text pass and complete visual asset inventory ([report](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md)).
 - [x] Complete individual audit of all 172 registered Rokur portraits; no clear visible contradiction found.
-- [ ] Complete individual artwork review: 67 of 923 files pending (all portrait files and high-priority encounter paintings inspected), 53 ambiguities to resolve; no replacements or release verified.
+- [ ] Complete individual artwork review: 35 of 923 files pending (all portrait files and high-priority encounter paintings inspected), 59 ambiguities to resolve; no replacements or release verified.
 
 The world-lore integration pass was completed on 2 December 2026: 107 documents assessed, 58 revised (including navigation repairs), 48 compatible, and one character-description conflict recorded without resolution. All approved decisions and nourishment are integrated; unresolved physiological details and Evergrove geographical proposals remain open. The character conflict was subsequently resolved: 59 revised, 48 compatible, no blocked files. The downstream source-text pass is committed; individual artwork review remains partial. No deadline or game-development schedule is implied.
 
