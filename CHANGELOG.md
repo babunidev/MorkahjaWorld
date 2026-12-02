@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-02 — Racial canon integration plan
+
+- Added `docs/RACIAL_CANON_INTEGRATION_PLAN.md` with a verified inventory of 107 lore documents, all 64 decisions and the nourishment supplement mapped to canonical destinations, phased revision scope, unresolved questions and completion criteria. Updated roadmap, decisions and development journal. ChatGPT (GPT-6.2). Planning only; no canonical lore or game content changed.
+
 ## 2026-12-02 — Racial appearance review completed
 
 - Recorded approved decision 64 on corrupted appearances, grounded in existing lore. Marked the 64-topic creative review complete and verified the numbered headings. Preserved unresolved details and distinguished the decision record from subsequent lore integration and artwork review. ChatGPT (GPT-6.2).
