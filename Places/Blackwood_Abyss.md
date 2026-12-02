@@ -1,11 +1,11 @@
 # Blackwood Abyss
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Location:** Beneath the cursed forest of [Keldor](Keldor.md)  
 **Classification:** Forbidden region, living labyrinth, ancient entity site  
 **Known access point:** The Blackwood Portal  
-**Related world event:** [The Urcogor Ravage](../World_Events/Urcogor_Ravage.md)  
+**Related world event:** [The Urcogor Ravage](../WorldEvents/Urcogor_Ravage.md)  
 **Elemental reading:** Darkness, Void, Nature, Spirit, corrupted memory
 
 The Blackwood Abyss is one of [Keldor](Keldor.md)'s oldest and least understood anomalies. Hidden beneath the cursed wilderness of the forest, it exists as both place and presence, defying ordinary geography, magic, and life.
