@@ -8,7 +8,7 @@ A rare reed can be cut into a whistle whose tone calls a spectral deer. Accounts
 
 ## Titanvine and Evergrove Vines
 
-Titanvine supplies the strong woven strands of the [Sturdy Net](../Objects/Weapons_and_Tools.md#sturdy-net). Resilient [Evergrove](../Places/Evergrove.md) vines form the [Verdani Whip](../Objects/Weapons_and_Tools.md#verdani-whip), with crystals set into its tip to sever ties of dark magic. These are distinct named materials; no shared species has been established.
+Titanvine supplies the strong woven strands of the [Sturdy Net](../Objects/Weapons_and_Tools.md#sturdy-net). Resilient [Evergrove](../Places/Evergrove.md) vines form the [Verdani Whip](../Objects/Weapons_and_Tools.md#verdani-whip), with crystals set into its tip to sever ties of dark magic. These are distinct named materials; no shared species has been established. Botanical formations growing as part of a Verdani's living water body are distinct from independent plants such as cultivated Evergrove vines.
 
 ## Woods of Craft
 
