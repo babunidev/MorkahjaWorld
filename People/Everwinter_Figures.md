@@ -12,7 +12,7 @@ Fergus is a friendly ice troll known for his appetite and hearty laugh. He is of
 
 ## Kaldric of Nekalos
 
-Once a Frostweaver mage, Kaldric now haunts Everwinter as a bitter, wailing spirit. Frosty winds coil around him, and his broken voice carries regret about the [Nekalos](../World_History/Frostweaver_Lore.md#nekalos) Mechanism. The catastrophe and his part in it remain unexplained.
+Once a Frostweaver mage, Kaldric now haunts Everwinter as a bitter, wailing spirit. Frosty winds coil around him, and his broken voice carries regret about the [Nekalos](../WorldHistory/Frostweaver_Lore.md#nekalos) Mechanism. The catastrophe and his part in it remain unexplained.
 
 ## Frostlace
 
