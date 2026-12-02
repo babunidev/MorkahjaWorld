@@ -31,11 +31,17 @@ This paradox is not viewed as suffering. It is viewed as purpose.
 
 ## Appearance and Symbolism
 
-Verdani possess elegant humanoid forms shaped from semi-liquid elemental water stabilized into coherent structure. Their silhouettes often resemble horned mammals of deserts and grasslands: deer, gazelle, goats, and antelope.
+Verdani possess graceful humanoid forms shaped from living elemental water. They are generally the smallest of the four peoples, with natural adult heights of 140–165 cm, slender limbs, narrow shoulders and small hands with delicate fingers. Their appearances range from nearly human to distinctly faun-like and botanical. Deer, goats, gazelles, antelopes and sheep offer familiar resemblances, which may coexist in one individual. These reflect elemental growth, not animal ancestry or separate subspecies.
 
-Branching horns rise from their heads like frozen currents. Horns continue growing throughout life and often reflect personality, age, philosophy, or regional lineage.
+Horns and antlers are characteristic living formations. They may branch like a tree, curve gently, curl like a ram's horns, rise in slender spirals or grow asymmetrically. Their surfaces resemble wood, bone, translucent water or polished organic material. They develop throughout life, reflecting inheritance, age, environment and individual growth, and may be adorned but not freely reshaped. Ears may be rounded, elongated and pointed, leaf-shaped, horizontally extended, drooping, botanical or translucent. Animal-like ears can move independently with sounds and emotions.
 
-Their skin appears smooth yet subtly mobile, as though movement exists beneath the surface. In sunlight, faint ripples travel beneath translucent layers. In darkness, reflections seem to linger too long.
+Faces remain expressive and capable of speech, from delicate human-like contours to animal-like noses and short muzzles. Natural markings and translucent areas may occur around cheeks, temples and forehead. Faun-like legs typically have elongated lower legs, raised heels and cloven hooves; human-like legs and feet with articulated toes and intermediate forms with hooves or hoof-like toes also occur. Each individual moves naturally according to their anatomy. Optional tails range from short deer- or goat-like forms to slender organic, trailing botanical or translucent water-like extensions. Horns, ears, legs and tails need not follow the same animal resemblance.
+
+Their skin may be jade, emerald, turquoise, pale blue, earthy brown, moss-green, ivory or familiar humanoid tones. Smooth, silky, finely furred, bark-like and leaf-like textures can coexist with opaque or translucent surfaces. Faint internal currents, leaf-vein patterns, ripples, dappled markings and subtle radiance distinguish their living water. In darkness, reflections seem to linger too long.
+
+Hair ranges from conventional-looking strands to leaves, grasses, vines, roots, underwater-vegetation-like strands and flowing translucent water. Blossoms and buds may grow within it. Greens, blues, browns, silver, ivory and seasonal hues occur naturally. Hair can be cut, braided and adorned. Eyes may have round or elongated animal-like pupils, recognizable irises, entirely luminous forms, internal ripple or leaf-vein patterns, or surfaces reflecting still water. Natural hues include emerald, jade, turquoise, sapphire, amber, brown and silver.
+
+Some Verdani develop blossoms, leaves, moss-like formations or trailing vegetation along horns, hair, shoulders and limbs. Such growth is sustained by their elemental nature, not independent plants, and may change seasonally. Others have no visible vegetation. Worn flowers and ornaments remain distinct from natural anatomy. Their affinity with water does not produce fish-like anatomy: Verdani have no fins, scales, webbed extremities or gills.
 
 Across their culture, one symbol appears repeatedly: the Spiral Bloom, a spiral expanding outward from a central droplet. To outsiders it resembles a flower. To the Verdani it represents identity itself: a center that flows without disappearing.
 
@@ -95,7 +101,9 @@ Internally, Verdani physiology functions through flow mechanics rather than orga
 
 Injury rarely produces blood. Instead, damage disrupts water-pattern integrity. Severe wounds create instability zones where form becomes difficult to maintain until repaired through rest, healing, or hydromancy.
 
-Aging is subtle. Rather than wrinkling or physical decline, Verdani experience clarity shifts. Young Verdani appear turbulent and luminous. Older Verdani become calmer, more transparent, and more reflective, as though the water within them has learned stillness.
+Aging is subtle. Verdani experience clarity shifts alongside familiar changes in proportions, facial features, wrinkles, hair color or strength. Young Verdani appear turbulent and luminous. Older Verdani become calmer, more transparent, and more reflective, as though the water within them has learned stillness. Horns continue growing; skin, hair, markings and botanical formations may change, blossom, wither or regrow naturally. Fundamental anatomy remains stable: these changes are growth rather than conscious shapeshifting.
+
+Masculine and feminine external features vary in facial contours, breasts, hips, shoulders and musculature without necessarily serving human biological functions. Verdani eat ordinary food and sleep. Waters of different origins and qualities contribute to their nourishment. [Aquaflavor Elixir](../Magic/Verdani_Arts.md#aquaflavor-elixir) enriches meals with magically enhanced water, flavor and restorative properties. Elemental water complements rather than replaces ordinary food.
 
 Environmental interaction remains important. Extreme freezing can rigidify their forms. Evaporation can weaken cohesion. Corruption spreads through contaminated water sources. None of these are usually instant dangers. Like rivers shaping stone, Verdani vulnerabilities are often gradual.
 
@@ -103,7 +111,7 @@ Perhaps their strangest trait is memory inheritance.
 
 Water remembers.
 
-During certain rituals, memories, emotions, skills, and fragments of identity may pass between individuals. A Verdani child may carry echoes of ancestors they never met. No Verdani begins life entirely alone.
+During certain rituals, memories, emotions, skills, and fragments of identity may pass between individuals. A Verdani child may carry echoes of ancestors they never met. Children also inherit recognizable physical features from their parents, such as horn shape, coloration, physique and elemental patterns. Physical inheritance is distinct from ritual memory transmission; its precise mechanism remains unknown. No Verdani begins life entirely alone.
 
 ## Lifecycle
 
@@ -113,7 +121,7 @@ New life begins within sacred oasis hearts connected to the root-vein systems of
 
 These rituals are called Convergences.
 
-Participants contribute fragments of memory, emotional resonance, and Currentheart essence into a forming water pattern. Over time, the pattern stabilizes. Eventually, it awakens.
+Participants contribute fragments of memory, emotional resonance, and Currentheart essence into a forming water pattern. Over time, the bodily pattern stabilizes. Eventually, it awakens. Convergences describe elemental formation and inherited resonance; the soul's passage into a new life follows the [Divine Laws](../Pantheon/Divine_Laws.md#the-right-to-reincarnation), whose exact physical process remains unknown.
 
 Newborn Verdani emerge already mobile. Their bodies are small and agile, constantly moving, climbing, splashing, and exploring with almost chaotic energy. Though lacking mature understanding, they possess strong instinctive control over motion and balance.
 
@@ -127,11 +135,11 @@ Death is viewed differently than among most peoples. Verdani do not fear dissolu
 
 As age advances, maintaining cohesion becomes less necessary. Currenthearts gradually loosen. The boundary between self and greater flow softens. Final dissolution ceremonies are often communal celebrations. Songs are sung. Memories are shared. Waters are returned.
 
-When dissolution occurs, the individual's bodily water-pattern ends, but fragments persist throughout rivers, rain, oceans, and Memory Pools. To the Verdani, death is not disappearance. It is distribution. Somewhere, within some future current, part of that memory may flow again.
+When dissolution occurs, the individual's bodily water-pattern ends, but fragments persist throughout rivers, rain, oceans, and Memory Pools. To the Verdani, death is not disappearance. It is distribution. These fragments concern the body's water and memory, not the destruction or division of the enduring soul, whose passage follows the [Divine Laws](../Pantheon/Divine_Laws.md#divine-essence-and-mortal-life). Somewhere, within some future current, part of that memory may flow again.
 
 ## Homeland and Environment
 
-The homeland of the Verdani is Evergrove, a desert realm that many outsiders mistake for contradiction. Those who see only dunes, salt flats, wind-cut mesas, and endless heat believe nothing should live there.
+All Verdani originate from Evergrove, a desert realm that many outsiders mistake for contradiction. Some travel or settle elsewhere, but their shared origin lies in its cultivated oasis systems. Those who see only dunes, salt flats, wind-cut mesas, and endless heat believe nothing should live there.
 
 The Verdani see something different. They see clarity.
 
@@ -261,6 +269,8 @@ Verdani architecture rejects hard angles and rigid symmetry. Structures curve ar
 
 Common architectural features include circular settlement layouts, canal-centered infrastructure, root-integrated foundations, rounded sandstone buildings, open communal spaces, reflection pools, and internal gardens. Settlements are designed to feel grown rather than constructed.
 
+Cultivated plant fibers, woven grasses, silks and soft organic textiles shape their clothing. Lightweight wraps, loose trousers, flowing robes and protective desert garments accommodate individual horns and hooves. Flexible organic armor may use layered botanical structures, hardened cultivated wood and woven fibers. Polished wood, pearls, delicate chains, botanical ornaments and horn adornments are characteristic jewelry; organic pigments and flowing decorative markings remain distinct from natural patterns. Individual taste, regional craft and cultural exchange allow variation. Armor and worn adornments remain separate from living anatomy.
+
 Common motifs include spiral blooms, flowing currents, droplets within circles, branching horns, root systems, concentric rings, waves, and ripples. Spirals dominate most symbolism because they represent continuity without repetition.
 
 Verdani art serves practical purposes beyond beauty. Art stabilizes emotion. Emotion stabilizes identity. Identity preserves flow.
@@ -281,7 +291,7 @@ The Verdani do not see themselves as creations separate from divine forces. They
 
 Common rituals include flow alignment ceremonies, memory-sharing rites, water blessings, dissolution ceremonies, Bloomtide celebrations, oasis tending rituals, and reflection meditations. Ritual practice is integrated into daily life rather than isolated within temples.
 
-Verdani believe existence returns to the Greater Flow. Individual identity disperses, but memory persists. The Currentheart dissolves, but fragments continue through water systems, descendants, Memory Pools, and the world itself.
+Verdani believe existence returns to the Greater Flow. The individual bodily pattern disperses, but memory persists. This belief in distribution describes the body's return and its traces, rather than a loss of the soul's individuality under the shared divine laws. The Currentheart dissolves, but fragments continue through water systems, descendants, Memory Pools, and the world itself.
 
 Death is continuation through distribution.
 
@@ -370,6 +380,8 @@ Tideborn Verdani are coastal populations living near seas and major waterways. T
 Saltline Verdani live among extreme salt deserts and mineral basins. They tend to be more resilient, pragmatic, and survival-focused.
 
 Verdant Basin communities exist near larger ecosystems and are often more experimental with environmental integration.
+
+Regional appearance develops through variations in Evergrove's oasis ecosystems, water qualities, neighboring landscapes and inheritance. The community names describe cultural and environmental differences, not separate subspecies. Desert wraps, flowing oasis garments, woodland-margin botanical embroidery and coastal textiles reflect local conditions where such communities exist. The exact regional anatomical tendencies, settlement boundaries and possible southeastern coastline are not established.
 
 Two major ideological paths shape internal debate. The Anchored Path teaches that identity should be preserved, civilization exists to maintain continuity, and long life and memory preservation are sacred. The Returning Current teaches that dissolution is natural and desirable, excessive attachment creates suffering, and the Greater Flow should eventually be embraced willingly.
 
