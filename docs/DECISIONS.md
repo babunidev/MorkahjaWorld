@@ -59,3 +59,7 @@ ChatGPT (GPT-6) organized the interview decisions, drafted their canonical expre
 ## 2026-11-28 — Racial appearance review
 
 To clarify the visual identities of the four peoples while preserving individual variation, I began a question-by-question review. The [Racial Appearance Decisions](RACIAL_APPEARANCE_DECISIONS.md) record holds the confirmed answers, beginning with humanoid anatomy and adult height ranges. The Verdani retain broad natural variation, with its precise boundaries still open. ChatGPT (GPT-6.2) reviewed the world archive and game content and documented the approved decisions. Existing lore and game assets have not been rewritten.
+
+## 2026-12-02 — Complete racial appearance review and plan canon integration
+
+The 64-topic review and supplementary nourishment decision now establish my approved racial appearance direction, with unresolved details and proposals explicitly distinguished. The [Racial Appearance Decisions](RACIAL_APPEARANCE_DECISIONS.md) remain the decision authority. To bring the world archive into agreement with them, I requested a comprehensive revision plan. ChatGPT (GPT-6.2) prepared the [Racial Canon Integration Plan](RACIAL_CANON_INTEGRATION_PLAN.md), covering all 107 existing lore documents and a separate downstream game-lore review. Preparing the plan does not revise the lore or approve unresolved proposals; earlier explicitly authorized Rokur corrections are already committed.
