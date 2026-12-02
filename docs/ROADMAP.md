@@ -21,9 +21,11 @@ This roadmap tracks the care and accessibility of the archive. It does not inven
 - [x] Phase 3: review places and people (48 files).
 - [x] Phase 4: review corruption, creatures, history and events (14 files).
 - [x] Phase 5: review root indexes (2 files) and complete cross-archive decision and contradiction checks.
-- [ ] Separate downstream game lore and artwork consistency review, subject to its own scope and authorization.
+- [x] Resolve Stonefist Ironwill's identity (female) in the world archive.
+- [x] Downstream game source-text pass and complete visual asset inventory ([report](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md)).
+- [ ] Complete individual artwork review: 900 of 923 files pending, four sample ambiguities to resolve; no replacements or release verified.
 
-The world-lore integration pass was completed on 2 December 2026: 107 documents assessed, 58 revised (including navigation repairs), 48 compatible, and one character-description conflict recorded without resolution. All approved decisions and nourishment are integrated; unresolved physiological details and Evergrove geographical proposals remain open. The separate downstream game/artwork review remains pending. No deadline or game-development schedule is implied.
+The world-lore integration pass was completed on 2 December 2026: 107 documents assessed, 58 revised (including navigation repairs), 48 compatible, and one character-description conflict recorded without resolution. All approved decisions and nourishment are integrated; unresolved physiological details and Evergrove geographical proposals remain open. The character conflict was subsequently resolved: 59 revised, 48 compatible, no blocked files. The downstream source-text pass is committed; individual artwork review remains partial. No deadline or game-development schedule is implied.
 
 ## Documentation maintenance to assess
 
