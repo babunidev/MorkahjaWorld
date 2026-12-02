@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-02 — Encounter painting audit continued
+
+- Recorded downstream inspection of 16 additional paintings: 14 compatible, two ambiguous. Updated integration record and roadmap: 760/923 inspected, 724 compatible, 36 ambiguous, 163 pending. ChatGPT (GPT-6.2). [game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md); [game register commit](https://github.com/babunidev/Morkahja/commit/007aa389e6a7488618c39e91edcd920c5424626e). No lore, artwork, assignments or gameplay changes.
+
 ## 2026-12-02 — Extra portraits and high-priority encounters inspected
 
 - Recorded downstream inspection of five unregistered portraits and 53 high-priority encounter paintings, with 47 compatible and 11 ambiguous additional findings. Updated integration record and roadmap: 744/923 inspected, 710 compatible, 34 ambiguous, 179 pending. ChatGPT (GPT-6.2). [Game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md). No lore, artwork, racial assignments or gameplay changes.
