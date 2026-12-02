@@ -177,3 +177,7 @@ For anatomical exclusions, I confirmed the existing boundaries for all four peop
 For elemental distinction, I accepted visual similarities between the four peoples without compromising their distinct elemental substances. ChatGPT (GPT-6.2) recorded this as decision 63.
 
 On 2 December 2026, the final racial appearance decision confirmed how corruption distorts the four peoples' original elemental forms without establishing new racial identities. ChatGPT (GPT-6.2) recorded decision 64 and verified that all 64 numbered topics appear in sequence. The creative review is complete; its approved boundaries, individual variation and explicitly unresolved details remain in the dedicated decision record. Integration into the individual race entries and the remaining artwork review are separate work.
+
+## 2026-12-02 — Bringing the racial decisions into the world
+
+With the appearance review complete, my next task is to bring the existing lore into agreement with the approved decisions rather than leave them isolated in a decision record. ChatGPT (GPT-6.2) checked the current repository tree and the relevant race physiology and divine-law sources, then prepared the [integration plan](RACIAL_CANON_INTEGRATION_PLAN.md) with a 107-file inventory, decision coverage matrix, dependency-ordered phases, known conflicts and closure criteria. The planning commit is `005eee8e`. No new lore revisions, game edits or artwork changes were made in this planning step. The full integration remains to be carried out separately.
