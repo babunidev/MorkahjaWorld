@@ -1,6 +1,6 @@
 # Aevis Subterranean Cities
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Underground city network  
 **Associated people:** [Aevis](../Races/Aevis.md)  
