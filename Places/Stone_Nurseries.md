@@ -1,6 +1,6 @@
 # Stone Nurseries
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** [Grimnir](../Races/Grimnir.md) communal life-site  
 **Associated people:** [Grimnir](../Races/Grimnir.md)  
