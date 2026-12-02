@@ -1,6 +1,6 @@
 # Morkahja Lore Overview
 
-[All lore](../../README.md) · [Places index](../Places/Places_Index.md)
+[All lore](../Lore_Index.md) · [Places index](../Places/Places_Index.md)
 
 ## Creation of Morkahja
 
@@ -33,6 +33,17 @@ The world beneath these tribunals functions through a layered [Elemental Foundat
 The [Divine Laws](../Pantheon/Divine_Laws.md) establish shared essence, the passage through [Atranor](../Places/Atranor.md), resurrection, every soul's right to reincarnate, and the limits of the gods' physical intervention. Ordius and Khaotys keep time; no being, including a god, can know a future that has not yet occurred. The Pantheon works cooperatively rather than through rivalry.
 
 ## Created Races
+
+The four peoples share a fundamentally humanoid form reflecting the original and ideal self-image of their divine makers. Their living bodies consist of distinct elemental substances, not conventional flesh. They eat, sleep, mature and inherit family characteristics in ways suited to their physiology. The following natural adult height ranges express tendencies rather than uniform templates.
+
+| People | Elemental substance | Adult height | Characteristic appearance |
+| --- | --- | --- | --- |
+| Aevis | Atmospheric matter | 182–200 cm | Elongated, slender, pointed ears, moving atmospheric hair; no wings. |
+| Grimnir | Living stone, metal and crystal | 160–175 cm | Compact, strong, mineral surfaces, irisless gemstone eyes. |
+| Rokur | Condensed elemental fire | 170–185 cm | Athletic, volcanic-looking surfaces and ember currents, without literal stone or ice. |
+| Verdani | Living elemental water | 140–165 cm | Graceful, horned, varied humanoid and faun-like organic forms; no fish-like anatomy. |
+
+Individual appearances may vary extensively within these elemental foundations. Clothing and adornment reflect culture and personal choice, not fixed racial identity. See the individual race articles for physiology, maturation and cultural aesthetics.
 
 ### The Rokur
 
