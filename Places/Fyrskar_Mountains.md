@@ -12,7 +12,7 @@ To outsiders, Fyrskar appears impossible. Snowstorms consume valleys for weeks. 
 
 To the Rokur, the landscape is not hostile. It is necessary.
 
-The north acts as a living counterbalance to Rokur elemental nature. Cold air slows thermal escalation, glacial environments regulate internal flame cycles, and mountain interiors allow entire cities to be designed around airflow, thermal release, and environmental balance.
+The north acts as a living counterbalance to Rokur elemental nature. Cold air slows thermal escalation, glacial environments regulate internal flame cycles, and mountain interiors allow entire cities to be designed around airflow, thermal release, and environmental balance. Cold is an external thermal counterbalance to the Rokur's bodies of living fire. Volcanic environments demand greater conscious regulation, while temperate conditions permit ordinary life.
 
 Rokur settlements rarely stand upon mountains. They exist inside them: cliff walls, volcanic chambers, mountain interiors, stone arteries beneath peaks, and hearth chambers that burn endlessly at settlement centers.
 
