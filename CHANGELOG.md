@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-02 — Grimnir portrait audit continued
+
+- Recorded downstream inspection of 27 additional Grimnir portraits and reassessment of IDs 83 and 192. Updated integration record and roadmap: 216/923 inspected, 213 compatible, three ambiguous, 707 pending. ChatGPT (GPT-6.2). [Game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md). No lore, assets or gameplay changes.
+
 ## 2026-12-02 — Rokur portrait audit completed
 
 - Recorded downstream inspection of all 172 registered Rokur portraits, with no clear visible canon contradiction. Updated integration record and roadmap: 189/923 assets inspected, 185 compatible, four ambiguous, 734 pending. ChatGPT (GPT-6.2). [Game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md). No lore, assets or gameplay changes.
