@@ -14,6 +14,7 @@
 ## [Grimnir Life and Care](Grimnir_Life_and_Care.md)
 
 - [Nourishment](Grimnir_Life_and_Care.md#nourishment)
+- [Bodily Fluids and Injuries](Grimnir_Life_and_Care.md#bodily-fluids-and-injuries)
 - [Resting Stones and Resonance Baths](Grimnir_Life_and_Care.md#resting-stones-and-resonance-baths)
 - [The Stonebound Condition](Grimnir_Life_and_Care.md#the-stonebound-condition)
 - [Inner Harmony and Adornment](Grimnir_Life_and_Care.md#inner-harmony-and-adornment)
