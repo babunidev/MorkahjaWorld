@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-02 — Stonefist Ironwill and downstream review
+
+- Confirmed Stonefist Ironwill as female and corrected the world article (6552a16); the game encounter was already correct. World review now records 59 revised and 48 compatible files. Updated integration record and roadmap with [downstream source-text pass and initial artwork audit](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md). ChatGPT (GPT-6.2). Visual review remains incomplete.
+
 ## 2026-12-02 — World-lore racial canon integration
 
 - Integrated all 64 approved racial decisions and the nourishment supplement into the existing lore. Revised the four race articles and related Pantheon, magic, traditions, regional, material and corruption references; repaired discovered obsolete internal paths. 107 lore files assessed, 58 modified, 48 compatible and one existing character-description conflict retained for author resolution. The [integration plan](docs/RACIAL_CANON_INTEGRATION_PLAN.md) records the verified changes, file outcomes and open boundaries. ChatGPT (GPT-6.2). No lore files deleted or renamed; no game or artwork changes in this pass.
