@@ -42,6 +42,8 @@ The gods cannot be destroyed, because they are inseparable from the world and it
 
 The twelve gods cooperate closely. They may hold different views, but resolve disagreements without pursuing rival agendas or deliberately working against one another. Order and Chaos are complementary principles, not enemies.
 
+The gods have ascended beyond fixed physical form and can choose their appearance. Their original and ideal self-image is humanoid. The four peoples reflect this original form through the essence of their divine makers, while each possesses its own elemental anatomy. The gods' freedom of appearance does not remove the restrictions on physical intervention.
+
 In their unmanifested divine state the gods can **give or take essence**, but cannot otherwise act directly within the physical world. To enter and interact with Morkahja, a god must assume its **dragon form**. Such visits are familiar rather than legendary impossibilities—occasional, roughly as common as holidays, without any established fixed schedule.
 
 ## Shared Domains of Mortal Experience
