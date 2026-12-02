@@ -59,7 +59,7 @@ The Rokur presence gives this district constant movement and warmth. Even in win
 **Dominant people:** [Aevis](../Races/Aevis.md)  
 **Civic role:** Scholarship, communication, messenger networks, windcraft, civic planning
 
-Skyspire Heights rises through elevated platforms, suspended bridges, towers, and open-air structures. Its architecture prioritizes openness and verticality, allowing wind to move through the district in shaped currents.
+Skyspire Heights rises through elevated platforms, suspended bridges, towers, and open-air structures. Its architecture prioritizes openness and verticality, allowing wind to move through the district in shaped currents. Ordinary surface activity is possible for Aevis, but their restorative rest requires a regulated atmospheric environment; exposed passages are not a substitute for it. The precise arrangements of their resting dwellings are not established.
 
 Common features include observation towers, libraries, academies, messenger stations, wind-powered infrastructure, rooftop gardens, and sky markets.
 
