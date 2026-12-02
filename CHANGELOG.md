@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-02 — Verdani portrait audit completed
+
+- Recorded downstream inspection of all 164 remaining Verdani portraits and reassessment of portrait 9. All 168 inspected, with 163 compatible and five ambiguous. Updated integration record and roadmap: 517/923 inspected, 509 compatible, eight ambiguous, 406 pending. ChatGPT (GPT-6.2). [Game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md). No lore, assets or gameplay changes.
+
 ## 2026-12-02 — Grimnir portrait audit completed
 
 - Recorded downstream inspection of all 137 remaining Grimnir portraits. All 168 inspected, with 166 compatible and two ambiguous. Updated integration record and roadmap: 353/923 inspected, 349 compatible, four ambiguous, 570 pending. ChatGPT (GPT-6.2). [Game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md). No lore, assets or gameplay changes.
