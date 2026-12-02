@@ -25,9 +25,15 @@ Their existence is balance made flesh.
 
 ## Appearance and Symbolism
 
-Rokur appear as towering humanoids formed from contained elemental flame given shape and density. Their physiques are broad and powerful, reflecting lives built around endurance and labor.
+Rokur are tangible humanoids formed from condensed elemental fire. Adults generally stand 170–185 cm tall, with broad shoulders, strong torsos, proportionate muscular limbs, powerful hands and sturdy feet. Defined cheekbones and jaws are characteristic. Their builds vary from slender to heavily muscular, expressing vitality and dynamic movement rather than the compact mineral density of the Grimnir.
 
-Beneath the illusion of flesh, their nature remains visible. Emberlight veins pulse beneath their forms. Heat distortion dances subtly around them. Their emotions manifest physically through brightness, temperature shifts, and flickers of uncontrolled fire beneath the skin. Anger causes heat to rise. Joy causes warmth to spread. Grief often dims their inner glow entirely.
+Their surfaces may be smooth and dark like obsidian, rugged like cooled lava or charcoal, fissured with light, intensely radiant, or warm-colored and almost human in appearance. These textures are expressions of living flame, not literal stone. The body contains no ice.
+
+Hair, beards and mustaches consist of condensed fire: conventional-looking strands, dark ember-like fibers, flowing flames or continuously moving radiant fire. Some individuals are naturally bald or hairless. Short stubble may resemble charcoal or embers. Condensed hair can be cut, braided and adorned with heat-resistant ornaments.
+
+Eyes range from recognizable humanoid pupils and luminous irises to entirely luminous forms, swirling ember patterns and dim coal-like eyes. Flame coloration varies through crimson, orange, amber, yellow, white, blue and violet; several hues may coexist in one individual. Inheritance, elemental composition and internal conditions influence color, which alone determines neither personality, power nor standing.
+
+Ember veins follow individual anatomical contours, particularly across arms, chest, neck, face and hands. They range from concealed currents to fine lines and broad glowing fissures. Their patterns are natural rather than injuries or markings. Warmth, luminosity and movement remain restrained at rest; joy may bring warm radiance, anger brighter fissures and heat, grief subdued light and exhaustion weakened flame. Exertion and magic can produce radiant currents, visible fire and heat distortion. Experienced Rokur regulate these expressions without freely altering their fundamental anatomy.
 
 Across Rokur culture, several symbols repeat endlessly:
 
@@ -86,7 +92,9 @@ Their bodies do not circulate blood. Instead, thermal currents flow through embe
 
 Their skin often resembles smooth volcanic textures or darkened heat-marked surfaces, though this is visual expression rather than literal stone. Under emotional stress, fractures of light appear across their forms as internal fire presses outward.
 
-Rokur do not age biologically. Their flames mature. Young Rokur burn bright and unstable. Adults stabilize into controlled heat. Elders often burn quieter but deeper, carrying immense reserves of internal energy.
+Familiar masculine and feminine external features vary in facial structure, breasts, hips, shoulders and musculature without necessarily serving human biological functions. Rokur eat ordinary food and sleep. Smoke, spicy ingredients and fire enrich their meals; [Caldera Culinary](../Magic/Rokur_Arts.md#caldera-culinary) uses volcanic heat to impart smoky flavors and elemental energy. Ordinary nourishment remains necessary even for a brightly burning Rokur.
+
+Rokur do not age through human biological processes. Their flames mature. Young Rokur burn bright and unstable. Adults stabilize into controlled heat. Elders often burn quieter but deeper, carrying immense reserves of internal energy. Familiar changes in proportions, facial features, wrinkles, greying hair and strength may accompany these stages.
 
 Their vulnerabilities are directly tied to imbalance. Extreme emotional states accelerate instability. Excessive environmental heat weakens containment. Isolation increases risk. Loss of discipline threatens form itself.
 
@@ -98,7 +106,7 @@ A Rokur survives because their flame remains ordered.
 
 Rokur are not born in the way most races understand birth.
 
-New life begins with an event known as First Ignition. Within communal hearth sanctums, concentrated ancestral embers, environmental flame currents, and parental essence combine to produce a dormant spark. Over time this spark stabilizes into a young elemental consciousness and manifests physical form.
+New life begins with an event known as First Ignition. Within communal hearth sanctums, concentrated ancestral embers, environmental flame currents, and parental essence combine to produce a dormant spark. Over time this spark stabilizes into a young elemental form with its own consciousness. Children may inherit recognizable facial features, physique, flame coloration and elemental patterns from their parents, though the mechanism remains unknown. First Ignition describes bodily formation, not the creation of a soul; reincarnation follows the [Divine Laws](../Pantheon/Divine_Laws.md#the-right-to-reincarnation).
 
 Newborn Rokur are called Emberlings.
 
@@ -112,6 +120,8 @@ From then onward, a Rokur becomes responsible for maintaining both themselves an
 
 Death arrives through two paths: Controlled Extinguishment, where flame gradually fades through age or choice, or Flamebreaking, where containment collapses catastrophically.
 
+Both describe the failure of bodily containment; the soul continues according to the [Divine Laws](../Pantheon/Divine_Laws.md#divine-essence-and-mortal-life).
+
 The Rokur believe neither state is true ending. When a flame dies, it returns. Some say to the Ignis Council. Some say to the world's elemental currents. Most simply say: "No flame vanishes. It only changes where it burns."
 
 ## Homeland and Environment
@@ -122,7 +132,7 @@ To outsiders, Fyrskar appears impossible. Snowstorms consume valleys for weeks. 
 
 To the Rokur, this landscape is not hostile. It is necessary.
 
-The north acts as a living counterbalance to their elemental nature. Cold air slows thermal escalation. Glacial environments regulate internal flame cycles. Entire generations learned that survival depended not on overcoming the environment, but integrating with it.
+The north acts as a living counterbalance to their elemental nature. Cold air slows thermal escalation. Glacial environments regulate internal flame cycles. Entire generations learned that survival depended not on overcoming the environment, but integrating with it. Temperate conditions allow ordinary life, while volcanic regions demand more conscious thermal regulation and excessive heat increases instability. Regional populations may develop differences in flame intensity, surface coloration and thermal regulation without changing their elemental substance.
 
 Rokur settlements rarely stand upon mountains. They exist inside them.
 
@@ -225,6 +235,8 @@ Music within Rokur culture favors resonance over complexity. Deep war drums echo
 Architecture itself functions as artistic expression. Every structure balances three priorities: contain heat, create gathering space, and endure generations.
 
 Great halls curve around central hearths. Bridges follow natural stone lines. Pillars are often carved into symbolic forms representing ancestors, flame cycles, or divine figures.
+
+Heat-resistant textiles, treated leather, woven mineral fibers and heat-tempered metals characterize Rokur clothing. Fitted garments, reinforced leather, layered wraps, sleeveless tunics and cloaks are common, with insulating outer layers in glacial settlements and lighter heat-regulating clothing in volcanic regions. Articulated metal armor and reinforced leather allow strength and mobility while leaving areas for thermal regulation. Forged rings, broad armlets, ember-colored gemstones and ceremonial pendants accompany individual clan ornamentation. Applied pigments and ember-like inscriptions remain distinct from natural ember veins. These styles vary with personal taste and occupation; compatible foreign materials and craftsmanship are also used.
 
 Recurring symbolism dominates Rokur aesthetics: spiral flames for controlled transformation, mountain forms for permanence, circles for communal unity, and hearth imagery for shared existence.
 
@@ -415,7 +427,7 @@ The Rokur do not believe flame exists to consume. Nor do they believe strength e
 
 ## Open Possibilities
 
-- The Heartfire as soul, energy source, emotional center, and magical conduit.
+- The precise relationship between the Heartfire, enduring soul, energy, emotion and magical expression; the Heartfire anchors bodily identity without replacing the universal laws of the soul.
 - Flamebreaking as the catastrophe that shaped Rokur civilization.
 - First Ignition, Emberlings, Tempered Youths, and The Tempering.
 - Fyrskar Mountains as volcanic glacier homeland and thermal counterbalance.
