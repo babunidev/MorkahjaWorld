@@ -291,7 +291,7 @@ The Verdani do not see themselves as creations separate from divine forces. They
 
 Common rituals include flow alignment ceremonies, memory-sharing rites, water blessings, dissolution ceremonies, Bloomtide celebrations, oasis tending rituals, and reflection meditations. Ritual practice is integrated into daily life rather than isolated within temples.
 
-Verdani believe existence returns to the Greater Flow. The individual bodily pattern disperses, but memory persists. This belief in distribution describes the body's return and its traces, rather than a loss of the soul's individuality under the shared divine laws. The Currentheart dissolves, but fragments continue through water systems, descendants, Memory Pools, and the world itself.
+Verdani believe existence returns to the Greater Flow. Some describe individual identity as dispersing while memory persists. These are cultural interpretations of dissolution; the bodily pattern and its traces may disperse, but the enduring soul remains distinct under the shared divine laws. The Currentheart dissolves, but fragments continue through water systems, descendants, Memory Pools, and the world itself.
 
 Death is continuation through distribution.
 
