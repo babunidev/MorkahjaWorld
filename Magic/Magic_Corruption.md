@@ -4,7 +4,7 @@ Magic in Morkahja later became corrupted, dividing into benevolent and malevolen
 
 In terms of the [Elemental Foundation](Elemental_Foundation.md), corruption is not a new element. It is a disruption of relationship: harmony turned into imbalance, memory turned into obsession, growth turned into parasitism, structure turned into collapse, or motion turned into dissonance.
 
-The corruption can twist the original divine pattern of a race into a malevolent echo. These corrupted forms are not simply enemies or monsters; they are distorted reflections of the elemental harmony that once defined Morkahja.
+The corruption can twist the original divine pattern of a race into a malevolent echo. These corrupted forms are not simply enemies or monsters; they are distorted reflections of the elemental harmony that once defined Morkahja. They are corrupted manifestations of existing peoples, not distinct elemental peoples. Severity determines how much of the original form remains recognizable.
 
 ## Corrupted Race Forms
 
@@ -14,6 +14,8 @@ The corruption can twist the original divine pattern of a race into a malevolent
 | [Verdani](../Races/Verdani.md) | Blightwraiths | Water, Growth, and Spirit turned toward decay, sickness, poisoned memory, and parasitic renewal |
 | [Aevis](../Races/Aevis.md) | Tempestwailers | Air, Aether, and Order twisted into storm, grief, broken pattern, and dissonant resonance |
 | [Grimnir](../Races/Grimnir.md) | Crumblegheists | Earth, Metal, and Darkness broken into collapse, erosion, haunted instability, and buried dread |
+
+Tempestwailers may show fragmented atmospheric forms, turbulent currents and dark clouds. Crumblegheists exhibit fractured mineral bodies, erosion and hollow structures. Ashen Revenants carry charred surfaces, corrupted flames and dark vapor. Blightwraiths show withered growth, distorted horns and decaying organic formations. Individual manifestations vary; see [Corrupted Peoples](../Creatures/Corrupted_Peoples.md).
 
 ## Ancient Forces
 
