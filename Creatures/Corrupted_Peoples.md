@@ -2,6 +2,8 @@
 
 [All lore](../Lore_Index.md)
 
+Corruption distorts the original elemental nature of a living people. Ashen Revenants are corrupted Rokur, Blightwraiths corrupted Verdani, Crumblegheists corrupted Grimnir, and Tempestwailers corrupted Aevis. These manifestations are not separate elemental peoples. Their appearance depends on the severity and character of the corruption, and the original form may remain recognizable or become severely distorted. See [Magic Corruption](../Magic/Magic_Corruption.md).
+
 ## Ashen Revenant Witch
 
 An Ashen Revenant witch carries poisonous green magic around a charred, cracked body. Her spells produce a choking miasma and cause nearby growth to wither. The visible energies can resemble flowing garments around her ruined form.
