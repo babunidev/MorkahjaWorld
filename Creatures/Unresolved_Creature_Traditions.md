@@ -14,4 +14,4 @@ Glacier Shamans, Snowborn Hunters, and Frost-Touched Hermits remain unplaced nam
 
 Snowmaw Alpha, Glacierfang, Wintermane, Iceclaw Sovereign, and Winterworg were proposed alternatives for the [Frostfang Alpha](Everwinter_Beings.md#frostfang-alpha). They do not currently designate five additional animals. Older faun, dworv, fae, and giant terminology also needs reconciliation before it defines additional peoples.
 
-See [Everwinter beings](Everwinter_Beings.md), [wolves and Liani](Wolves_and_Liani.md), and [Frostweaver history](../World_History/Frostweaver_Lore.md).
+See [Everwinter beings](Everwinter_Beings.md), [wolves and Liani](Wolves_and_Liani.md), and [Frostweaver history](../WorldHistory/Frostweaver_Lore.md).
