@@ -1,6 +1,6 @@
 # Frostfall Cascade
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Frozen waterfall  
 **Region:** [Everwinter Valley](Everwinter_Valley.md)
