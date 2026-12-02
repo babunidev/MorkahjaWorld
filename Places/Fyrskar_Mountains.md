@@ -1,6 +1,6 @@
 # Fyrskar Mountains
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Northern volcanic glacier mountain system  
 **Associated people:** [Rokur](../Races/Rokur.md)  
