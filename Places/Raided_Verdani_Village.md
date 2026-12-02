@@ -1,11 +1,11 @@
 # Raided Verdani Village
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Damaged settlement  
 **Associated people:** [Verdani](../Races/Verdani.md)
 
-This [Verdani](../Races/Verdani.md) village was attacked by Ogrus and Gobbls, possibly as a small local echo of the [Urcogor Ravage](../World_Events/Urcogor_Ravage.md). Survivors need hope, inspiration, and restoration after the raid.
+This [Verdani](../Races/Verdani.md) village was attacked by Ogrus and Gobbls, possibly as a small local echo of the [Urcogor Ravage](../WorldEvents/Urcogor_Ravage.md). Survivors need hope, inspiration, and restoration after the raid.
 
 ## Relic Traditions
 
