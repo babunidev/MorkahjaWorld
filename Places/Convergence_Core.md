@@ -1,6 +1,6 @@
 # Convergence Core
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** [Grimnir](../Races/Grimnir.md) Skyland center  
 **Associated people:** [Grimnir](../Races/Grimnir.md)  
