@@ -2,11 +2,11 @@
 
 **Creative:** Babuni  
 **Started:** 2026-11-28  
-**Status:** Ongoing creative review; confirmed decisions only.
+**Status:** Creative review completed, 2026-12-02 — 64 of 64 topics reviewed; approved decisions and explicitly identified open questions.
 
 To give the four peoples a clearer visual identity, I am defining their shared anatomy and racial distinctions while preserving individual variation. The Verdani in particular should retain broad variation reflecting their living, growing and changing elemental nature, within boundaries still to be defined.
 
-Each numbered heading corresponds to a question in the review. Only confirmed answers are recorded here. ChatGPT (GPT-6.2) reviewed the world archive and game content, organized the questions, and documented my decisions. This record establishes the approved direction; integration into individual lore entries and game content is separate work.
+Each numbered heading corresponds to a question in the review. Confirmed answers are recorded here, with rejected proposals and unresolved details identified where relevant. ChatGPT (GPT-6.2) reviewed the world archive and game content, organized the questions, and documented my decisions. This record establishes the approved direction; integration into individual lore entries and game content is separate work.
 
 ## Shared racial anatomy
 
@@ -470,6 +470,19 @@ These exclusions are sufficient without introducing further restrictions.
 
 Visual similarities between the four peoples are permitted, but their fundamental elemental substance remains distinct: Aevis are atmospheric matter, Grimnir are living mineral matter, Rokur are condensed elemental fire, and Verdani are living elemental water. Shared colors, textures and silhouettes never override these fundamental identities or the established anatomical boundaries.
 
+### 64 — Corrupted appearances
+
+Corruption distorts the original elemental nature of each people. Its severity determines how much of the original appearance remains recognizable.
+
+| People | Corrupted counterpart | Characteristic visual expression |
+| --- | --- | --- |
+| Aevis | Tempestwailers | Fragmented atmospheric forms, turbulent currents and dark clouds. |
+| Grimnir | Crumblegheists | Fractured mineral bodies, erosion and hollow structures. |
+| Rokur | Ashen Revenants | Charred surfaces, corrupted flames and dark vapor. |
+| Verdani | Blightwraiths | Withered growth, distorted horns and decaying organic formations. |
+
+These manifestations are consistent with [Corrupted Peoples](../Creatures/Corrupted_Peoples.md) and [Magic Corruption](../Magic/Magic_Corruption.md). They are distortions of existing elemental peoples rather than new racial identities.
+
 ## Additional decision — Food and elemental nourishment (2026-12-01)
 
 The four peoples of Morkahja share a familiar relationship with food. They eat ordinary meals and enjoy their flavors, yet their elemental bodies also require forms of nourishment particular to their nature. These elemental additions complement ordinary food rather than replace it. Cooking is therefore both a means of sustaining the body and a craft through which each people expresses its elemental heritage.
@@ -510,4 +523,4 @@ The precise nutritional requirements, suitable varieties of aromas and waters, a
 - [Divine laws](../Pantheon/Divine_Laws.md)
 - [General decision record](DECISIONS.md)
 
-Earlier descriptions and artwork remain intact during the review. Conflicts with older material will be identified rather than silently reconciled.
+The creative review is complete. Its approved decisions establish the direction for future lore and artwork. Integration into individual race entries remains separate work, except for the explicitly authorized Rokur canon corrections recorded under decision 29. Open details, including exact lifespans, unresolved anatomical and physiological mechanisms, and the proposed regional variations and geography of Evergrove, remain open. Legacy artwork has not received a complete visual audit.
