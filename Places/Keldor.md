@@ -1,11 +1,11 @@
 # Keldor
 
-[Places index](Places_Index.md) · [All lore](../../README.md)
+[Places index](Places_Index.md) · [All lore](../Lore_Index.md)
 
 **Type:** Cursed forest region  
 **Known association:** [Liani Shadowwolf](../Creatures/Wolves_and_Liani.md#liani-shadowwolf)  
 **Major anomaly:** [Blackwood Abyss](Blackwood_Abyss.md)  
-**Related world event:** [The Urcogor Ravage](../World_Events/Urcogor_Ravage.md)  
+**Related world event:** [The Urcogor Ravage](../WorldEvents/Urcogor_Ravage.md)  
 **Elemental reading:** Darkness, Void, corrupted Nature, damaged Spirit
 
 Keldor is a cursed forest region enclosed by distant mountain ranges and blanketed in permanent fog. Its wilderness is hostile, mutable, and difficult to map. Trees grow in unnatural directions, wildlife behaves erratically, and travelers often report memory loss, distorted time, and the sensation of being watched.
