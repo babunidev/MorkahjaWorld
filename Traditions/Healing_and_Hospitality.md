@@ -8,11 +8,11 @@ Excessive exertion of fire magic can leave a [Rokur](../Races/Rokur.md) scorched
 
 ## Aevis Depletion
 
-An [Aevis](../Races/Aevis.md) who spends their magical strength may become breathless, dim, and physically vulnerable. Gentle care and restorative treatment help stabilize a person whose usual lightness and luminous presence have faded.
+An [Aevis](../Races/Aevis.md) who spends their magical strength may become breathless, dim, and physically vulnerable. Gentle care, ordinary nourishment and restorative treatment help stabilize a person whose usual lightness and luminous presence have faded. Full rest requires regulated atmospheric conditions; shelter alone may not suffice. Aromas contribute to Aevis nourishment.
 
 ## Grimnir Injury
 
-A mineral body can be exhausted or injured despite its strength. A wounded [Grimnir](../Races/Grimnir.md) may need support, material repair, and rest rather than further effort. Accounts of battered armor and a failing stance emphasize that endurance still has limits.
+A mineral body can be exhausted or injured despite its strength. A wounded [Grimnir](../Races/Grimnir.md) may need support, mineral replenishment, material repair and rest rather than further effort. Fractured living surfaces may release mineral-rich blood. A damaged armor plate is not itself a wound. Accounts of battered armor and a failing stance emphasize that endurance still has limits.
 
 ## Verdani Illness
 
