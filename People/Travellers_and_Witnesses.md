@@ -8,7 +8,7 @@ Flameveil Emberheart is a [Rokur](../Races/Rokur.md) survivor of an attack on he
 
 ## Stonefist Ironwill
 
-Stonefist Ironwill is a [Grimnir](../Races/Grimnir.md) warrior associated with a ruined temple. His battered armor and injuries speak of prolonged conflict. He retains a determined bearing despite exhaustion, but his earlier life and the temple's identity remain unknown.
+Stonefist Ironwill is a [Grimnir](../Races/Grimnir.md) warrior associated with a ruined temple. Her battered armor and injuries speak of prolonged conflict. She retains a determined bearing despite exhaustion, but her earlier life and the temple's identity remain unknown.
 
 ## The Elder Aevis of the Glade
 
