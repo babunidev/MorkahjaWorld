@@ -2,7 +2,7 @@
 
 **Creative:** Babuni  
 **Date:** 2026-12-02  
-**Status:** World-lore integration pass completed on 2026-12-02; one recorded character discrepancy and explicitly open decisions remain; downstream game and artwork review not started.  
+**Status:** World-lore integration completed on 2026-12-02; recorded character discrepancy resolved; downstream game text pass committed, visual review partial. Explicitly open creative questions remain.  
 **Authority:** [Racial Appearance Decisions](RACIAL_APPEARANCE_DECISIONS.md), [Divine Laws](../Pantheon/Divine_Laws.md), and existing canon where not superseded by approved decisions.  
 **Inventory baseline:** [3bded48](https://github.com/babunidev/MorkahjaWorld/tree/3bded4822314e1dd1457cc1fd71729c5185afab4), 107 Markdown lore documents; tree listing complete.
 
@@ -146,6 +146,12 @@ After the world canon is aligned, compare the game repository's narrative source
 
 Review portrait and encounter artwork for anatomical contradictions, not stylistic uniformity. Catalog affected assets and propose replacements only where necessary. Do not remove compatible images or assume that a textual change has replaced artwork. Map changes, asset replacements, game data mutations, software changes, tests and deployment require their own authorized scope and verification. No downstream completion is claimed here.
 
+### Phase 6 execution and character resolution — 2026-12-02
+
+Babuni confirmed that Stonefist Ironwill is female. The world article was corrected in [6552a16](https://github.com/babunidev/MorkahjaWorld/commit/6552a169b457a4bbd403695bb58ac1213c16962a); the existing game encounter 20018 already agreed. The 107-file world inventory now has 59 revised, 48 compatible and no remaining blocked file from this pass. The original execution results above remain historical evidence.
+
+ChatGPT (GPT-6.2) completed a targeted downstream text scan and committed corrections to four encounter texts, six solution descriptions, three expansion descriptions and all four avatar-creation race descriptions. Both approved encounter drafts were compatible. A complete inventory of 923 relevant WebP files was created, with 23 individually inspected, four ambiguous findings and 900 pending. Disheartened Rokur's painting shows no discernible ice; no replacement was made. No mechanics, player data, map, asset or deployment changes were made. JSON text-field changes and source comparisons were verified; runtime/build checks were not run. See the [game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md) and [visual register](https://github.com/babunidev/Morkahja/blob/main/docs/data/racial_visual_review.csv). Phase 6 remains open for the individual image audit and any separately approved replacements.
+
 ## Tracking and completion
 
 Use the checklist below as the working inventory. A check means the file has been read in full and assessed. In the integration pass, append a short result beside each checked file: **revised** (decision IDs and commit), **compatible** (no change), or **blocked** (specific discrepancy and open decision). A blocked item is assessed, not resolved; keep a separate outstanding list and never label it integrated. Maintain short per-batch summaries in DEVLOG and CHANGELOG, and update the roadmap as phases close. Preserve source history; new lore writing belongs in the relevant articles, not this plan.
@@ -252,7 +258,7 @@ Use the checklist below as the working inventory. A check means the file has bee
 - [x] [People/Orders_and_Keepers.md](../People/Orders_and_Keepers.md) — **compatible** (no change required for this pass).
 - [x] [People/People_Index.md](../People/People_Index.md) — **compatible** (no change required for this pass).
 - [x] [People/Stoneguard.md](../People/Stoneguard.md) — **compatible** (no change required for this pass).
-- [x] [People/Travellers_and_Witnesses.md](../People/Travellers_and_Witnesses.md) — **blocked** for Stonefist Ironwill's conflicting descriptions; otherwise no racial revision required.
+- [x] [People/Travellers_and_Witnesses.md](../People/Travellers_and_Witnesses.md) — **revised** (Stonefist Ironwill confirmed female; 6552a16; previous cross-source conflict resolved).
 
 ### 4 — Corruption, creatures and historical continuity (14 files)
 
