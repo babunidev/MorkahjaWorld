@@ -20,7 +20,7 @@ A young [Verdani](../Races/Verdani.md) is described sitting in a Keldor glade, h
 
 ## Forestwander Sproutling
 
-A Verdani child makes her way through Keldor with a knotted walking stick. Her tired humming preserves a trace of comfort while she seeks safety. Her origin and the events that brought her into the forest are unknown.
+A Verdani child makes her way through Keldor with a knotted walking stick. Her tired humming preserves a trace of comfort while she seeks safety. Her particular home and the events that brought her into the forest are unknown.
 
 ## Fringebound Escapee
 
