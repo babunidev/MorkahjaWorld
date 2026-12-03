@@ -1,6 +1,6 @@
 # Frostweaver Lore
 
-The Frostweavers are an ancient presence tied to [Everwinter Valley](../Places/Everwinter_Valley.md), its ruins, and its dangerous relics. Their exact nature remains open: they may have been a people, order, civilization, magical lineage, or ruling class of the [Frostwind Mountains](../Places/Frostwind_Mountains.md).
+The Frostweavers are an ancient presence tied to [Everwinter Valley](../Places/Everwinter_Valley.md), its ruins, and its dangerous relics. Their exact nature is deliberately unknowable within the established lore. They are remembered through scattered ruins, relics and traces of lost knowledge, including those associated with the [Frostwind Mountains](../Places/Frostwind_Mountains.md). Further discoveries may reveal fragments of their legacy without defining what the Frostweavers were.
 
 ## Nekalos
 
