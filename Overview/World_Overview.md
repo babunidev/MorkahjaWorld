@@ -34,7 +34,7 @@ The [Divine Laws](../Pantheon/Divine_Laws.md) establish shared essence, the pass
 
 ## Created Races
 
-The four peoples share a fundamentally humanoid form reflecting the original and ideal self-image of their divine makers. Their living bodies consist of distinct elemental substances, not conventional flesh. They eat, sleep, mature and inherit family characteristics in ways suited to their physiology. Familiar gendered external features do not necessarily share human biological functions. Sexual intimacy may play a role in reproduction, but the relationship to the distinct elemental formation traditions is not fully established. The following natural adult height ranges express tendencies rather than uniform templates.
+The four peoples share a fundamentally humanoid form reflecting the original and ideal self-image of their divine makers. Their living bodies consist of distinct elemental substances, not conventional flesh. They eat, sleep, mature and inherit family characteristics in ways suited to their physiology. Human-like hands and feet normally have five fingers and five toes respectively, while naturally hoofed Verdani retain their established forms. Their lifespans are broadly comparable, without prescribed age ranges. The reincarnating soul shapes appearance within inherited and elemental possibilities. Familiar gendered external features do not necessarily share human biological functions. Sexual intimacy may play a role in reproduction, but the relationship to the distinct elemental formation traditions is not fully established. The following natural adult height ranges express tendencies rather than uniform templates.
 
 | People | Elemental substance | Adult height | Characteristic appearance |
 | --- | --- | --- | --- |
