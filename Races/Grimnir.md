@@ -268,6 +268,8 @@ Entities tied to deep-core instability are avoided entirely. To the Grimnir, suc
 
 Though unified in origin, the Grimnir are not uniform in expression. Their civilization exists as drifting constellations of Skylands, each developing its own identity over time.
 
+The Dworv are a distinct culture within the Grimnir people. Their cultural identity does not imply a separate elemental origin or fundamental anatomy. Their traditions, settlements and history remain undescribed.
+
 Northern clusters are often conservative, preserving ancient forging methods and traditional resonance patterns. Central drift Skylands are more adaptive, experimenting with modular expansion, hybrid materials, and dynamic architecture. At the [Convergence Core](../Places/Convergence_Core.md), innovation accelerates into forms that sometimes resemble living machines of stone and light.
 
 Ideological tension exists between Anchors and Expansionists. Anchors believe stability of form ensures survival of identity. Expansionists argue that only continuous transformation prevents stagnation and collapse. Both philosophies shape Skylands in visible ways, from rigid monumental cities to fluid, reconfigurable structures that never settle into a final shape.

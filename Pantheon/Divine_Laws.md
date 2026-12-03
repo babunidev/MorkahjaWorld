@@ -46,6 +46,8 @@ The gods have ascended beyond fixed physical form and can choose their appearanc
 
 In their unmanifested divine state the gods can **give or take essence**, but cannot otherwise act directly within the physical world. To enter and interact with Morkahja, a god must assume its **dragon form**. Such visits are familiar rather than legendary impossibilities—occasional, roughly as common as holidays, without any established fixed schedule.
 
+The gods also reproduce and intermingle with their creations. [Dragons and Dragonkin](../Races/Other_Peoples_and_Beings.md#dragons-and-dragonkin) arise from these unions, their forms varying according to their ancestry. Their emergence is relatively recent and sightings remain exceptionally rare. These descendants are distinct from the gods' own dragon manifestations.
+
 ## Shared Domains of Mortal Experience
 
 The twelve gods also express broader aspects of mortal existence through cooperation. These are **shared responsibilities**, not additional gods or new tribunals.

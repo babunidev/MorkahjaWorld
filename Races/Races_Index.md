@@ -11,3 +11,5 @@ The four articles describe each people's living elemental anatomy, characteristi
 ## [Rokur](Rokur.md)
 
 ## [Verdani](Verdani.md)
+
+## [Other Peoples and Beings](Other_Peoples_and_Beings.md)

@@ -33,7 +33,7 @@ Hair, beards and mustaches consist of condensed fire: conventional-looking stran
 
 Eyes range from recognizable humanoid pupils and luminous irises to entirely luminous forms, swirling ember patterns and dim coal-like eyes. Flame coloration varies through crimson, orange, amber, yellow, white, blue and violet; several hues may coexist in one individual. Inheritance, elemental composition and internal conditions influence color, which alone determines neither personality, power nor standing.
 
-Ember veins follow individual anatomical contours, particularly across arms, chest, neck, face and hands. They range from concealed currents to fine lines and broad glowing fissures. Their patterns are natural rather than injuries or markings. Warmth, luminosity and movement remain restrained at rest; joy may bring warm radiance, anger brighter fissures and heat, grief subdued light and exhaustion weakened flame. Exertion and magic can produce radiant currents, visible fire and heat distortion. Experienced Rokur regulate these expressions without freely altering their fundamental anatomy.
+Ember veins follow individual anatomical contours, particularly across arms, chest, neck, face and hands. They range from concealed currents to fine lines and broad glowing fissures. Their patterns are natural rather than injuries or markings. Warmth, luminosity and movement remain restrained at rest; joy may bring warm radiance, anger brighter fissures and heat, grief subdued light; exhaustion may dim the visible flame or allow it to flare beyond the body's usual contours as control weakens. Exertion and magic can produce radiant currents, visible fire and heat distortion. Experienced Rokur regulate these expressions without freely altering their fundamental anatomy.
 
 Across Rokur culture, several symbols repeat endlessly:
 
@@ -97,6 +97,8 @@ Familiar masculine and feminine external features vary in facial structure, brea
 Rokur do not age through human biological processes. Their flames mature. Young Rokur burn bright and unstable. Adults stabilize into controlled heat. Elders often burn quieter but deeper, carrying immense reserves of internal energy. Familiar changes in proportions, facial features, wrinkles, greying hair and strength may accompany these stages.
 
 Their vulnerabilities are directly tied to imbalance. Extreme emotional states accelerate instability. Excessive environmental heat weakens containment. Isolation increases risk. Loss of discipline threatens form itself.
+
+The primordial flame is an enduring elemental source. Exhaustion weakens a Rokur's ability to shape and balance that fire, not the eternal fire itself. Diminished radiance and vigorous, poorly contained flames are both possible signs of an unstable bodily form. Loss of bodily balance remains distinct from the loss of life-sustaining divine essence.
 
 Despite these weaknesses, they possess extraordinary resilience to cold, exhaustion, and harsh environments. Their bodies naturally generate internal warmth and maintain function where many species fail.
 

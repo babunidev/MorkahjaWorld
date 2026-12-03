@@ -4,7 +4,7 @@
 
 ## Rokur Exhaustion
 
-Excessive exertion of fire magic can leave a [Rokur](../Races/Rokur.md) scorched and dangerously depleted. Accounts describe dimmed flame, blackened surfaces, lingering smoke, and strength consumed by the very heat that sustains the body. Rest, nourishment, salves, and careful healing can be necessary even for accomplished fire-workers.
+Excessive exertion of fire magic can leave a [Rokur](../Races/Rokur.md) scorched and dangerously depleted. Accounts describe dimmed flame, blackened surfaces, lingering smoke, or vigorous flames escaping weakened containment. The eternal flame remains; exhaustion reduces the ability to bring it into balance. Rest, nourishment, salves, and careful healing can be necessary even for accomplished fire-workers.
 
 ## Aevis Depletion
 
@@ -40,7 +40,7 @@ Accounts of travel through [Karrhu](../Places/Karrhu.md) include an abandoned Ve
 
 ## The Tired Forge
 
-A Rokur smith's diminished flame can reveal exhaustion before the hammer falls silent. A meal, rest, and companionship restore more than physical strength. Forge-side stories include affectionate jokes about Fyraan as well as formal reverence.
+A Rokur smith's diminished flame or unsteady containment can reveal exhaustion before the hammer falls silent. A meal, rest, and companionship restore more than physical strength. Forge-side stories include affectionate jokes about Fyraan as well as formal reverence.
 
 ## Crossing Ohgar
 

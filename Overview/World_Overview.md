@@ -45,6 +45,8 @@ The four peoples share a fundamentally humanoid form reflecting the original and
 
 Individual appearances may vary extensively within these elemental foundations. Clothing and adornment reflect culture and personal choice, not fixed racial identity. See the individual race articles for physiology, maturation and cultural aesthetics.
 
+These four elemental peoples do not exhaust Morkahja's diversity. Fauns are a Verdani manifestation and Dworv a Grimnir culture. Giants and Gobbls are distinct peoples with their own origins; Fae is a collective designation for certain magical beings. Rare dragons and Dragonkin descend from gods intermingling with their creations. See [Other Peoples and Beings](../Races/Other_Peoples_and_Beings.md).
+
 ### The Rokur
 
 The [Rokur](../Races/Rokur.md), known as the Embersworn, are fire-born elemental beings manifested in powerful humanoid form. With bodies of living flame shaped by will and discipline, they dwell in mountain citadels and hearth-lit halls. Masters of endurance and unity, they forge, endure, and thrive through communal strength and ritual firecraft rites.
