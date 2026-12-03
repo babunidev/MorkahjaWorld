@@ -28,7 +28,7 @@ Nagar are enormous wild boars of Ethera's Vale, with curling tusks, powerful bod
 
 ## Bonecrusher
 
-A Nagar variant known for a scarred, bone-white hide and crimson eyes. Its pointed horns are reputed to break shields and bones. Whether Bonecrusher is a singular beast or a name shared by similar animals remains unknown.
+A Nagar variant known for a scarred, bone-white hide, crimson eyes, natural rock-like armour and spikes along its back. Its pointed horns are reputed to break shields and bones. Whether Bonecrusher is a singular beast or a name shared by similar animals remains unknown.
 
 ## Nagar Humpback
 

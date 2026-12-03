@@ -32,7 +32,7 @@ A spectral-clawed predator moves through Keldor with abrupt, disjointed motions.
 
 ## Lumbering Necrobrute
 
-An immense decaying body resembling an Ogru moves without apparent awareness. Accounts attribute its movement to an unseen necromantic force. Its original identity is unknown; its appearance alone does not establish the fate of a particular Ogru.
+An immense decaying body resembling an Ogru moves without apparent awareness, its eyes luminous blue. Accounts attribute its movement to an unseen necromantic force. Its original identity is unknown; its appearance alone does not establish the fate of a particular Ogru.
 
 ## Blightwatcher Raven
 

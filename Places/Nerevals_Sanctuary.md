@@ -11,6 +11,8 @@ Nereval's Sanctuary is a hidden Verdani holy site concealed within the central m
 
 The seal responds to an act of healing. The act may involve a wounded creature, a damaged water source, a sick plant, or a person in need. Verdani tradition teaches that the sanctuary does not measure the scale of the healing, but the sincerity and understanding behind it.
 
+Admission also requires bearing the river's mark, as the guardian explains. The mark and the healing that activates the seal are independent requirements: neither fulfils the other. How the mark is acquired remains unknown.
+
 ## The Sanctuary Grounds
 
 The surrounding meadows contain clear streams, ancient natural formations, moss-covered stones, and quiet pools where elemental currents rise close to the surface. Verdani guardians care for the area without reshaping it into a formal settlement.

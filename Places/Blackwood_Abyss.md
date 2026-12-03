@@ -14,7 +14,7 @@ To some, it is a forgotten ruin swallowed by corruption. To others, it is an anc
 
 ## Overview
 
-The abyss is reached through the Blackwood Portal, an elusive gateway concealed within remote cliffs deep inside Keldor. Finding the portal is extraordinarily rare. Many search for it and fail. Those who discover it often cannot locate it again.
+The abyss is reached through the Blackwood Portal, an elusive gateway encountered in difficult-to-reach places deep inside Keldor. Finding the portal is extraordinarily rare. Many search for it and fail. Those who discover it often cannot locate it again.
 
 Stranger still, most who reach the door never open it.
 
@@ -209,4 +209,4 @@ The Silent Throne is veined with dim crimson light. Behind its dust-covered keep
 
 ## The Cliff Door
 
-The Blackwood Portal is a wooden door set high in a dark Keldor cliff. Its runes appear to move in changing light, and whispers can be heard beyond it. Those approaching describe an oppressive sense of awareness rather than an ordinary sealed doorway.
+The Blackwood Portal is a wooden door whose reported location varies between accounts. It is consistently difficult to approach: rocky ground, thick vines or other natural obstructions may stand in the way, but climbing is not required. Whether the doorway itself moves or the differences have another cause remains unknown. Its runes appear to move in changing light, and whispers can be heard beyond it. Those approaching describe an oppressive sense of awareness rather than an ordinary sealed doorway.

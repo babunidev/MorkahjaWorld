@@ -4,7 +4,7 @@
 
 ## Hidden Market
 
-A market reached through a secret tunnel brings unusual merchants and travelers together over enchanted gems, ornate weapons, old books, spices, and food. It is associated with [Aetherion](Aetherion.md)'s wider trade network, although its exact entrance is unplaced. Tales of its extraordinary clientele should not be read as a census of Morkahja's peoples.
+A market reached through a secret tunnel brings unusual merchants and travelers together over enchanted gems, ornate weapons, old books, spices, and food. It is associated with [Aetherion](Aetherion.md)'s wider trade network, although its exact entrance is unplaced. Among its visitors are Fauns, Gobbls, Giants and, on an exceptionally rare occasion, a dragon. Such extraordinary clientele should not be read as a census of Morkahja's peoples. See [Other Peoples and Beings](../Races/Other_Peoples_and_Beings.md).
 
 ## Market of Aetherion
 
