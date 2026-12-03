@@ -27,7 +27,7 @@ Aevis possess elongated, elegant humanoid forms shaped from living atmospheric m
 
 Their smooth skin ranges from opaque, human-like surfaces to translucent atmospheric matter, with pale blue, silver, grey, white, violet, storm-dark and soft dawn hues. Cloud-like patterns and currents move beneath or across it; the extremities may become nearly transparent.
 
-Eyes range from almond-shaped humanoid eyes with recognizable pupils and luminous silver, blue, grey, violet or dawn-gold irises to diffuse smoke-like forms, transparent heat-like shimmers or entirely invisible eyes. Their mechanism of sight in these less tangible forms remains unknown. Hair, by contrast, always remains perceptible: fine silky strands, wisps of mist, cloud or smoke, or transparent currents whose motion can be seen. Silver, white, grey, blue, violet, storm-black and golden tones occur naturally. Hair moves gently even in still air.
+Eyes range from almond-shaped humanoid eyes with recognizable pupils and luminous silver, blue, grey, violet or dawn-gold irises to diffuse smoke-like forms, transparent heat-like shimmers or entirely invisible eyes. Aevis can see normally even when their eyes are invisible; the mechanism is deliberately unexplained. Hair, by contrast, always remains perceptible: fine silky strands, wisps of mist, cloud or smoke, or transparent currents whose motion can be seen. Silver, white, grey, blue, violet, storm-black and golden tones occur naturally. Hair moves gently even in still air.
 
 Crystalline airflow resonance and luminous particulate shimmer are characteristic expressions of their nature. In disciplined magical or martial activity, structured sheets of wind may swirl around the face. Everyday elemental movement is usually restrained and becomes more pronounced with emotion, exertion or magic.
 
@@ -95,7 +95,7 @@ Aevis do not age through cellular degradation. Instead, they slowly experience r
 
 Over centuries, maintaining stable individuality becomes increasingly difficult. Small instabilities emerge first: forgotten memories, involuntary atmospheric fluctuations, fragmented emotional states. Eventually, cohesion weakens.
 
-Ordinary surface travel is possible without loss of bodily equilibrium, but exposed high altitudes, violent storms, magical pressure anomalies and disrupted airflow threaten stability. Restorative sleep requires a controlled atmospheric environment; ordinary shelter is not necessarily sufficient. Unlike flesh, Aevis bodies do not break. They unravel.
+Ordinary surface travel is possible wherever elemental balance is maintainable; walking on the ground is not inherently harmful. Unprotected flight, exposed mountain winds, storm conditions (including the eye of a storm), magical pressure anomalies and areas of severe elemental imbalance threaten stability. Aetherius' Veil is generally well balanced. Exposure tolerance depends on environmental severity, protection and individual control rather than a fixed duration. Restorative sleep requires a controlled atmospheric environment; ordinary shelter is not necessarily sufficient. Unlike flesh, Aevis bodies do not break. They unravel.
 
 ## Lifecycle
 
