@@ -25,9 +25,12 @@ This roadmap tracks the care and accessibility of the archive. It does not inven
 - [x] Downstream game source-text pass and complete visual asset inventory ([report](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md)).
 - [x] Complete individual audit of all 172 registered Rokur portraits; no clear visible contradiction found.
 - [x] Complete individual artwork inspection: 923/923 inventoried files inspected (861 compatible, 62 ambiguous).
-- [ ] Resolve 62 ambiguous findings through creative review; no replacements or release verified.
+- [x] Complete 36 core creative review topics ([decision record](CREATIVE_REVIEW_2026-12-03.md)).
+- [x] Integrate the approved world-lore changes into canonical articles.
+- [ ] Complete downstream encounter text consistency pass.
+- [ ] Revise 24 portraits and five encounter illustrations; review 40 unregistered artworks and five duplicate pairs locally.
 
-The world-lore integration pass was completed on 2 December 2026: 107 documents assessed, 58 revised (including navigation repairs), 48 compatible, and one character-description conflict recorded without resolution. All approved decisions and nourishment are integrated; unresolved physiological details and Evergrove geographical proposals remain open. The character conflict was subsequently resolved: 59 revised, 48 compatible, no blocked files. The downstream source-text pass is committed; individual artwork review remains partial. No deadline or game-development schedule is implied.
+The world-lore integration pass was completed on 2 December 2026: 107 documents assessed, 58 revised (including navigation repairs), 48 compatible, and one character-description conflict recorded without resolution. All approved decisions and nourishment are integrated; unresolved physiological details and Evergrove geographical proposals remain open. The character conflict was subsequently resolved: 59 revised, 48 compatible, no blocked files. The downstream source-text pass is committed; individual artwork inspection and core creative review are complete; revisions and local assignment review remain separate. No deadline or game-development schedule is implied.
 
 ## Documentation maintenance to assess
 

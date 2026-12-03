@@ -337,3 +337,7 @@ Use the checklist below as the working inventory. A check means the file has bee
 - All identified contradictions resolved by approved direction or listed as unresolved; no rejected or provisional proposal silently canonized.
 - Four racial source articles, related world lore and navigation reviewed together; no unapproved changes to unrelated canon.
 - Repository diffs and changed links reviewed, documentation updated, and scope of remaining game/artwork work reported separately.
+
+## Follow-up creative review — 2026-12-03
+
+The 36 core questions have been answered and approved world-lore additions incorporated into canonical articles. See [decision record and artwork revision register](CREATIVE_REVIEW_2026-12-03.md). The 14 optional questions remain open, as does the Magic Source's possible portal function. Downstream encounter text consistency and local artwork review remain separate.

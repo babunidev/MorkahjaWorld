@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-03 — Integrate approved creative review
+
+- Integrated elemental balance, peoples and divine descendants, Blackwood Portal, Magic Source, Nereval's Sanctuary, Bonecrusher, Necrobrute, Seal of Nekalos and Hidden Market into canonical articles; linked the new peoples entry and documented 36 decisions in [creative review](docs/CREATIVE_REVIEW_2026-12-03.md). Artwork changes and downstream game consistency remain separate. ChatGPT (GPT-6.2).
+
 ## 2026-12-02 — Complete downstream visual inventory inspection
 
 - Recorded inspection of final 35 paintings: 32 compatible, three ambiguous. Reconciled totals: 923/923 inspected, 861 compatible, 62 ambiguous, zero pending. Updated integration record and roadmap; creative review remains open. ChatGPT (GPT-6.2). [game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md); [game register commit](https://github.com/babunidev/Morkahja/commit/f2f0bff7c812aa1e392c98ca5c82cfaf0bc9c93a). No lore, artwork, assignments or gameplay changes.

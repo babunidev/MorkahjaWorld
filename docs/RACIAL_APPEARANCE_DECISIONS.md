@@ -291,7 +291,7 @@ Their luminosity intensifies during emotional excitement, physical exertion and 
 
 ### 37 — Elemental intensity
 
-The visible intensity of a Rokur's elemental nature changes with their internal state. Rest is characterized by restrained warmth and subdued luminosity; joy may bring warm radiance and lively flame movement; anger may intensify heat and brighten fissures; grief may dim emberlight and subdue movement; exhaustion may weaken the flame and its luminosity. Magical exertion can produce radiant currents, visible flames and heat distortion.
+The visible intensity of a Rokur's elemental nature changes with their internal state. Rest is characterized by restrained warmth and subdued luminosity; joy may bring warm radiance and lively flame movement; anger may intensify heat and brighten fissures; grief may dim emberlight and subdue movement; exhaustion may dim visible flame or allow it to flare as containment weakens. The 3 December 2026 creative review clarified that exhaustion reduces control of the eternal elemental source, not necessarily its power. Magical exertion can produce radiant currents, visible flames and heat distortion.
 
 Experienced Rokur can consciously regulate these manifestations through discipline, although strong emotions may challenge their control. Flamebreaking represents a dangerous loss of elemental containment rather than an ordinary emotional expression. These characteristics complement the established physiology and Flamebreaking tradition in [Rokur](../Races/Rokur.md).
 

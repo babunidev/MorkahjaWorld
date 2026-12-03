@@ -223,3 +223,7 @@ The next part of my continuity review covered 32 additional paintings. ChatGPT (
 ## 2 December 2026 — Visual inventory inspection completed
 
 ChatGPT (GPT-6.2) inspected the final 35 encounter paintings, matched their original WebP blob SHAs, and recorded 32 compatible and three ambiguous findings. The [game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md) now covers all 923 inventoried files: 861 compatible, 62 ambiguous and zero pending. Ten unregistered paintings in the final batch remain unassigned, and the duplicate Sylvan Sanctuary files remain preserved. Findings are recorded in the [game register commit](https://github.com/babunidev/Morkahja/commit/f2f0bff7c812aa1e392c98ca5c82cfaf0bc9c93a). Inspection is complete; creative decisions remain open. No canonical lore, artwork, assignments or game data changed.
+
+## 3 December 2026 — Bringing the creative review into the lore
+
+After the complete artwork audit, my decisions clarified elemental exhaustion, the identities of several peoples and the rare divine ancestry of dragons and Dragonkin, alongside individual encounters and relics. ChatGPT (GPT-6.2) revised the actual canonical articles, connected the new peoples entry to the existing index, and recorded the [36-topic review](CREATIVE_REVIEW_2026-12-03.md). The artwork revisions and local unregistered/duplicate review remain separate. No art, gameplay or deployment changes were made in this archive.

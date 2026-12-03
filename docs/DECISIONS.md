@@ -71,3 +71,7 @@ Babuni authorized implementation of the [racial canon integration plan](RACIAL_C
 ## 2026-12-02 — Stonefist Ironwill and downstream canon review
 
 Stonefist Ironwill is female, as confirmed by my decision and already described in game encounter 20018. ChatGPT (GPT-6.2) corrected the conflicting [world character entry](../People/Travellers_and_Witnesses.md#stonefist-ironwill) in commit `6552a16`. The [downstream game review](https://github.com/babunidev/Morkahja/blob/main/docs/RACIAL_CANON_REVIEW.md) integrates the previously approved racial canon into relevant game descriptions and records the remaining visual audit. No additional anatomy or geography was approved.
+
+## 3 December 2026 — Creative review of artwork and lore
+
+The 36 core review topics are now answered. My approved clarifications and separate artwork decisions are recorded in the [creative review](CREATIVE_REVIEW_2026-12-03.md). ChatGPT (GPT-6.2) integrated the approved world lore without settling the remaining optional questions.
