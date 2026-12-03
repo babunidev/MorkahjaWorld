@@ -27,7 +27,7 @@
 | 34 | Encounter illustrations are primarily atmospheric; written lore establishes precise facts. |
 | 35–36 | Initially deferred 40 unregistered artworks and five duplicate pairs for local review; the creative subsequently confirmed their removal. |
 
-## Separate artwork revision register
+## Historical artwork revision register
 
 - Aevis portraits: 19, 193, 208, 226, 253, 255, 259, 265, 269, 274, 276, 278, 279, 288, 332 (ears; 255 horn-like projections).
 - Grimnir portraits: 118, 192 (eyes).
@@ -35,7 +35,7 @@
 - Unclassified portraits: 685, 686 (identity/anatomy).
 - Encounter illustrations: Aevis Lady (20058), Tempest Wildheart, Raided Verdani Village, Mysterious Cube, Nereval's Sanctuary.
 
-24 portraits and five encounter illustrations; none has been replaced. The separate local inventory covers 40 unregistered artworks and five exact duplicate pairs (46 unique files). See the [visual register](https://github.com/babunidev/Morkahja/blob/main/docs/data/racial_visual_review.csv).
+24 portraits and five encounter illustrations were identified for revision during the audit. The separate local inventory covers 40 unregistered artworks and five exact duplicate pairs (46 unique files). See the [visual register](https://github.com/babunidev/Morkahja/blob/main/docs/data/racial_visual_review.csv).
 
 ## Integration evidence
 
@@ -67,6 +67,10 @@ Downstream encounter text integration is committed in [game commit 505989c](http
 
 See [Elemental Foundation](../Magic/Elemental_Foundation.md#life-divine-essence-and-time), [Aevis](../Races/Aevis.md), [Grimnir](../Races/Grimnir.md), [Rokur](../Races/Rokur.md), [Verdani](../Races/Verdani.md), [Evergrove](../Places/Evergrove.md), [Frostweaver Lore](../WorldHistory/Frostweaver_Lore.md) and [Magical Phenomena](../Magic/Magical_Phenomena.md).
 
-The earlier artwork inventory remains historical evidence. The creative reports that the unregistered artworks and duplicate artwork pairs have been removed locally; this review did not independently verify the deletions or change artwork files. The 24 portrait and five encounter illustration revisions remain separate.
+The earlier artwork inventory remains historical evidence. The creative reports that the unregistered artworks and duplicate artwork pairs have been removed locally; this review did not independently verify the deletions or change artwork files. The subsequent completion record below supersedes the earlier outstanding status.
 
 ChatGPT (GPT-6.2) checked the relevant sources and integrated the approved decisions into the canonical articles. The review is complete; intentionally unexplained matters are not outstanding tasks.
+
+## Final creative closure — 3 December 2026
+
+The creative has confirmed completion of the remaining portrait and encounter illustration revisions locally. The original 24-portrait and five-illustration register is retained as historical evidence, not an open task list. Game commit [05798c4](https://github.com/babunidev/Morkahja/commit/05798c4b3dccaefef456c5cff5c426f7a1040af6) confirms removal of 35 unused encounter images and registration of portraits 682–686 as Rokur; it does not contain the revised artwork. The earlier account of all 40 files being removed is superseded by this verified distinction. The final local artwork and remaining duplicate cleanup are author-reported complete, not independently verified or released.

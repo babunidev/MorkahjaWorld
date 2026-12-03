@@ -445,7 +445,6 @@ Change is inevitable. Flow is unavoidable. Identity is temporary. Meaning comes 
 - Flow Circles, Memory Wells, and Currentcall Traditions as specialized schools.
 - Tidewardens and Flowhosts as Verdani defense structures.
 - The Drying Wars as the source of the Great Quiet.
-- Evergrove Verdani, Tideborn Verdani, Saltline Verdani, and Verdant Basin communities.
 - The Anchored Path and the Returning Current as major ideological divisions.
 - Heartpool Crystals, the First Heartpool, Nexus-grown relics, and Drying War fragments.
 - Convergences, in which seven Verdani help form new life.

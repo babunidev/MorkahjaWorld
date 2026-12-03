@@ -20,6 +20,10 @@ Verdani cities rarely resemble conventional settlements. Buildings curve around 
 
 Transportation across Evergrove follows the logic of flow. Caravan routes connect distant settlements through mapped oasis chains, while hydromantic canal systems allow movement of goods and travelers between larger population centers. Currentwalkers navigate underground waterways and Nexus routes few outsiders understand.
 
+## Regional geography
+
+Evergrove meets the ocean to the southeast, where coastal oases support Tideborn Verdani communities. Saltline communities inhabit the western saltlands, while Verdant Basin communities lie toward the northwestern woodland margins. These regional identities do not establish exact borders or shoreline geometry. See [Verdani regional diversity](../Races/Verdani.md#internal-diversity).
+
 ## Known Structures
 
 - Evergrove Nexus.
@@ -34,7 +38,6 @@ Transportation across Evergrove follows the logic of flow. Caravan routes connec
 
 - Oasis-gardens can serve as healing sites, pilgrimage destinations, or diplomatic meeting grounds.
 - The exact limits of satellite oasis regions and their transitions toward neighboring lands remain open.
-- Evergrove meets the ocean to the southeast, where coastal oases support Tideborn Verdani communities. Saltline communities inhabit the western saltlands, while Verdant Basin communities lie toward the northwestern woodland margins. These regional identities do not establish exact borders or shoreline geometry. See [Verdani regional diversity](../Races/Verdani.md#internal-diversity).
 - Verdani stewardship here connects strongly to Nereval, Sylvanus, Aerisara, and the living currents of the Abyssal Conclave.
 - The Great Quiet and the Drying Wars may have left hidden scars in Evergrove's oldest waters.
 - Drought cycles, root sickness, saltstorms, disrupted water veins, and collapsing Oasis Hearts are major hazards.

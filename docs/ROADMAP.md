@@ -29,10 +29,10 @@ This roadmap tracks the care and accessibility of the archive. It does not inven
 - [x] Integrate the approved world-lore changes into canonical articles.
 - [x] Complete targeted downstream encounter text consistency pass ([game commit 505989c](https://github.com/babunidev/Morkahja/commit/505989c519ac23d51337ca28bb5b0f4114b52186); 11 descriptions, all non-text fields verified unchanged).
 - [x] Complete the 15 optional lore questions and integrate approved decisions ([review](CREATIVE_REVIEW_2026-12-03.md#optional-worldbuilding-review--topics-3751)).
-- [x] Local review of 40 unregistered artworks and five duplicate pairs resolved by the creative, who reports their removal; not independently verified here.
-- [ ] Revise 24 portraits and five encounter illustrations.
+- [x] Resolve unregistered artwork and duplicate review: 35 unused encounter images removed and five Rokur portraits registered in game commit 05798c4; remaining local cleanup author-reported complete.
+- [x] Complete portrait and encounter illustration revisions (creative confirms local completion; revised image files not yet independently verified on GitHub).
 
-The world-lore integration pass was completed on 2 December 2026: 107 documents assessed, 58 revised (including navigation repairs), 48 compatible, and one character-description conflict recorded without resolution. All approved decisions and nourishment are integrated; physiological details and Evergrove geographical proposals were open at that date; the 3 December follow-up records the later decisions. The character conflict was subsequently resolved: 59 revised, 48 compatible, no blocked files. The downstream source-text pass is committed; individual artwork inspection and core creative review are complete; artwork revisions remain separate; the local artwork review is author-reported resolved. No deadline or game-development schedule is implied.
+The world-lore integration pass was completed on 2 December 2026: 107 documents assessed, 58 revised (including navigation repairs), 48 compatible, and one character-description conflict recorded without resolution. All approved decisions and nourishment are integrated; physiological details and Evergrove geographical proposals were open at that date; the 3 December follow-up records the later decisions. The character conflict was subsequently resolved: 59 revised, 48 compatible, no blocked files. The downstream source-text pass is committed; individual artwork inspection and core creative review are complete; artwork revisions and local cleanup are author-reported complete; the latest artwork binaries are not independently verified. No deadline or game-development schedule is implied.
 
 ## Documentation maintenance to assess
 

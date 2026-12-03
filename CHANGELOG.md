@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-03 — Close the racial appearance review
+
+- Recorded creative-confirmed completion of local artwork revisions and reconciled the record with game commit 05798c4 (35 unused encounter images removed, five portraits registered as Rokur). Moved confirmed Evergrove geography out of provisional material and removed the settled regional identities from the Verdani open-possibilities list. No image, game data or new fictional facts changed in this pass. ChatGPT (GPT-6.2).
+
 ## 2026-12-03 — Complete optional canon review
 
 - Integrated the final 15 lore topics into canonical articles and reconciled review records: inherited appearance, anatomy, lifespan, elemental physiology, Aevis tolerance, Evergrove geography and regional diversity, Frostweaver mystery, and the non-portal Magic Source. Existing reproduction traditions retained. Recorded author-reported local artwork removals without independently verifying them. ChatGPT (GPT-6.2). No artwork or gameplay changes made in this pass.
