@@ -227,3 +227,5 @@ ChatGPT (GPT-6.2) inspected the final 35 encounter paintings, matched their orig
 ## 3 December 2026 — Bringing the creative review into the lore
 
 After the complete artwork audit, my decisions clarified elemental exhaustion, the identities of several peoples and the rare divine ancestry of dragons and Dragonkin, alongside individual encounters and relics. ChatGPT (GPT-6.2) revised the actual canonical articles, connected the new peoples entry to the existing index, and recorded the [36-topic review](CREATIVE_REVIEW_2026-12-03.md). The artwork revisions and local unregistered/duplicate review remain separate. No art, gameplay or deployment changes were made in this archive.
+
+The targeted downstream consistency pass is also committed in [game commit 505989c](https://github.com/babunidev/Morkahja/commit/505989c519ac23d51337ca28bb5b0f4114b52186). ChatGPT (GPT-6.2) read back the old and new game catalogs and verified eleven changed narrative fields, all 203 unchanged record IDs and no non-text changes. This is source verification, not a game runtime or release test.

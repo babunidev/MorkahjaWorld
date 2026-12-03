@@ -340,4 +340,4 @@ Use the checklist below as the working inventory. A check means the file has bee
 
 ## Follow-up creative review — 2026-12-03
 
-The 36 core questions have been answered and approved world-lore additions incorporated into canonical articles. See [decision record and artwork revision register](CREATIVE_REVIEW_2026-12-03.md). The 14 optional questions remain open, as does the Magic Source's possible portal function. Downstream encounter text consistency and local artwork review remain separate.
+The 36 core questions have been answered and approved world-lore additions incorporated into canonical articles. See [decision record and artwork revision register](CREATIVE_REVIEW_2026-12-03.md). The 14 optional questions remain open, as does the Magic Source's possible portal function. The targeted downstream text pass was committed in [game commit 505989c](https://github.com/babunidev/Morkahja/commit/505989c519ac23d51337ca28bb5b0f4114b52186); read-back confirms eleven changed descriptions and all 203 catalog entries and non-text fields preserved. Local artwork review and any future replacement or assignment remain separate.
