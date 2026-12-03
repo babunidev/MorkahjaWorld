@@ -75,3 +75,7 @@ Stonefist Ironwill is female, as confirmed by my decision and already described 
 ## 3 December 2026 — Creative review of artwork and lore
 
 The 36 core review topics are now answered. My approved clarifications and separate artwork decisions are recorded in the [creative review](CREATIVE_REVIEW_2026-12-03.md). ChatGPT (GPT-6.2) integrated the approved world lore without settling the remaining optional questions.
+
+## 3 December 2026 — Preserving mystery and completing the optional review
+
+My world does not need a numerical or biological explanation for every elemental phenomenon. The remaining 15 review topics are addressed in the [follow-up decisions](CREATIVE_REVIEW_2026-12-03.md#optional-worldbuilding-review--topics-3751). Ancestry bounds the soul's chosen appearance; the peoples retain broadly similar lifespans and natural elemental functions, and Evergrove gains its southeastern coastline and established regional diversity. The Frostweavers remain deliberately undefined even at the author level. The Magic Source is not a portal. ChatGPT (GPT-6.2) checked the existing lore and integrated the approved decisions without inventing physiological mechanisms or exact thresholds. The local unregistered and duplicate artwork review is resolved by my reported removal of those files; the remaining portrait and illustration revisions are separate.
