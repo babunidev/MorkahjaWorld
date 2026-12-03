@@ -524,3 +524,7 @@ The precise nutritional requirements, suitable varieties of aromas and waters, a
 - [General decision record](DECISIONS.md)
 
 The creative review is complete. Its approved decisions establish the direction for future lore and artwork. The [world-lore integration pass](RACIAL_CANON_INTEGRATION_PLAN.md) incorporated all 64 approved decisions and the nourishment supplement into the canonical articles on 2026-12-02. The previously authorized Rokur game encounter correction remains in place. Open details, including exact lifespans, unresolved anatomical and physiological mechanisms, and the proposed regional variations and geography of Evergrove, remain open. Legacy artwork has not received a complete visual audit.
+
+## 3 December 2026 — Follow-up decisions
+
+The later [creative review, topics 37–51](CREATIVE_REVIEW_2026-12-03.md#optional-worldbuilding-review--topics-3751) supersedes the provisional or open status above for inheritance within ancestry, humanoid digit counts, Grimnir nipples, broad lifespan similarity, sight and circulation mysteries, qualitative bodily flexibility and environmental tolerance, nourishment, and Evergrove's southeastern coast and three named regional variations. Existing reproduction remains intact. Regional tendencies are not uniform traits; the northern wetland-margin proposal is not newly approved. The exact numerical and physiological details intentionally remain undefined. This dated supplement preserves the original review as history.
