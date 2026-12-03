@@ -34,7 +34,7 @@ Transportation across Evergrove follows the logic of flow. Caravan routes connec
 
 - Oasis-gardens can serve as healing sites, pilgrimage destinations, or diplomatic meeting grounds.
 - The exact limits of satellite oasis regions and their transitions toward neighboring lands remain open.
-- A southeastern coastline and its coastal oasis ecology remain possible; no exact shoreline or border has been established.
+- Evergrove meets the ocean to the southeast, where coastal oases support Tideborn Verdani communities. Saltline communities inhabit the western saltlands, while Verdant Basin communities lie toward the northwestern woodland margins. These regional identities do not establish exact borders or shoreline geometry. See [Verdani regional diversity](../Races/Verdani.md#internal-diversity).
 - Verdani stewardship here connects strongly to Nereval, Sylvanus, Aerisara, and the living currents of the Abyssal Conclave.
 - The Great Quiet and the Drying Wars may have left hidden scars in Evergrove's oldest waters.
 - Drought cycles, root sickness, saltstorms, disrupted water veins, and collapsing Oasis Hearts are major hazards.
