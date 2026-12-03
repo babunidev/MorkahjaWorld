@@ -4,6 +4,10 @@
 
 This file records changes to the repository and its project documentation. It is not a fictional chronology of Morkahja.
 
+## 2026-12-03 — Complete optional canon review
+
+- Integrated the final 15 lore topics into canonical articles and reconciled review records: inherited appearance, anatomy, lifespan, elemental physiology, Aevis tolerance, Evergrove geography and regional diversity, Frostweaver mystery, and the non-portal Magic Source. Existing reproduction traditions retained. Recorded author-reported local artwork removals without independently verifying them. ChatGPT (GPT-6.2). No artwork or gameplay changes made in this pass.
+
 ## 2026-12-03 — Integrate approved creative review
 
 - Integrated elemental balance, peoples and divine descendants, Blackwood Portal, Magic Source, Nereval's Sanctuary, Bonecrusher, Necrobrute, Seal of Nekalos and Hidden Market into canonical articles; linked the new peoples entry and documented 36 decisions in [creative review](docs/CREATIVE_REVIEW_2026-12-03.md). Aligned the eleven downstream encounter texts in [game commit 505989c](https://github.com/babunidev/Morkahja/commit/505989c519ac23d51337ca28bb5b0f4114b52186); committed catalog read-back verified. Artwork changes remain separate. ChatGPT (GPT-6.2).
